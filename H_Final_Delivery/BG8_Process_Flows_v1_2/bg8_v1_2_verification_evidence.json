@@ -1,0 +1,205 @@
+{
+  "package": "BG8 v1.2 – Visual Diagram Upgrade",
+  "stage_gate_status": "READY_FOR_REVIEW",
+  "overall_verification": "PASS",
+  "passed_checks": 6,
+  "total_checks": 6,
+  "baseline_approved_verified": "132/132",
+  "checks": [
+    {
+      "check_id": "BG8-V12-01",
+      "description": "All 4 SVG files are valid XML with editable <text>, exact palette, legend & branch labels",
+      "status": "PASS",
+      "detail": [
+        {
+          "code": "PF-01",
+          "file": "svg/PF01_data_flow.svg",
+          "editable_text_elements": 36,
+          "all_visual_tokens_present": true
+        },
+        {
+          "code": "PF-02",
+          "file": "svg/PF02_ai_return_classification.svg",
+          "editable_text_elements": 40,
+          "all_visual_tokens_present": true
+        },
+        {
+          "code": "PF-03",
+          "file": "svg/PF03_ai_agent_query_flow.svg",
+          "editable_text_elements": 38,
+          "all_visual_tokens_present": true
+        },
+        {
+          "code": "PF-04",
+          "file": "svg/PF04_swimlane_operations.svg",
+          "editable_text_elements": 43,
+          "all_visual_tokens_present": true
+        }
+      ]
+    },
+    {
+      "check_id": "BG8-V12-02",
+      "description": "Zero geometric node overlaps, zero canvas clipping, and clean PF-04 swimlane margins",
+      "status": "PASS",
+      "detail": {
+        "issues": []
+      }
+    },
+    {
+      "check_id": "BG8-V12-03",
+      "description": "All 4 PNG exports have valid IHDR signatures and exact 2x Retina pixel dimensions",
+      "status": "PASS",
+      "detail": [
+        {
+          "code": "PF-01",
+          "file": "png/PF01_data_flow.png",
+          "dimensions_px": "3920x2360",
+          "expected_px": "3920x2360",
+          "bytes": 433442,
+          "valid": true
+        },
+        {
+          "code": "PF-02",
+          "file": "png/PF02_ai_return_classification.png",
+          "dimensions_px": "3920x2360",
+          "expected_px": "3920x2360",
+          "bytes": 499145,
+          "valid": true
+        },
+        {
+          "code": "PF-03",
+          "file": "png/PF03_ai_agent_query_flow.png",
+          "dimensions_px": "3920x2360",
+          "expected_px": "3920x2360",
+          "bytes": 453025,
+          "valid": true
+        },
+        {
+          "code": "PF-04",
+          "file": "png/PF04_swimlane_operations.png",
+          "dimensions_px": "3920x2440",
+          "expected_px": "3920x2440",
+          "bytes": 482316,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "check_id": "BG8-V12-04",
+      "description": "Editable 4-tab draw.io XML, 4 Mermaid (.mmd) files, and companion Markdown specification are complete",
+      "status": "PASS",
+      "detail": {
+        "drawio_tabs": 4,
+        "mermaid_files": 4,
+        "md_mermaid_blocks": 4
+      }
+    },
+    {
+      "check_id": "BG8-V12-05",
+      "description": "All mandatory process steps, error/exception/rejection branches, owners & approved BG4-BG8 metrics match 100%",
+      "status": "PASS",
+      "detail": {
+        "PF01_full_pipeline": true,
+        "PF02_error_and_exception_branches": true,
+        "PF03_guardrail_blocked_validation": true,
+        "PF04_4_swimlanes_and_owners": true
+      }
+    },
+    {
+      "check_id": "BG8-V12-06",
+      "description": "132/132 locked BG1-BG9 APPROVED baseline files remain 100% unchanged",
+      "status": "PASS",
+      "detail": {
+        "BG1_BG2": 41,
+        "BG3_Phase3": 13,
+        "BG4_BG6": 52,
+        "BG7_v1_0": 13,
+        "BG8_v1_1_and_BG9_v1_0": 13,
+        "total_matched": 132,
+        "expected": 132
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/svg/PF01_data_flow.svg",
+      "bytes": 18812,
+      "sha256": "be2706991b19d0ebcf54c496e69c5a92c5547b7a2e0f6f79ee580ec26154faf6"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/svg/PF02_ai_return_classification.svg",
+      "bytes": 21352,
+      "sha256": "5e55ed8e27e91ab72acaf8ae963e803e1deb9312a2fa196124752835024d1c71"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/svg/PF03_ai_agent_query_flow.svg",
+      "bytes": 20473,
+      "sha256": "e2f7c7ab49a131048f040ab14a9271870a9ae824ec6e1c0bbecab5e024b8feae"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/svg/PF04_swimlane_operations.svg",
+      "bytes": 21551,
+      "sha256": "257b1bf491a0be805d5ec492448ede7133279e68ce22f82a22bb9002735f748b"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/png/PF01_data_flow.png",
+      "bytes": 433442,
+      "sha256": "e7ca60ed538a4c432c336a095f7d7bf7de647bebaa81ee63a16987dc7f05c1c0"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/png/PF02_ai_return_classification.png",
+      "bytes": 499145,
+      "sha256": "7a49d3fe4823fa70b31a7b6593f160a09c5a76b3fcb467f0475a4ad33f763b12"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/png/PF03_ai_agent_query_flow.png",
+      "bytes": 453025,
+      "sha256": "1505f9ef1ec8e2755acba1cd52e459b413adf1138a7719301ec4d819ca38611b"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/png/PF04_swimlane_operations.png",
+      "bytes": 482316,
+      "sha256": "1d5374891a0efa857f28901bf558b168990b4f8d4f8c2ac9ca57ce2e21f9b32c"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/mermaid/PF01_data_flow.mmd",
+      "bytes": 1949,
+      "sha256": "7dcd96559f5bd833ecbce11f4e90a5faf930fd05251c60f9d7e35df1d8efd471"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/mermaid/PF02_ai_return_classification.mmd",
+      "bytes": 2244,
+      "sha256": "7d6a0fbcc79151849b56c9bac2231e92cde6d664a44cf7a41625bf8b9c944abb"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/mermaid/PF03_ai_agent_query_flow.mmd",
+      "bytes": 2145,
+      "sha256": "1aefb3c1e9a32cc8cfbfe84e32cb6efcc8f68d02e9f11d279ed2c19e34348504"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/mermaid/PF04_swimlane_operations.mmd",
+      "bytes": 2542,
+      "sha256": "71f14dc9011169ea620e38ae9f44e55fa97be7154df113f041727a6482796829"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/drawio/BG8_process_flows_v1_2.drawio",
+      "bytes": 58262,
+      "sha256": "14c90301f40f2cc44f13dc996bffdc053351087bca382bb6ec3849abe3427388"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/BG8_process_flow_diagrams_v1_2.md",
+      "bytes": 20671,
+      "sha256": "8fb5ffd762d2c33cb4ef1fd7e6f8124ec1b8310b54b12ec99ed21d72ab90489a"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/build_bg8_v1_2_diagrams.py",
+      "bytes": 51430,
+      "sha256": "566fa219ea479f27f533ef1be83555d4533a868b77c5013ac30f29265eecadfd"
+    },
+    {
+      "path": "H_Final_Delivery/BG8_Process_Flows_v1_2/verify_bg8_v1_2_diagrams.py",
+      "bytes": 13386,
+      "sha256": "bc62817e7b988c233da6337648b827714b73dfcfc2a682f734133dd2ec4d4fc3"
+    }
+  ]
+}

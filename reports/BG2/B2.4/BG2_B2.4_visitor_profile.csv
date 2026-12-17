@@ -1,0 +1,11 @@
+﻿metric_group,metric_name,value,denominator,rate_pct,independent_verification,audit_status_tag,notes
+SESSION_BASE,Tổng số session (Raw),1977412,1977412,100.0,csv.reader == pandas (True),VERIFIED,"Bao gồm 4,000 dòng trùng hoàn toàn session_id."
+SESSION_BASE,Tổng số session duy nhất (Dedup session_id),1973412,1977412,99.7977,csv.reader == pandas (True),VERIFIED,Đơn vị mẫu số cho Session Funnel.
+VISITOR_ID_QUALITY,Số session có visitor_id NULL (Raw / Dedup),0,1973412,0.0,"raw=0, dedup=0 (True)",VERIFIED,0 phiên thiếu visitor_id; không có nguy cơ gộp nhầm visitor_id NULL.
+VISITOR_BASE,Tổng số visitor_id khác nhau,1215938,1973412,,csv.reader == pandas (True),VERIFIED,"Trung bình 1.62 session/visitor (median=1.0, P95=3.0, max=128.0)."
+VISITOR_FREQUENCY,Visitor có đúng 1 session,794829,1215938,65.3676,csv.reader == pandas (True),VERIFIED,"Phân bố session/visitor: {""1"": 794829, ""2"": 318524, ""3"": 65754, ""4_to_5"": 15339, ""6_to_10"": 10543, ""gt_10"": 10949}"
+VISITOR_FREQUENCY,Visitor có >= 2 session (nhiều session),421109,1215938,34.6324,csv.reader == pandas (True),VERIFIED,"v_1 (794,829) + v_multi (421,109) == 1,215,938."
+IDENTITY_LINKAGE,Visitor có ít nhất 1 phiên gắn customer_id,33506,1215938,2.7556,csv.reader == pandas (True),VERIFIED,"Gồm 0 chỉ đăng nhập và 33,506 hỗn hợp (vừa có phiên ẩn danh vừa có phiên đăng nhập)."
+IDENTITY_LINKAGE,Visitor hoàn toàn không có customer_id (ẩn danh),1182432,1215938,97.2444,csv.reader == pandas (True),VERIFIED,Không có phiên nào gắn customer_id trong toàn bộ giai đoạn 2024–2025.
+IDENTITY_ANOMALY,Visitor liên kết với > 1 customer_id,0,33506,0.0,csv.reader == pandas (True),VERIFIED,Phân bố customer_id/visitor (trong nhóm có cid): max=1.0. Không tự gộp danh tính.
+IDENTITY_ANOMALY,Customer_id liên kết với > 1 visitor_id,0,33506,0.0,csv.reader == pandas (True),VERIFIED,"0 customer_id gắn >1 visitor_id trên 33,506 khách xuất hiện trong sessions (ánh xạ 1–1; kể cả khi nối qua orders.session_id trên toàn bộ 38.369 khách). Còn 4,863 khách có trong customers/orders nhưng chưa từng gắn customer_id trên sessions.csv."

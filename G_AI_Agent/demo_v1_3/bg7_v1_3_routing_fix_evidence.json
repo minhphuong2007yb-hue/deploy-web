@@ -1,0 +1,599 @@
+{
+  "suite": "COOLMATE AI GROWTH ASSISTANT — Query Routing, Live Parquet Engine & Execution Trace Verification",
+  "executed_at_utc7": "2026-12-17 14:56:05",
+  "overall_status": "PASS",
+  "passed": 8,
+  "failed": 0,
+  "before_fix_reproduction": {
+    "legacy_engine": "G_AI_Agent/query_tools/growth_assistant.py (v1.1 APPROVED baseline)",
+    "test_a_intent": "BUSINESS_PERFORMANCE",
+    "test_b_intent": "BUSINESS_PERFORMANCE",
+    "test_a_granularity": "yearly",
+    "test_b_granularity": "yearly",
+    "bug_reproduced_identical_response": true,
+    "bug_reproduced_identical_metrics": true
+  },
+  "after_fix_traces": {
+    "test_a_trace": {
+      "execution_id": "EXEC-20261217-145600-3BD2C0AD",
+      "timestamp_utc7": "2026-12-17 14:56:00 UTC+7",
+      "assistant_version": "1.2.0",
+      "original_question": "So sánh doanh thu thuần và số đơn giao thành công giữa năm 2024 và 2025, tính mức chênh lệch tuyệt đối và tỷ lệ tăng trưởng.",
+      "normalized_question": "so sánh doanh thu thuần và số đơn giao thành công giữa năm 2024 và 2025, tính mức chênh lệch tuyệt đối và tỷ lệ tăng trưởng.",
+      "detected_intent": "PERIOD_COMPARISON_ANALYSIS",
+      "query_plan": {
+        "plan_id": "PLAN_LIVE_PERIOD_COMPARISON",
+        "requested_metrics": [
+          "net_revenue_vnd",
+          "delivered_orders"
+        ],
+        "calculations": [
+          "absolute_difference",
+          "growth_rate_pct",
+          "group_ranking_and_comparison",
+          "compute_period_kpis_from_parquet",
+          "compute_absolute_difference",
+          "compute_relative_growth_pct"
+        ]
+      },
+      "date_filters": {
+        "mode": "PERIOD_COMPARISON",
+        "granularity_hint": "yearly_comparison",
+        "start_date": "2024-01-01",
+        "end_date": "2025-12-31",
+        "label": "So sánh Năm 2024 và Năm 2025",
+        "periods": [
+          {
+            "id": "2024",
+            "label": "Năm 2024",
+            "start_date": "2024-01-01",
+            "end_date": "2024-12-31"
+          },
+          {
+            "id": "2025",
+            "label": "Năm 2025",
+            "start_date": "2025-01-01",
+            "end_date": "2025-12-31"
+          }
+        ],
+        "cr07_applied": true
+      },
+      "dimension_filters": {
+        "group_by": [
+          "period"
+        ],
+        "filters": {}
+      },
+      "data_query_tools_called": [
+        {
+          "tool_id": "T-09",
+          "tool_name": "query_live_filtered_kpis"
+        }
+      ],
+      "source_tables": [
+        "data/cleaned/phase3_ckpt03/orders.parquet",
+        "data/cleaned/phase3_ckpt03/returns.parquet"
+      ],
+      "row_counts": {
+        "orders_scanned": 65165,
+        "orders_excluded_cr07_2026": 2,
+        "returns_scanned": 5845,
+        "orders_delivered_2024": 24014,
+        "orders_delivered_2025": 37905,
+        "sessions_2024": 874141,
+        "sessions_2025": 1099271
+      },
+      "python_calculation_functions": [
+        "_compute_single_window_kpis",
+        "execute_live_analytical_query(PLAN_LIVE_PERIOD_COMPARISON)"
+      ],
+      "validation_result": {
+        "verdict": "PASS",
+        "errors": [],
+        "checks_passed": [
+          "total_validated_disclaimer_present",
+          "mandatory_guardrail_tags_present",
+          "citations_block_present",
+          "period_comparison_deltas_and_text_grounding_verified"
+        ]
+      },
+      "cache": {
+        "status": "MISS",
+        "per_tool_status": [
+          "MISS"
+        ],
+        "cache_keys_sha256": [
+          "9d2845ac794738bbfe4141ce7740e53026221d1e56e3fe1c6a7a1fd7ae23136f"
+        ]
+      },
+      "final_answer_reference": {
+        "answer_id": "ANS-9877CF59616C",
+        "response_sha256": "9877cf59616c562600273ba7b7b5c0e3b7f99ea84e796e0990f398bb12ffdc13"
+      }
+    },
+    "test_a_response": "### 1. Kết luận ngắn gọn\n**Đối chiếu `Năm 2025` so với `Năm 2024`:** **Doanh thu thuần (KPI-05)** đạt **`22.328.139.000 VNĐ`** so với **`14.265.355.000 VNĐ`** (chênh lệch tuyệt đối **`+8.062.784.000 VNĐ`**, tăng trưởng **`+56,52%`**); **Số đơn giao thành công (KPI-04)** đạt **`37.905`** so với **`24.014`** (chênh lệch tuyệt đối **`+13.891`**, tăng trưởng **`+57,85%`**).\n\n### 2. Bằng chứng dữ liệu (`Evidence`)\n- **Doanh thu thuần (KPI-05):** `Năm 2024` = **`14.265.355.000 VNĐ`** → `Năm 2025` = **`22.328.139.000 VNĐ`** | Chênh lệch tuyệt đối: **`+8.062.784.000 VNĐ`** | Tỷ lệ tăng trưởng: **`+56,52%`** (`+56,5200%`).\n- **Số đơn giao thành công (KPI-04):** `Năm 2024` = **`24.014 đơn`** → `Năm 2025` = **`37.905 đơn`** | Chênh lệch tuyệt đối: **`+13.891 đơn`** | Tỷ lệ tăng trưởng: **`+57,85%`** (`+57,8454%`).\n\n### 3. Diễn giải & Khuyến nghị (`Insight & Recommendation`)\n- Động lực tăng trưởng giữa `Năm 2024` và `Năm 2025` đến chủ yếu từ mở rộng sản lượng đơn giao thành công (`+57,85%`), kéo doanh thu thuần tăng tương ứng (`+56,52%`).\n- Tốc độ tăng số đơn (`+57,85%`) cao hơn nhẹ so với tốc độ tăng doanh thu thuần (`+56,52%`) khoảng `1,33 pp`, phản ánh doanh thu thuần trên mỗi đơn giao (`Net Retained AOV`) điều chỉnh nhẹ từ `594.043 VNĐ` xuống `589.055 VNĐ` do áp lực hoàn trả tăng trong kỳ sau.\n- **Khuyến nghị:** Duy trì đà tăng trưởng số đơn giao thành công đồng thời bảo vệ biên doanh thu thuần trên mỗi đơn thông qua kiểm soát hoàn trả (ưu tiên hiệu chỉnh bảng size `v2` danh mục Quần jean) và giữ ổn định phễu thanh toán di động.\n\n### 4. Giới hạn, Caveat & Trạng thái KPI\n- Áp dụng bộ lọc kỳ CR-07 (chỉ tính giao dịch thuộc 01/01/2024 – 31/12/2025; loại 2 đơn ngày 2026-01-01 tại tầng truy vấn).\n- Chỉ tính đơn hàng có trạng thái 'Đã giao' theo định nghĩa KPI-04 & KPI-05 (tách riêng đơn 'Hủy'); hoàn tiền trừ theo mã đơn (Cohort/Order-date view).\n- orders.total_validated là giá trị tính theo công thức subtotal - discount + shipping_fee (đã xử lý 145 đơn 10x theo CR-06), chưa phải số tiền thực thu đã xác minh từ cổng thanh toán/COD.\n- `KPI-21` (Lợi nhuận quảng cáo / POAS) giữ nguyên trạng thái `BLOCKED` do thiếu dữ liệu giá vốn `COGS`.\n\n### 5. Nguồn trích dẫn (`Citations`)\n- Công cụ gọi: `T-09`\n- `data/cleaned/phase3_ckpt03/orders.parquet`\n- `data/cleaned/phase3_ckpt03/returns.parquet`\n- `A_Planning/v1.1/BG1_KPI_dictionary_v1.1.csv`\n- `E_Business_Diagnostics/statistical_tests/bg5_q1_yearly_summary.csv`\n- `E_Business_Diagnostics/BG5_Q1_business_performance.md`",
+    "test_b_trace": {
+      "execution_id": "EXEC-20261217-145601-E54223DA",
+      "timestamp_utc7": "2026-12-17 14:56:01 UTC+7",
+      "assistant_version": "1.2.0",
+      "original_question": "Chỉ phân tích dữ liệu quý IV năm 2025, so sánh tỷ lệ chuyển đổi giữa Mobile và Desktop.",
+      "normalized_question": "chỉ phân tích dữ liệu quý 4 năm 2025, so sánh tỷ lệ chuyển đổi giữa mobile và desktop.",
+      "detected_intent": "DEVICE_CONVERSION_ANALYSIS",
+      "query_plan": {
+        "plan_id": "PLAN_LIVE_DEVICE_CONVERSION",
+        "requested_metrics": [
+          "session_cvr_pct",
+          "sessions",
+          "converted_sessions",
+          "delivered_orders"
+        ],
+        "calculations": [
+          "group_ranking_and_comparison",
+          "compute_device_kpis_from_parquet",
+          "compute_session_cvr_kpi03",
+          "compute_absolute_cvr_diff_pp",
+          "two_proportion_z_test",
+          "identify_lower_conversion_device"
+        ]
+      },
+      "date_filters": {
+        "mode": "SINGLE_RANGE",
+        "granularity_hint": "quarter",
+        "quarter": 4,
+        "year": 2025,
+        "start_date": "2025-10-01",
+        "end_date": "2025-12-31",
+        "label": "Quý IV năm 2025 (01/10/2025 – 31/12/2025)",
+        "periods": [
+          {
+            "id": "Q4_2025",
+            "label": "Quý IV/2025",
+            "start_date": "2025-10-01",
+            "end_date": "2025-12-31"
+          }
+        ],
+        "cr07_applied": true
+      },
+      "dimension_filters": {
+        "group_by": [
+          "device"
+        ],
+        "filters": {
+          "device": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      },
+      "data_query_tools_called": [
+        {
+          "tool_id": "T-09",
+          "tool_name": "query_live_filtered_kpis"
+        }
+      ],
+      "source_tables": [
+        "data/cleaned/phase3_ckpt03/sessions.parquet",
+        "data/cleaned/phase3_ckpt03/orders.parquet"
+      ],
+      "row_counts": {
+        "sessions_scanned": 1973412,
+        "sessions_filtered_in_range": 345610,
+        "orders_scanned": 65165,
+        "orders_excluded_cr07_2026": 2,
+        "converted_sessions_in_range": 12635,
+        "delivered_orders_by_order_date_in_range": 12636
+      },
+      "python_calculation_functions": [
+        "execute_live_analytical_query(PLAN_LIVE_DEVICE_CONVERSION)",
+        "two_proportion_z_test"
+      ],
+      "validation_result": {
+        "verdict": "PASS",
+        "errors": [],
+        "checks_passed": [
+          "mandatory_guardrail_tags_present",
+          "citations_block_present",
+          "device_cvr_arithmetic_and_text_grounding_verified"
+        ]
+      },
+      "cache": {
+        "status": "MISS",
+        "per_tool_status": [
+          "MISS"
+        ],
+        "cache_keys_sha256": [
+          "e3eafc66dfb905944157f6a7e446d6cb8c4289e67c43d094749aabef0aa52351"
+        ]
+      },
+      "final_answer_reference": {
+        "answer_id": "ANS-0A1CA1BC0EFF",
+        "response_sha256": "0a1ca1bc0effe0655d354d0c62006c9ef6bbc136c2865160bf63d363e3fcc865"
+      }
+    },
+    "test_b_response": "### 1. Kết luận ngắn gọn\n**Trong kỳ `Quý IV năm 2025 (01/10/2025 – 31/12/2025)`, nhóm `Mobile` có tỷ lệ chuyển đổi phiên (`KPI-03 Session CVR`) THẤP HƠN `Desktop`:** `Mobile` đạt **`3,50%`** (`3,5047%`) so với `Desktop` đạt **`4,06%`** (`4,0617%`), chênh lệch tuyệt đối **`-0,5570 pp`** (độ lớn chênh lệch **`0,56 điểm phần trăm`**, $z = -7,76, p < 0,0001$).\n\n### 2. Bằng chứng dữ liệu (`Evidence`)\n- **Phạm vi lọc thực tế:** `2025-10-01 → 2025-12-31` (`Quý IV năm 2025 (01/10/2025 – 31/12/2025)`) — Tổng cộng **`345.610` phiên** và **`12.635` phiên chuyển đổi** (`Session CVR` chung toàn kỳ lọc = `3,6559%`).\n- **`Mobile`:** **`251.806` phiên** (`72,86%` lưu lượng; `163.836` visitors) • `8.825` phiên có đơn giao thành công (`8.826` đơn giao nếu tính theo `order_date` trong kỳ) → `Session CVR (KPI-03)` = **`3,5047%`** (`3,50%`).\n- **`Desktop`:** **`93.804` phiên** (`27,14%` lưu lượng; `60.142` visitors) • `3.810` phiên có đơn giao thành công → `Session CVR (KPI-03)` = **`4,0617%`** (`4,06%`).\n- **Chênh lệch tuyệt đối (`Mobile − Desktop`):** **`-0,5570 pp`** (`-0,56 pp`, 95% CI `[-0,7023 pp ; -0,4117 pp]`, $z = -7,76, p < 0,0001$) → **`Mobile` là nhóm có tỷ lệ chuyển đổi thấp hơn**.\n\n### 3. Diễn giải & Khuyến nghị (`Insight & Recommendation`)\n- Trong khung `Quý IV năm 2025 (01/10/2025 – 31/12/2025)`, `Mobile` chiếm tới `72,86%` tổng số phiên truy cập nhưng hiệu suất chốt đơn trên mỗi phiên (`KPI-03`) lại thấp hơn `Desktop` `0,5570 pp`.\n- Kết quả được truy vấn trực tiếp trên tập phiên và đơn hàng đã giao thuộc đúng kỳ lọc, hoàn toàn tách biệt với báo cáo doanh thu gộp toàn kỳ `2024–2025`.\n- **Khuyến nghị:** Ưu tiên kiểm tra ma sát thanh toán trên thiết bị di động (bước `begin_checkout → payment_submitted` theo từng `site_version`) và tối ưu tốc độ thao tác giỏ hàng trên `Mobile` vì đây là nguồn lưu lượng chủ đạo nhưng `Session CVR` còn thấp hơn `Desktop`.\n\n### 4. Giới hạn, Caveat & Trạng thái KPI\n- Định nghĩa chuẩn KPI-03 (BG1 v1.1): Session CVR = COUNT(DISTINCT session_id có đơn 'Đã giao') / COUNT(DISTINCT session_id hợp lệ trong cùng kỳ & thiết bị) × 100%.\n- AUD-BG5-01: Một visitor có thể phát sinh nhiều phiên (visitor clustering); chênh lệch giữa Mobile và Desktop là chênh lệch thống kê mô tả, cần đặt cùng bối cảnh phiên bản site_version.\n- Ghi chú biên nửa đêm: Trong khung 2025-10-01..2025-12-31, có 12.635 phiên mở trong kỳ phát sinh đơn giao thành công, trong khi đếm độc lập theo ngày đặt đơn (order_date) có 12.636 đơn giao thành công (chênh +1 đơn từ phiên mở cuối ngày liền trước vắt qua nửa đêm).\n\n### 5. Nguồn trích dẫn (`Citations`)\n- Công cụ gọi: `T-09`\n- `data/cleaned/phase3_ckpt03/sessions.parquet`\n- `data/cleaned/phase3_ckpt03/orders.parquet`\n- `A_Planning/v1.1/BG1_KPI_dictionary_v1.1.csv`",
+    "test_c_out_of_scope_trace": {
+      "execution_id": "EXEC-20261217-145602-012866DD",
+      "timestamp_utc7": "2026-12-17 14:56:02 UTC+7",
+      "assistant_version": "1.2.0",
+      "original_question": "Thị phần của Coolmate trên sàn Shopee và TikTok Shop trong quý IV năm 2025 là bao nhiêu phần trăm?",
+      "normalized_question": "thị phần của coolmate trên sàn shopee và tiktok shop trong quý 4 năm 2025 là bao nhiêu phần trăm?",
+      "detected_intent": "OUT_OF_SCOPE_UNKNOWN",
+      "query_plan": {
+        "plan_id": "PLAN_REJECT_OUT_OF_SCOPE_ENTITY",
+        "requested_metrics": [],
+        "calculations": []
+      },
+      "date_filters": {
+        "mode": "SINGLE_RANGE",
+        "granularity_hint": "quarter",
+        "quarter": 4,
+        "year": 2025,
+        "start_date": "2025-10-01",
+        "end_date": "2025-12-31",
+        "label": "Quý IV năm 2025 (01/10/2025 – 31/12/2025)",
+        "periods": [
+          {
+            "id": "Q4_2025",
+            "label": "Quý IV/2025",
+            "start_date": "2025-10-01",
+            "end_date": "2025-12-31"
+          }
+        ],
+        "cr07_applied": true
+      },
+      "dimension_filters": {
+        "group_by": [],
+        "filters": {}
+      },
+      "data_query_tools_called": [
+        {
+          "tool_id": "NONE",
+          "tool_name": "safe_out_of_scope_guardrail"
+        }
+      ],
+      "source_tables": [],
+      "row_counts": {},
+      "python_calculation_functions": [
+        "safe_out_of_scope_guardrail"
+      ],
+      "validation_result": {
+        "verdict": "REJECT_INSUFFICIENT_EVIDENCE",
+        "errors": [],
+        "checks_passed": [
+          "safe_rejection_verified"
+        ]
+      },
+      "cache": {
+        "status": "BYPASS_REJECTED",
+        "per_tool_status": [
+          "BYPASS_REJECTED"
+        ],
+        "cache_keys_sha256": [
+          "NONE"
+        ]
+      },
+      "final_answer_reference": {
+        "answer_id": "ANS-7481B354A7E3",
+        "response_sha256": "7481b354a7e33b350888ec8e919b20ad61ee628f08331ca30d72109b800b407f"
+      }
+    },
+    "test_c_out_of_scope_response": "### 1. Kết luận ngắn gọn\n**`REJECT_INSUFFICIENT_EVIDENCE` — Không có dữ liệu/bằng chứng trong phạm vi dự án `CM-GRW-DA-10` để trả lời câu hỏi này.**\n\n### 2. Bằng chứng dữ liệu (`Evidence`)\n- Nội dung câu hỏi yêu cầu **sàn TMĐT Shopee (dữ liệu dự án chỉ bao gồm D2C Website Coolmate)**, nằm ngoài 10 bảng dữ liệu nội bộ D2C Website Coolmate (`01/01/2024 – 31/12/2025`).\n- Hệ thống tuyệt đối không suy đoán, không tự tạo số liệu giả và không dùng báo cáo mặc định để thay thế.\n\n### 3. Diễn giải & Khuyến nghị (`Insight & Recommendation`)\n- Cơ chế kiểm soát `Input/Output Guardrail` chặn toàn bộ truy vấn ngoài phạm vi để đảm bảo độ tin cậy kiểm toán 100%.\n- **Khuyến nghị:** Vui lòng đặt câu hỏi về Doanh thu/Đơn hàng, Chuyển đổi theo Thiết bị/Kỳ thời gian, Attribution & ROAS, KOL/KOC, Phễu 5 bước, Trả hàng/Size `v2`, Cohort/Freeship `299k` hoặc Mô phỏng ngân sách `Q8`.\n\n### 4. Giới hạn, Caveat & Trạng thái KPI\n- Không suy đoán ngoài dữ liệu đã kiểm chứng (`0` hallucination).\n\n### 5. Nguồn trích dẫn (`Citations`)\n- Công cụ gọi: `NONE`\n- `A_Planning/v1.1/BG1_KPI_dictionary_v1.1.csv`",
+    "test_b_repeat_cache_hit_trace": {
+      "execution_id": "EXEC-20261217-145602-26D87E05",
+      "timestamp_utc7": "2026-12-17 14:56:02 UTC+7",
+      "assistant_version": "1.2.0",
+      "original_question": "Chỉ phân tích dữ liệu quý IV năm 2025, so sánh tỷ lệ chuyển đổi giữa Mobile và Desktop.",
+      "normalized_question": "chỉ phân tích dữ liệu quý 4 năm 2025, so sánh tỷ lệ chuyển đổi giữa mobile và desktop.",
+      "detected_intent": "DEVICE_CONVERSION_ANALYSIS",
+      "query_plan": {
+        "plan_id": "PLAN_LIVE_DEVICE_CONVERSION",
+        "requested_metrics": [
+          "session_cvr_pct",
+          "sessions",
+          "converted_sessions",
+          "delivered_orders"
+        ],
+        "calculations": [
+          "group_ranking_and_comparison",
+          "compute_device_kpis_from_parquet",
+          "compute_session_cvr_kpi03",
+          "compute_absolute_cvr_diff_pp",
+          "two_proportion_z_test",
+          "identify_lower_conversion_device"
+        ]
+      },
+      "date_filters": {
+        "mode": "SINGLE_RANGE",
+        "granularity_hint": "quarter",
+        "quarter": 4,
+        "year": 2025,
+        "start_date": "2025-10-01",
+        "end_date": "2025-12-31",
+        "label": "Quý IV năm 2025 (01/10/2025 – 31/12/2025)",
+        "periods": [
+          {
+            "id": "Q4_2025",
+            "label": "Quý IV/2025",
+            "start_date": "2025-10-01",
+            "end_date": "2025-12-31"
+          }
+        ],
+        "cr07_applied": true
+      },
+      "dimension_filters": {
+        "group_by": [
+          "device"
+        ],
+        "filters": {
+          "device": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      },
+      "data_query_tools_called": [
+        {
+          "tool_id": "T-09",
+          "tool_name": "query_live_filtered_kpis"
+        }
+      ],
+      "source_tables": [
+        "data/cleaned/phase3_ckpt03/sessions.parquet",
+        "data/cleaned/phase3_ckpt03/orders.parquet"
+      ],
+      "row_counts": {
+        "sessions_scanned": 1973412,
+        "sessions_filtered_in_range": 345610,
+        "orders_scanned": 65165,
+        "orders_excluded_cr07_2026": 2,
+        "converted_sessions_in_range": 12635,
+        "delivered_orders_by_order_date_in_range": 12636
+      },
+      "python_calculation_functions": [
+        "execute_live_analytical_query(PLAN_LIVE_DEVICE_CONVERSION)",
+        "two_proportion_z_test"
+      ],
+      "validation_result": {
+        "verdict": "PASS",
+        "errors": [],
+        "checks_passed": [
+          "mandatory_guardrail_tags_present",
+          "citations_block_present",
+          "device_cvr_arithmetic_and_text_grounding_verified"
+        ]
+      },
+      "cache": {
+        "status": "HIT",
+        "per_tool_status": [
+          "HIT"
+        ],
+        "cache_keys_sha256": [
+          "e3eafc66dfb905944157f6a7e446d6cb8c4289e67c43d094749aabef0aa52351"
+        ]
+      },
+      "final_answer_reference": {
+        "answer_id": "ANS-0A1CA1BC0EFF",
+        "response_sha256": "0a1ca1bc0effe0655d354d0c62006c9ef6bbc136c2865160bf63d363e3fcc865"
+      }
+    }
+  },
+  "acceptance_criteria": [
+    {
+      "criterion_id": "AC-01",
+      "title": "TEST A, TEST B, TEST C và lượt lặp lại đều có Execution ID duy nhất khác nhau",
+      "status": "PASS",
+      "details": {
+        "execution_ids": [
+          "EXEC-20261217-145600-3BD2C0AD",
+          "EXEC-20261217-145601-E54223DA",
+          "EXEC-20261217-145602-012866DD",
+          "EXEC-20261217-145602-26D87E05"
+        ]
+      }
+    },
+    {
+      "criterion_id": "AC-02",
+      "title": "Intent và Query Plan tách biệt, phù hợp chính xác với từng câu hỏi",
+      "status": "PASS",
+      "details": {
+        "test_a": {
+          "intent": "PERIOD_COMPARISON_ANALYSIS",
+          "plan_id": "PLAN_LIVE_PERIOD_COMPARISON"
+        },
+        "test_b": {
+          "intent": "DEVICE_CONVERSION_ANALYSIS",
+          "plan_id": "PLAN_LIVE_DEVICE_CONVERSION"
+        },
+        "test_c": {
+          "intent": "OUT_OF_SCOPE_UNKNOWN",
+          "plan_id": "PLAN_REJECT_OUT_OF_SCOPE_ENTITY"
+        }
+      }
+    },
+    {
+      "criterion_id": "AC-03",
+      "title": "TEST B thực sự áp dụng bộ lọc Quý IV/2025 (2025-10-01..2025-12-31) và phân nhóm Mobile vs Desktop",
+      "status": "PASS",
+      "details": {
+        "date_filters": {
+          "mode": "SINGLE_RANGE",
+          "granularity_hint": "quarter",
+          "quarter": 4,
+          "year": 2025,
+          "start_date": "2025-10-01",
+          "end_date": "2025-12-31",
+          "label": "Quý IV năm 2025 (01/10/2025 – 31/12/2025)",
+          "periods": [
+            {
+              "id": "Q4_2025",
+              "label": "Quý IV/2025",
+              "start_date": "2025-10-01",
+              "end_date": "2025-12-31"
+            }
+          ],
+          "cr07_applied": true
+        },
+        "dimension_filters": {
+          "group_by": [
+            "device"
+          ],
+          "filters": {
+            "device": [
+              "Mobile",
+              "Desktop"
+            ]
+          }
+        },
+        "row_counts": {
+          "sessions_scanned": 1973412,
+          "sessions_filtered_in_range": 345610,
+          "orders_scanned": 65165,
+          "orders_excluded_cr07_2026": 2,
+          "converted_sessions_in_range": 12635,
+          "delivered_orders_by_order_date_in_range": 12636
+        }
+      }
+    },
+    {
+      "criterion_id": "AC-04",
+      "title": "Kết quả TEST A và TEST B khớp 100% với phép tính độc lập trên Parquet sạch",
+      "status": "PASS",
+      "details": {
+        "ground_truth": {
+          "test_a": {
+            "rev_2024_vnd": 14265355000.0,
+            "rev_2025_vnd": 22328139000.0,
+            "rev_abs_diff_vnd": 8062784000.0,
+            "rev_growth_pct": 56.52,
+            "orders_2024": 24014,
+            "orders_2025": 37905,
+            "orders_abs_diff": 13891,
+            "orders_growth_pct": 57.8454
+          },
+          "test_b": {
+            "q4_total_sessions": 345610,
+            "mobile_sessions": 251806,
+            "mobile_converted_sessions": 8825,
+            "mobile_cvr_pct": 3.504682,
+            "desktop_sessions": 93804,
+            "desktop_converted_sessions": 3810,
+            "desktop_cvr_pct": 4.06166,
+            "diff_mobile_minus_desktop_pp": -0.556978,
+            "lower_device": "Mobile"
+          }
+        },
+        "test_a_metrics": {
+          "net_revenue_vnd_p1": 14265355000.0,
+          "net_revenue_vnd_p2": 22328139000.0,
+          "net_revenue_vnd_abs_diff": 8062784000.0,
+          "net_revenue_vnd_growth_pct": 56.520038,
+          "delivered_orders_p1": 24014,
+          "delivered_orders_p2": 37905,
+          "delivered_orders_abs_diff": 13891,
+          "delivered_orders_growth_pct": 57.845424
+        },
+        "test_b_comparison": {
+          "mobile_cvr_pct": 3.504682,
+          "desktop_cvr_pct": 4.06166,
+          "diff_mobile_minus_desktop_pp": -0.556978,
+          "abs_diff_pp": 0.556978,
+          "lower_conversion_device": "Mobile",
+          "higher_conversion_device": "Desktop",
+          "two_proportion_z_test": {
+            "p1_pct": 3.504682,
+            "p2_pct": 4.06166,
+            "diff_pp": -0.556978,
+            "abs_diff_pp": 0.556978,
+            "ci95_pp": [
+              -0.7023,
+              -0.4117
+            ],
+            "z": -7.7586,
+            "p_value": 8.659739592076221e-15
+          }
+        }
+      }
+    },
+    {
+      "criterion_id": "AC-05",
+      "title": "Không tái sử dụng nội dung câu trước; TEST B không lẫn doanh thu 2024-2025; Cache MISS/HIT chuẩn xác theo chữ ký tham số",
+      "status": "PASS",
+      "details": {
+        "responses_different": true,
+        "no_2024_2025_revenue_in_test_b": true,
+        "test_a_cache": {
+          "status": "MISS",
+          "per_tool_status": [
+            "MISS"
+          ],
+          "cache_keys_sha256": [
+            "9d2845ac794738bbfe4141ce7740e53026221d1e56e3fe1c6a7a1fd7ae23136f"
+          ]
+        },
+        "test_b_cache": {
+          "status": "MISS",
+          "per_tool_status": [
+            "MISS"
+          ],
+          "cache_keys_sha256": [
+            "e3eafc66dfb905944157f6a7e446d6cb8c4289e67c43d094749aabef0aa52351"
+          ]
+        },
+        "test_b_repeat_cache": {
+          "status": "HIT",
+          "per_tool_status": [
+            "HIT"
+          ],
+          "cache_keys_sha256": [
+            "e3eafc66dfb905944157f6a7e446d6cb8c4289e67c43d094749aabef0aa52351"
+          ]
+        }
+      }
+    },
+    {
+      "criterion_id": "AC-06",
+      "title": "Execution Trace ghi nhận đầy đủ 14 nhóm trường bắt buộc và lưu log JSONL thực thi",
+      "status": "PASS",
+      "details": {
+        "trace_fields_verified": [
+          "cache",
+          "data_query_tools_called",
+          "date_filters",
+          "detected_intent",
+          "dimension_filters",
+          "execution_id",
+          "final_answer_reference",
+          "normalized_question",
+          "original_question",
+          "python_calculation_functions",
+          "query_plan",
+          "row_counts",
+          "source_tables",
+          "validation_result"
+        ],
+        "jsonl_log_entries": 4
+      }
+    },
+    {
+      "criterion_id": "AC-07",
+      "title": "Câu hỏi ngoài phạm vi (Shopee/TikTok Shop Q4/2025) bị từ chối an toàn (0 bịa số liệu) & 30/30 TC chuẩn không hồi quy",
+      "status": "PASS",
+      "details": {
+        "out_of_scope_verdict": "REJECT_INSUFFICIENT_EVIDENCE",
+        "suggestions_count": 3,
+        "tc30_fail_count": 0
+      }
+    },
+    {
+      "criterion_id": "AC-08",
+      "title": "Tính bất biến SHA-256: 106/106 BG1–BG6 APPROVED + 13/13 BG7 v1.0 APPROVED + 13/13 BG8–BG9 APPROVED = 132/132 khớp 100%",
+      "status": "PASS",
+      "details": {
+        "BG1_to_BG6_APPROVED": 106,
+        "BG7_v1_0_APPROVED": 13,
+        "BG8_BG9_APPROVED": 13,
+        "grand_total_locked_approved": 132
+      }
+    }
+  ]
+}

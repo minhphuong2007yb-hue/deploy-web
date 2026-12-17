@@ -1,0 +1,27 @@
+# Raw source CSV datasets at project root (sessions.csv ~192MB, events.csv ~124MB exceed GitHub 100MB limit)
+/*.csv
+
+# Intermediate cleaning phases & quarantine mirrors (keep phase3_ckpt03 for live Unified_App & AI Agent)
+data/cleaned/phase1_auto_safe/
+data/cleaned/phase2_ckpt02_dedup/
+data/quarantine/
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# Secrets & local overrides
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key

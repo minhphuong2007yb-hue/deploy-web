@@ -1,0 +1,19 @@
+======================================================================================
+BG3.2 PHASE 0 & PHASE 1 AUTO_SAFE - INDEPENDENT VALIDATION LOG
+Timestamp: 2026-12-16 15:14:33
+======================================================================================
+[VAL-01] PASS | Đối chiếu số dòng trước/sau từng bảng (0 dòng bị xóa, 0 deduplicate)
+          Evidence: 10/10 bảng khớp tuyệt đối: raw=4,534,646 == working=4,534,646; vn_calendar=731 dòng; mismatches=0
+[VAL-02] PASS | Kiểm tra 64/64 cột gốc bất biến từng phần tử & siêu dữ liệu source_row_id/SHA-256
+          Evidence: verified_raw_cols=64/64 (mismatches=0); lineage_10_tables_ok=True
+[VAL-03] PASS | Kiểm tra kiểu dữ liệu, NULL, chuẩn hóa & logic dẫn xuất (CR-08..CR-12)
+          Evidence: CR-08=True (237,120 min-prec), CR-09=True (18->9), CR-10=True (394 lower->5), CR-11=True (2 ord + 5 ev in 2026), CR-12=True (65,315/65,315 == shipping_fee 299k rule)
+[VAL-04] PASS | Xác nhận KHÔNG thực thi CR-01..CR-07, CR-15..CR-22 & KHÔNG ghi Quarantine
+          Evidence: dups_intact(ss=4000:4000, ev=6000:6000, od=150:150, oi=242:242); 10x_uniq=145; spend_null=33; cid_null=1705614; no_phase2_cols=True; quarantine_files=0
+[VAL-05] PASS | Tính nhất quán lịch B2.5 (CR-14) & kiểm chứng LEFT JOIN 0 fan-out trên 5 bảng
+          Evidence: cal=731 unique, BF_US_Ref=2024-11-29/2025-11-28, fanout_errors=0, OOS_preserved(orders=2, events=5, others=0)
+[VAL-06] PASS | Xác minh SHA-256 của 10 CSV nguồn & 12 tệp baseline APPROVED (BG2 + BG3.1)
+          Evidence: raw_10_sha256_match=10/10; locked_baselines_match=12/12 (B2.5 4/4, B2.6 4/4, BG3.1 4/4)
+--------------------------------------------------------------------------------------
+INDEPENDENT VALIDATION SUMMARY: 6/6 PASSED | Elapsed: 8.15s | Exit: ALL_PASS
+======================================================================================

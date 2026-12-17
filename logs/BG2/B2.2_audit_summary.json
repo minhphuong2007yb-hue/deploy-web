@@ -1,0 +1,151 @@
+{
+  "duration_sec": 184.13,
+  "suspicious_checks": {
+    "dup_4000_sessions_impact": {
+      "duplicated_session_ids": 4000,
+      "events_rows_referencing_dup_sessions": 4621,
+      "orders_rows_referencing_dup_sessions": 126
+    },
+    "dup_6000_events_impact": {
+      "dup_events_by_name": {
+        "view_product": 4168,
+        "add_to_cart": 894,
+        "begin_checkout": 523,
+        "payment_submitted": 255,
+        "purchase": 160
+      },
+      "unique_purchase_sessions_in_events": 65165,
+      "unique_order_sessions_in_orders": 65165,
+      "purchase_sessions_matching_orders": 65165,
+      "purchase_sessions_not_in_orders": 0,
+      "order_sessions_not_in_purchase_events": 0
+    },
+    "dup_150_orders_impact": {
+      "duplicated_order_ids": 150,
+      "order_items_rows_referencing_dup_orders": 272,
+      "returns_rows_referencing_dup_orders": 9
+    },
+    "order_items_242_and_88_check": {
+      "orders_subtotal_mismatch_on_raw_oi": 0,
+      "abs_diff_vnd_on_raw_oi": 0.0,
+      "orders_subtotal_mismatch_if_drop_242_exact_dups": 240,
+      "abs_diff_vnd_if_drop_242_exact_dups": 76860000.0,
+      "exact_dup_oi_orders_also_in_returns": 27
+    },
+    "spend_nulls_and_email_campaigns": {
+      "null_spend_rows": 33,
+      "null_spend_by_campaign_channel": {
+        "Facebook Ads": 16,
+        "Google Ads": 10,
+        "TikTok Ads": 7
+      },
+      "null_spend_by_campaign_objective": {
+        "Tìm khách mới": 17,
+        "Tiếp thị lại": 12,
+        "Thương hiệu": 4
+      },
+      "campaigns_absent_from_ad_daily_spend": [
+        "CP043",
+        "CP044",
+        "CP045",
+        "CP046",
+        "CP047",
+        "CP048",
+        "CP049",
+        "CP050",
+        "CP051",
+        "CP052",
+        "CP053",
+        "CP054",
+        "CP055",
+        "CP056"
+      ],
+      "absent_campaigns_channels": {
+        "Email": 14
+      },
+      "sessions_referencing_14_email_campaigns": 7261
+    },
+    "out_of_scope_and_dec31_spike": {
+      "events_after_2025_count": 5,
+      "events_after_2025_sessions": [
+        "SS01973403",
+        "SS01973406",
+        "SS01973408",
+        "SS01973411"
+      ],
+      "orders_after_2025": [
+        {
+          "order_id": "DH0065164",
+          "session_id": "SS01973357",
+          "customer_id": "KH027638",
+          "order_ts": "2026-01-01 00:01:08",
+          "order_status": "Đã giao"
+        },
+        {
+          "order_id": "DH0065165",
+          "session_id": "SS01973361",
+          "customer_id": "KH031468",
+          "order_ts": "2026-01-01 00:02:44",
+          "order_status": "Đã giao"
+        }
+      ],
+      "customers_after_2025": [
+        {
+          "customer_id": "KH031468",
+          "first_order_date": "2026-01-01"
+        }
+      ],
+      "parent_session_start_for_2026_records": {
+        "SS01973406": "2025-12-31 23:58:30",
+        "SS01973403": "2025-12-31 23:57:45",
+        "SS01973357": "2025-12-31 23:41:24",
+        "SS01973361": "2025-12-31 23:43:11",
+        "SS01973411": "2025-12-31 23:59:54",
+        "SS01973408": "2025-12-31 23:59:26"
+      },
+      "returns_on_2025_12_31_count": 156,
+      "returns_on_2025_12_31_parent_order_ts_min_max": [
+        "2025-12-12 22:17:57",
+        "2025-12-31 23:04:45"
+      ],
+      "reviews_on_2025_12_31_count": 354
+    },
+    "sessions_channel_vs_campaigns_channel": {
+      "null_campaign_id_sessions_by_lower_traffic_channel": {
+        "trực tiếp (direct)": 258663,
+        "tự nhiên (organic)": 188443,
+        "email": 74134
+      },
+      "non_null_campaign_cross_mapping": {
+        "email": {
+          "Email": 7261
+        },
+        "facebook ads": {
+          "Facebook Ads": 451019
+        },
+        "google – từ khóa chung": {
+          "Google Ads": 302589
+        },
+        "google – từ khóa thương hiệu": {
+          "Google Ads": 165239
+        },
+        "kol/koc": {
+          "KOL/KOC": 20073
+        },
+        "tiktok ads": {
+          "TikTok Ads": 310379
+        },
+        "tiếp thị lại": {
+          "Facebook Ads": 199612
+        }
+      }
+    }
+  },
+  "counts": {
+    "ri_rows": 12,
+    "orphan_rows": 31,
+    "card_rows": 18,
+    "fanout_rows": 18,
+    "ret_oi_rows": 4
+  }
+}

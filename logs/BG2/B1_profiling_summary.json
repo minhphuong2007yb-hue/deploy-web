@@ -1,0 +1,318 @@
+{
+  "run_timestamp": "2026-12-15T15:23:14.038872",
+  "total_duration_sec": 85.35,
+  "tables": [
+    {
+      "logical_table": "campaigns",
+      "actual_file_name": "campaigns.csv",
+      "actual_relative_path": "campaigns.csv",
+      "in_data_raw": false,
+      "rows_pandas": 56,
+      "rows_independent_csv": 56,
+      "independent_match": true,
+      "cols": 6,
+      "columns": [
+        "campaign_id",
+        "channel",
+        "campaign_name",
+        "objective",
+        "start_date",
+        "end_date"
+      ],
+      "file_size_bytes": 4371,
+      "file_size_mb": 0.0042,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 56,
+      "read_status": "OK"
+    },
+    {
+      "logical_table": "ad_daily_spend",
+      "actual_file_name": "ad_daily_spend.csv",
+      "actual_relative_path": "ad_daily_spend.csv",
+      "in_data_raw": false,
+      "rows_pandas": 3677,
+      "rows_independent_csv": 3677,
+      "independent_match": true,
+      "cols": 5,
+      "columns": [
+        "date",
+        "campaign_id",
+        "spend_vnd",
+        "impressions",
+        "clicks"
+      ],
+      "file_size_bytes": 132718,
+      "file_size_mb": 0.1266,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 3677,
+      "read_status": "OK"
+    },
+    {
+      "logical_table": "sessions",
+      "actual_file_name": "sessions.csv",
+      "actual_relative_path": "sessions.csv",
+      "in_data_raw": false,
+      "rows_pandas": 1977412,
+      "rows_independent_csv": 1977412,
+      "independent_match": true,
+      "cols": 10,
+      "columns": [
+        "session_id",
+        "visitor_id",
+        "customer_id",
+        "session_start",
+        "device",
+        "site_version",
+        "traffic_channel",
+        "campaign_id",
+        "landing_page",
+        "pages_viewed"
+      ],
+      "file_size_bytes": 201418452,
+      "file_size_mb": 192.0876,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 1977412,
+      "read_status": "OK"
+    },
+    {
+      "logical_table": "events",
+      "actual_file_name": "events.csv",
+      "actual_relative_path": "events.csv",
+      "in_data_raw": false,
+      "rows_pandas": 2309330,
+      "rows_independent_csv": 2309330,
+      "independent_match": true,
+      "cols": 4,
+      "columns": [
+        "event_id",
+        "session_id",
+        "event_ts",
+        "event_name"
+      ],
+      "file_size_bytes": 129611242,
+      "file_size_mb": 123.6069,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 2309330,
+      "read_status": "OK"
+    },
+    {
+      "logical_table": "orders",
+      "actual_file_name": "orders.csv",
+      "actual_relative_path": "orders.csv",
+      "in_data_raw": false,
+      "rows_pandas": 65315,
+      "rows_independent_csv": 65315,
+      "independent_match": true,
+      "cols": 10,
+      "columns": [
+        "order_id",
+        "session_id",
+        "customer_id",
+        "order_ts",
+        "subtotal",
+        "discount",
+        "shipping_fee",
+        "total",
+        "payment_method",
+        "order_status"
+      ],
+      "file_size_bytes": 5876947,
+      "file_size_mb": 5.6047,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 65315,
+      "read_status": "OK"
+    },
+    {
+      "logical_table": "order_items",
+      "actual_file_name": "order_items.csv",
+      "actual_relative_path": "order_items.csv",
+      "in_data_raw": false,
+      "rows_pandas": 122968,
+      "rows_independent_csv": 122968,
+      "independent_match": true,
+      "cols": 5,
+      "columns": [
+        "order_id",
+        "sku",
+        "size",
+        "qty",
+        "unit_price"
+      ],
+      "file_size_bytes": 3348260,
+      "file_size_mb": 3.1931,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 122968,
+      "read_status": "OK"
+    },
+    {
+      "logical_table": "products",
+      "actual_file_name": "products.csv",
+      "actual_relative_path": "products.csv",
+      "in_data_raw": false,
+      "rows_pandas": 64,
+      "rows_independent_csv": 64,
+      "independent_match": true,
+      "cols": 5,
+      "columns": [
+        "sku",
+        "category",
+        "product_name",
+        "price",
+        "size_chart_version"
+      ],
+      "file_size_bytes": 3511,
+      "file_size_mb": 0.0033,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 64,
+      "read_status": "OK"
+    },
+    {
+      "logical_table": "customers",
+      "actual_file_name": "customers.csv",
+      "actual_relative_path": "customers.csv",
+      "in_data_raw": false,
+      "rows_pandas": 38369,
+      "rows_independent_csv": 38369,
+      "independent_match": true,
+      "cols": 6,
+      "columns": [
+        "customer_id",
+        "first_order_date",
+        "city",
+        "gender",
+        "birth_year",
+        "email_subscribed"
+      ],
+      "file_size_bytes": 1576973,
+      "file_size_mb": 1.5039,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 38369,
+      "read_status": "OK"
+    },
+    {
+      "logical_table": "returns",
+      "actual_file_name": "returns.csv",
+      "actual_relative_path": "returns.csv",
+      "in_data_raw": false,
+      "rows_pandas": 5845,
+      "rows_independent_csv": 5845,
+      "independent_match": true,
+      "cols": 7,
+      "columns": [
+        "return_id",
+        "order_id",
+        "sku",
+        "size",
+        "return_date",
+        "reason_text",
+        "refund_amount"
+      ],
+      "file_size_bytes": 483343,
+      "file_size_mb": 0.461,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 5845,
+      "read_status": "OK"
+    },
+    {
+      "logical_table": "product_reviews",
+      "actual_file_name": "product_reviews.csv",
+      "actual_relative_path": "product_reviews.csv",
+      "in_data_raw": false,
+      "rows_pandas": 11610,
+      "rows_independent_csv": 11610,
+      "independent_match": true,
+      "cols": 6,
+      "columns": [
+        "review_id",
+        "sku",
+        "customer_id",
+        "review_date",
+        "rating",
+        "review_text"
+      ],
+      "file_size_bytes": 828784,
+      "file_size_mb": 0.7904,
+      "encoding": "utf-8-sig (UTF-8 with BOM)",
+      "rows_read_success": 11610,
+      "read_status": "OK"
+    }
+  ],
+  "special_findings": {
+    "ad_daily_spend_nulls": {
+      "null_spend_rows": 33,
+      "null_spend_with_pos_impressions": 33,
+      "null_spend_with_pos_clicks": 33,
+      "affected_campaigns_count": 15,
+      "affected_campaigns": {
+        "CP020": 5,
+        "CP010": 4,
+        "CP006": 3,
+        "CP017": 3,
+        "CP019": 3,
+        "CP001": 2,
+        "CP004": 2,
+        "CP008": 2,
+        "CP011": 2,
+        "CP013": 2,
+        "CP005": 1,
+        "CP007": 1,
+        "CP014": 1,
+        "CP016": 1,
+        "CP018": 1
+      }
+    },
+    "events_purchase_single_table": {
+      "raw_purchase_rows": 65325,
+      "unique_purchase_event_id": 65165,
+      "unique_purchase_session_id": 65165,
+      "event_name_counts_raw": {
+        "view_product": 1595845,
+        "add_to_cart": 351241,
+        "begin_checkout": 194445,
+        "payment_submitted": 102474,
+        "purchase": 65325
+      },
+      "event_name_counts_dedup_event_id": {
+        "view_product": 1591677,
+        "add_to_cart": 350347,
+        "begin_checkout": 193922,
+        "payment_submitted": 102219,
+        "purchase": 65165
+      }
+    },
+    "orders_internal_formula": {
+      "raw_rows_10x_total": 145,
+      "raw_rows_other_mismatch": 0,
+      "unique_orders_10x_total": 145,
+      "unique_orders_10x_by_status": {
+        "Đã giao": 137,
+        "Hủy": 8
+      },
+      "unique_orders_10x_overstatement_all_vnd": 854253000.0,
+      "unique_orders_10x_overstatement_delivered_vnd": 795573000.0,
+      "freeship_ge_299k_ship0": 51178,
+      "freeship_lt_299k_ship25k": 13987,
+      "freeship_exceptions": 0
+    },
+    "order_items_duplicates": {
+      "exact_full_row_extra": 242,
+      "exact_full_row_groups": 241,
+      "exact_full_row_affected_orders": 240,
+      "same_oid_sku_size_exact_case_groups": 329,
+      "same_oid_sku_size_exact_case_extra": 330,
+      "same_oid_sku_size_diff_qty_exact_case": 88,
+      "same_oid_sku_size_diff_unit_price_exact_case": 0,
+      "same_oid_sku_size_upper_groups": 330,
+      "same_oid_sku_size_diff_qty_upper": 89,
+      "same_oid_sku_size_diff_price_upper": 0
+    }
+  },
+  "counts": {
+    "column_profile_rows": 64,
+    "missing_report_rows": 65,
+    "duplicate_report_rows": 34,
+    "identifier_profile_rows": 21,
+    "datetime_profile_rows": 9,
+    "quality_assessment_rows": 12
+  }
+}

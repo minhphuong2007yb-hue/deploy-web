@@ -1,0 +1,19 @@
+==========================================================================================
+BG3.2 CKPT-03 QUANTITY & ORDER VALUE REVIEW - READ-ONLY EXECUTION LOG
+Timestamp: 2026-12-16 15:33:51
+Input: Phase 2 CKPT-02 APPROVED working copy (data/cleaned/phase2_ckpt02_dedup/)
+Mode: READ-ONLY (0 mutations, 0 Quarantine writes, 0 deduplication)
+==========================================================================================
+
+--- 1. CR-04: ORDER_ITEMS COMPOSITE KEY & QTY ANALYSIS ---
+  [CR-04A Exact] groups=241 | extra_rows=242 | orders=240 | drop_delta=76,860,000 VND | freeship_crossover=53 | adjacent(gap<=5)=242
+  [CR-04B DiffQty] raw_groups=88 + case_collision=1 -> 89 | extra_rows=89 | orders=89 | keep_max_delta=28,229,000 VND | keep_min_delta=56,458,000 VND | freeship_crossover=9
+
+--- 2. CR-05: CROSS-TABLE ORDER_ITEMS <-> PRODUCTS, ORDERS, RETURNS ---
+  [CR-05] unit_price!=products.price: 0 | subtotal_mismatch: 0 | raw_size_mismatch: 19->norm:0 | shared_M2N=3 | 1_ret_multi_oi=17 | total_fanout_rows=+23 (refund_inflation=+6,668,000 VND)
+
+--- 3. CR-06: 145 ORDERS WITH 10x ORDERS.TOTAL ANOMALY ---
+  [CR-06] 1x=65,020 | 10x=145 (other=0) | oi_1x_match=145/145 | ship_lt299k_25k=30/30 | returns_on_145=10 (all <=1x: 10) | inflation_all=+854,253,000 VND (Delivered 137=+795,573,000 VND)
+------------------------------------------------------------------------------------------
+CKPT-03 EXCEPTION REGISTER WRITTEN: reports\BG3\BG3.2\BG3_2_CKPT03_EXCEPTION_REGISTER.csv (495 rows, 177,273 bytes) | Elapsed: 67.32s
+==========================================================================================

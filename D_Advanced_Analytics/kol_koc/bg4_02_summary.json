@@ -1,0 +1,23 @@
+{
+  "total_kol_campaigns": 22,
+  "clean_kol_campaigns": 16,
+  "supersale_overlapping_kol_campaigns": [
+    "CP021",
+    "CP026",
+    "CP031",
+    "CP033",
+    "CP037",
+    "CP042"
+  ],
+  "total_kol_spend_vnd": 692700000.0,
+  "total_tagged_sessions": 20044,
+  "total_tagged_orders": 588,
+  "total_tagged_net_rev_vnd": 329886000.0,
+  "clean_mean_7d_incremental_rev_vnd": 112210710.11,
+  "clean_mean_7d_ci95_low_vnd": 48459357.12,
+  "clean_mean_7d_ci95_high_vnd": 175962063.09,
+  "clean_sum_7d_incremental_rev_vnd": 1795371361.73,
+  "clean_sum_7d_untagged_lift_vnd": 1238658210.3,
+  "placebo_mean_7d_rev_vnd": -4092245.29,
+  "elapsed_sec": 4.39
+}

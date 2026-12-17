@@ -1,0 +1,52 @@
+======================================================================
+BG4 READINESS CHECK & BG3.2 CKPT-04 INTEGRITY VERIFICATION
+Timestamp: 2026-12-16 16:30:18
+Mode: READ-ONLY VERIFICATION (No BG4 analytics executed)
+======================================================================
+
+[1] CKPT-04 Deliverables & Contract SHA-256:
+  - BG3_2_CKPT04_FINAL_VALIDATION_REPORT.md: exists=True, size=10754, sha256=29edf2b2ec491ae666cf24d029401961d8d8c4491eb2c11e174ca188192bf8d4
+  - BG3_2_CKPT04_EXCEPTION_CLOSURE_REGISTER.csv: exists=True, size=7328, sha256=e8a7248dc8df1cdbc733b3cc7ab4d0489530ec508833a0370e829833e2e7a1f4
+  - BG3_2_CKPT04_VALIDATION_METRICS.json: exists=True, size=5167, sha256=de3f1a2808227936bc603549773e8f82c7799528158c39b527451d548ba7694d
+  - BG3_2_CKPT04_execution_log.txt: exists=True, size=2134, sha256=5e4e8e437ff279d17510c3c6b45b268f9bb35c291fa560e2516e3a549fa237df
+  - BG3_2_CR05_PREAGGREGATION_CONTRACT.md: exists=True, size=4010, sha256=130e7e54c080d9f65eb28da12c91bfd5ba3b467e5417bafc0620a64efda30a5f
+
+[2] Phase 3 Official Working Dataset Verification (data/cleaned/phase3_ckpt03/):
+  - order_items.parquet: rows=122,968, cols=12, sha_match=True
+  - orders.parquet: rows=65,165, cols=17, sha_match=True
+  - returns.parquet: rows=5,845, cols=11, sha_match=True
+  - campaigns.parquet: rows=56, cols=8, sha_match=True
+  - ad_daily_spend.parquet: rows=3,677, cols=7, sha_match=True
+  - sessions.parquet: rows=1,973,412, cols=16, sha_match=True
+  - events.parquet: rows=2,303,330, cols=7, sha_match=True
+  - products.parquet: rows=64, cols=7, sha_match=True
+  - customers.parquet: rows=38,369, cols=8, sha_match=True
+  - product_reviews.parquet: rows=11,610, cols=8, sha_match=True
+  - vn_calendar_2024_2025.parquet: rows=731, cols=21, sha_match=True
+  - order_items_preagg_by_sku_size.parquet (PreAgg): rows=122,637, cols=8, sha_match=True
+  - returns_preagg_by_sku_size.parquet (PreAgg): rows=5,842, cols=6, sha_match=True
+
+[3] Quarantine Files (QT-01..06): 12/12 present
+
+[4] BG1 KPI Dictionary: 23 KPIs parsed
+  - READY: 9
+  - READY (CORRECTED v1.1): 1
+  - READY (WITH 10x EXCEPTION RULE): 1
+  - BLOCKED (MISSING return_qty): 1
+  - READY (PROXY ONLY): 1
+  - READY (SENSITIVITY REQUIRED): 3
+  - READY (COHORT UNIFIED v1.1): 2
+  - READY (CENSORING UNIFIED v1.1): 1
+  - READY (180d & 240d CENSORING v1.1): 1
+  - READY (FREESHIP RULE VERIFIED v1.1): 1
+  - CONDITIONAL / QUASI-EXPERIMENTAL: 1
+  - BLOCKED (MISSING COGS & OPS COST): 1
+
+[5] D_Advanced_Analytics non-README analytical files count: 0 (Expected 0)
+
+[6] CR-07 Query-Layer Filter Check (orders 2026-01-01 preserved in Phase 3): 2 rows (['DH0065164', 'DH0065165'])
+
+======================================================================
+BG4 READINESS TECHNICAL CHECK: PASS (Phase 3 SHA match: 13/13, QT: 12/12, KPIs: 23)
+BG4 GATE STATUS: NOT_STARTED [LOCKED - Chờ lệnh triển khai & xử lý AUD-07]
+======================================================================

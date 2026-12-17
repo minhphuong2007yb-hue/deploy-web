@@ -1,0 +1,204 @@
+{
+  "timestamp_utc7": "2026-12-16 15:33:51",
+  "cr04": {
+    "total_order_items_rows": 122968,
+    "total_order_items_qty": 140425,
+    "total_order_items_amount_vnd": 41801579000.0,
+    "unit_price_conflict_groups": 0,
+    "exact_full_row_dups": {
+      "subtypes": {
+        "CR04A_EXACT_FULL_ROW_DUP": 241
+      },
+      "groups": 241,
+      "total_rows_in_groups": 483,
+      "extra_rows": 242,
+      "distinct_orders": 240,
+      "orders_by_status": {
+        "Đã giao": 221,
+        "Hủy": 19
+      },
+      "group_size_dist": {
+        "2": 240,
+        "3": 1
+      },
+      "qty_pattern_dist": {
+        "1|1": 236,
+        "2|2": 4,
+        "1|1|1": 1
+      },
+      "total_qty_in_groups": 491,
+      "extra_qty_if_dropped": 246,
+      "total_amount_in_groups_vnd": 153159000.0,
+      "extra_amount_if_dropped_all_vnd": 76860000.0,
+      "extra_amount_if_dropped_delivered_vnd": 70862000.0,
+      "extra_amount_if_dropped_cancelled_vnd": 5998000.0,
+      "freeship_299k_crossover_orders_if_dropped": 53,
+      "row_id_gap_min": 1,
+      "row_id_gap_median": 1.0,
+      "row_id_gap_max": 4,
+      "adjacent_consecutive_row_pairs": 242
+    },
+    "same_key_diff_qty": {
+      "raw_key_groups": 88,
+      "case_collision_extra_groups": 1,
+      "case_collision_details": [
+        {
+          "order_id": "DH0038924",
+          "sku": "CM001",
+          "raw_sizes": "m|M",
+          "qtys": "1|2",
+          "unit_price": 217000.0,
+          "source_row_ids": "73181|73183",
+          "order_status": "Đã giao"
+        }
+      ],
+      "normalized_key_total_groups": 89,
+      "total_rows_in_groups": 178,
+      "extra_rows": 89,
+      "distinct_orders": 89,
+      "orders_by_status": {
+        "Đã giao": 87,
+        "Hủy": 2
+      },
+      "qty_pattern_dist": {
+        "2|1": 46,
+        "1|2": 43
+      },
+      "total_qty_in_groups": 267,
+      "extra_qty_if_keep_max": 89,
+      "extra_qty_if_keep_min": 178,
+      "total_amount_in_groups_vnd": 84687000.0,
+      "delta_if_keep_max_all_vnd": 28229000.0,
+      "delta_if_keep_max_delivered_vnd": 27442000.0,
+      "delta_if_keep_max_cancelled_vnd": 787000.0,
+      "delta_if_keep_min_all_vnd": 56458000.0,
+      "delta_if_keep_min_delivered_vnd": 54884000.0,
+      "delta_if_keep_min_cancelled_vnd": 1574000.0,
+      "freeship_299k_crossover_orders_if_keep_max": 9,
+      "row_id_gap_min": 1,
+      "row_id_gap_median": 1.0,
+      "row_id_gap_max": 4,
+      "adjacent_consecutive_row_pairs": 89
+    },
+    "combined_norm_dup_distinct_orders": 329
+  },
+  "cr05": {
+    "oi_unit_price_vs_products_price_diff_rows": 0,
+    "orders_without_items": 0,
+    "orders_subtotal_vs_oi_mismatch_count": 0,
+    "returns_unmatched_raw_size": 19,
+    "returns_unmatched_normalized_size": 0,
+    "shared_m2n_keys_count": 3,
+    "shared_m2n_details": [
+      {
+        "order_id": "DH0004901",
+        "sku": "CM002",
+        "size_normalized": "M",
+        "oi_rows": 2,
+        "oi_qtys": "1|1",
+        "oi_unit_price": 246000.0,
+        "ret_rows": 2,
+        "ret_ids": "TH000405|TH000406",
+        "ret_refunds": "246000|246000",
+        "fanout_extra_rows_on_returns": 2
+      },
+      {
+        "order_id": "DH0042982",
+        "sku": "CM036",
+        "size_normalized": "M",
+        "oi_rows": 2,
+        "oi_qtys": "1|1",
+        "oi_unit_price": 86000.0,
+        "ret_rows": 2,
+        "ret_ids": "TH003624|TH003625",
+        "ret_refunds": "86000|86000",
+        "fanout_extra_rows_on_returns": 2
+      },
+      {
+        "order_id": "DH0052484",
+        "sku": "CM030",
+        "size_normalized": "L",
+        "oi_rows": 2,
+        "oi_qtys": "1|1",
+        "oi_unit_price": 584000.0,
+        "ret_rows": 2,
+        "ret_ids": "TH004542|TH004543",
+        "ret_refunds": "526000|526000",
+        "fanout_extra_rows_on_returns": 2
+      }
+    ],
+    "one_ret_multi_oi_keys_count": 17,
+    "multi_ret_one_oi_keys_count": 0,
+    "total_returns_left_join_oi_fanout_extra_rows": 23,
+    "total_returns_left_join_oi_refund_inflation_vnd": 6668000.0,
+    "returns_on_cancelled_orders": 0,
+    "refund_vs_unit_price": {
+      "eq_1_unit_price": 3765,
+      "lt_1_unit_price": 2080,
+      "gt_1_unit_price": 0,
+      "ret_sum_refund_gt_oi_line_total_keys": 0
+    }
+  },
+  "cr06": {
+    "total_phase2_orders": 65165,
+    "exact_1x_orders": 65020,
+    "exact_10x_orders": 145,
+    "other_formula_mismatch_orders": 0,
+    "status_breakdown": {
+      "Đã giao": 137,
+      "Hủy": 8
+    },
+    "payment_method_breakdown": {
+      "COD": 55,
+      "Ví điện tử": 37,
+      "Thẻ": 31,
+      "Chuyển khoản": 22
+    },
+    "year_breakdown": {
+      "2025": 83,
+      "2024": 62
+    },
+    "oi_subtotal_1x_match_count": 145,
+    "shipping_fee_1x_proof": {
+      "lt_299k_orders": 30,
+      "lt_299k_with_25k_shipping": 30,
+      "ge_299k_orders": 115,
+      "ge_299k_with_0_shipping": 115
+    },
+    "returns_on_145_orders": {
+      "return_rows": 10,
+      "refund_le_1x_expected_total": 10,
+      "max_refund_on_145_vnd": 584000.0
+    },
+    "overlap_with_cr04_orders": [],
+    "financials_vnd": {
+      "all_145_raw_total": 949170000.0,
+      "all_145_expected_1x_total": 94917000.0,
+      "all_145_inflation_9x": 854253000.0,
+      "delivered_137_raw_total": 883970000.0,
+      "delivered_137_expected_1x_total": 88397000.0,
+      "delivered_137_inflation_9x": 795573000.0,
+      "cancelled_8_raw_total": 65200000.0,
+      "cancelled_8_expected_1x_total": 6520000.0,
+      "cancelled_8_inflation_9x": 58680000.0
+    }
+  },
+  "financial_hypotheses": {
+    "phase2_all_65165_orders": {
+      "subtotal_sum_vnd": 41801579000.0,
+      "discount_sum_vnd": 1749876000.0,
+      "shipping_fee_sum_vnd": 349675000.0,
+      "raw_total_sum_vnd": 41255631000.0,
+      "expected_total_1x_sum_vnd": 40401378000.0
+    },
+    "phase2_delivered_61921_orders": {
+      "count": 61921,
+      "subtotal_sum_vnd": 39759405000.0,
+      "discount_sum_vnd": 1662097000.0,
+      "shipping_fee_sum_vnd": 332175000.0,
+      "raw_total_sum_vnd": 39225056000.0,
+      "expected_total_1x_sum_vnd": 38429483000.0,
+      "returns_total_refund_vnd": 1835367000.0
+    }
+  }
+}

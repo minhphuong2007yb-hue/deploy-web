@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1960 1220" width="1960" height="1220">
+<defs>
+  <filter id="softShadow" x="-8%" y="-8%" width="116%" height="120%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+  </filter>
+  <marker id="arrowBlue" viewBox="0 0 12 12" refX="10.2" refY="6" markerWidth="8.5" markerHeight="8.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#1D6FA5"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1960" height="1220" fill="#FFFFFF"/>
+<rect x="14" y="14" width="1932" height="1192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="15" y="15" width="1930" height="76" rx="11" fill="#F8FAFC"/>
+<line x1="15" y1="91" x2="1945" y2="91" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="34" y="29" width="6" height="48" rx="3" fill="#1868A8"/>
+<text x="52" y="49" fill="#0F172A" font-size="22px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">SƠ ĐỒ 4 (PF-04): SƠ ĐỒ PHỐI HỢP LIÊN PHÒNG BAN XỬ LÝ SỤT GIẢM PHỄU (SWIMLANE)</text>
+<text x="52" y="73" fill="#475569" font-size="13.5px" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">Cảnh báo phễu giảm → Product kiểm tra → IT sửa lỗi → Marketing điều chỉnh ngân sách → Đo lại chuyển đổi (Phân làn rõ bộ phận &amp; người chịu trách nhiệm)</text>
+<rect x="1702" y="33" width="224" height="36" rx="18" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+<text x="1814" y="51" text-anchor="middle" dominant-baseline="central" fill="#1868A8" font-size="12.5px" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">CM-GRW-DA-10 • BG8 v1.2</text>
+<g id="swimlanes">
+<rect x="28" y="108.0" width="1904" height="250.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+<rect x="28" y="108.0" width="252" height="250.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+<rect x="28" y="108.0" width="7" height="250.0" fill="#1868A8"/>
+<text x="158" y="222.0" text-anchor="middle" dominant-baseline="central" fill="#0F172A" font-size="12.5px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">LÀN 1: BI &amp; ANALYTICS</text>
+<text x="158" y="246.0" text-anchor="middle" dominant-baseline="central" fill="#475569" font-size="10.8px" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Chịu trách nhiệm: BI Lead / Data Analyst</text>
+<rect x="28" y="358.0" width="1904" height="250.0" fill="#FAFCFF" stroke="#CBD5E1" stroke-width="1.3"/>
+<rect x="28" y="358.0" width="252" height="250.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+<rect x="28" y="358.0" width="7" height="250.0" fill="#27A86E"/>
+<text x="158" y="472.0" text-anchor="middle" dominant-baseline="central" fill="#0F172A" font-size="12.5px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">LÀN 2: SẢN PHẨM SỐ (PRODUCT)</text>
+<text x="158" y="496.0" text-anchor="middle" dominant-baseline="central" fill="#475569" font-size="10.8px" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Chịu trách nhiệm: Digital Product Manager</text>
+<rect x="28" y="608.0" width="1904" height="250.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+<rect x="28" y="608.0" width="252" height="250.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+<rect x="28" y="608.0" width="7" height="250.0" fill="#1868A8"/>
+<text x="158" y="722.0" text-anchor="middle" dominant-baseline="central" fill="#0F172A" font-size="12.5px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">LÀN 3: CÔNG NGHỆ / IT &amp; QA</text>
+<text x="158" y="746.0" text-anchor="middle" dominant-baseline="central" fill="#475569" font-size="10.8px" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Chịu trách nhiệm: Engineering Lead &amp; QA</text>
+<rect x="28" y="858.0" width="1904" height="250.0" fill="#FAFCFF" stroke="#CBD5E1" stroke-width="1.3"/>
+<rect x="28" y="858.0" width="252" height="250.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+<rect x="28" y="858.0" width="7" height="250.0" fill="#F0444D"/>
+<text x="158" y="972.0" text-anchor="middle" dominant-baseline="central" fill="#0F172A" font-size="12.5px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">LÀN 4: MARKETING &amp; HITL</text>
+<text x="158" y="996.0" text-anchor="middle" dominant-baseline="central" fill="#475569" font-size="10.8px" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Chịu trách nhiệm: Growth Lead &amp; Giám đốc</text>
+</g>
+<g id="connectors">
+<path id="edge_0" d="M 497.0 233.0 L 538.0 233.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_1" d="M 750.0 233.0 L 788.0 233.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_2" d="M 1020.0 233.0 L 1063.0 233.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_3" d="M 904.0 301.0 L 904.0 439.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_4" d="M 904.0 527.0 L 904.0 689.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_5" d="M 1018.0 733.0 L 1052.0 733.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_6" d="M 1168.0 664.0 L 1168.0 526.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_7" d="M 1055.0 483.0 L 1018.0 483.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_8" d="M 1168.0 802.0 L 1168.0 938.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_9" d="M 1286.0 983.0 L 1325.0 983.0 L 1325.0 233.0 L 1366.0 233.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_10" d="M 1482.0 277.0 L 1482.0 414.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_11" d="M 1482.0 552.0 L 1482.0 690.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_12" d="M 1482.0 776.0 L 1482.0 950.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_13" d="M 1600.0 483.0 L 1780.0 483.0 L 1780.0 690.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+<path id="edge_14" d="M 1780.0 776.0 L 1780.0 950.0" fill="none" stroke="#1D6FA5" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+</g>
+<g id="nodes">
+<g id="node_S_ALERT" filter="url(#softShadow)">
+<rect x="295.0" y="200.0" width="202.0" height="66.0" rx="33.0" ry="33.0" fill="#F0444D" stroke="#D9323B" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="396.0" y="224.0" font-weight="800" dominant-baseline="central">Bắt đầu: Phát hiện</tspan><tspan x="396.0" y="242.0" font-weight="600" dominant-baseline="central">Cảnh báo Phễu Giảm</tspan></text>
+</g>
+<g id="node_D_ALERT" filter="url(#softShadow)">
+<polygon points="547.0,190.0 759.0,190.0 741.0,276.0 529.0,276.0" fill="#EBF5FF" stroke="#1868A8" stroke-width="2.1" stroke-linejoin="round"/>
+<text text-anchor="middle" fill="#0F2942" font-size="13px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="644.0" y="215.0" font-weight="700" dominant-baseline="central">Dữ liệu Cảnh báo Phễu</tspan><tspan x="644.0" y="233.0" font-weight="600" dominant-baseline="central">Checkout→Payment giảm</tspan><tspan x="644.0" y="251.0" font-weight="600" dominant-baseline="central">(mobile-3.2: -19,47 pp)</tspan></text>
+</g>
+<g id="node_CHK_NOISE" filter="url(#softShadow)">
+<polygon points="904.0,165.0 1020.0,233.0 904.0,301.0 788.0,233.0" fill="#27A86E" stroke="#1E8A59" stroke-width="1.6" stroke-linejoin="round"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="13px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="904.0" y="216.0" font-weight="700" dominant-baseline="central">Kiểm định DiD &amp; CMH:</tspan><tspan x="904.0" y="233.0" font-weight="600" dominant-baseline="central">Lỗi do phiên bản</tspan><tspan x="904.0" y="250.0" font-weight="600" dominant-baseline="central">(không phải mùa vụ)?</tspan></text>
+</g>
+<g id="node_END_NOISE" filter="url(#softShadow)">
+<rect x="1063.0" y="200.0" width="210.0" height="66.0" rx="33.0" ry="33.0" fill="#F0444D" stroke="#D9323B" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1168.0" y="224.0" font-weight="800" dominant-baseline="central">Kết thúc: Ghi nhận</tspan><tspan x="1168.0" y="242.0" font-weight="600" dominant-baseline="central">Biến động Mùa vụ</tspan></text>
+</g>
+<g id="node_REMEASURE" filter="url(#softShadow)">
+<rect x="1366.0" y="189.0" width="232.0" height="88.0" rx="3.5" ry="3.5" fill="#1868A8" stroke="#125388" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1482.0" y="214.5" font-weight="700" dominant-baseline="central">Đo lại Chuyển đổi (BI)</tspan><tspan x="1482.0" y="233.0" font-weight="600" dominant-baseline="central">Đo Presence &amp; Strict</tspan><tspan x="1482.0" y="251.5" font-weight="600" dominant-baseline="central">(CR-16; 3.3 = 55,35%)</tspan></text>
+</g>
+<g id="node_PROD_CHK" filter="url(#softShadow)">
+<rect x="790.0" y="439.0" width="228.0" height="88.0" rx="3.5" ry="3.5" fill="#1868A8" stroke="#125388" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="904.0" y="464.5" font-weight="700" dominant-baseline="central">Product Kiểm tra</tspan><tspan x="904.0" y="483.0" font-weight="600" dominant-baseline="central">Khoanh vùng mobile-3.2</tspan><tspan x="904.0" y="501.5" font-weight="600" dominant-baseline="central">&amp; báo hãm scale traffic</tspan></text>
+</g>
+<g id="node_PROD_ROLL" filter="url(#softShadow)">
+<rect x="1055.0" y="440.0" width="226.0" height="86.0" rx="3.5" ry="3.5" fill="#1868A8" stroke="#125388" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1168.0" y="464.5" font-weight="700" dominant-baseline="central">Rà soát Lại &amp; Rollback</tspan><tspan x="1168.0" y="483.0" font-weight="600" dominant-baseline="central">Bổ sung đặc tả lỗi cổng</tspan><tspan x="1168.0" y="501.5" font-weight="600" dominant-baseline="central">thanh toán (GAP-BG8-02)</tspan></text>
+</g>
+<g id="node_CHK_RECOV" filter="url(#softShadow)">
+<polygon points="1482.0,414.0 1600.0,483.0 1482.0,552.0 1364.0,483.0" fill="#27A86E" stroke="#1E8A59" stroke-width="1.6" stroke-linejoin="round"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="13px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1482.0" y="466.0" font-weight="700" dominant-baseline="central">CVR Đã Phục hồi</tspan><tspan x="1482.0" y="483.0" font-weight="600" dominant-baseline="central">về ngưỡng nền</tspan><tspan x="1482.0" y="500.0" font-weight="600" dominant-baseline="central">(≥ 54,10%)?</tspan></text>
+</g>
+<g id="node_IT_FIX" filter="url(#softShadow)">
+<rect x="790.0" y="689.0" width="228.0" height="88.0" rx="3.5" ry="3.5" fill="#1868A8" stroke="#125388" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="904.0" y="714.5" font-weight="700" dominant-baseline="central">IT Sửa lỗi Kỹ thuật</tspan><tspan x="904.0" y="733.0" font-weight="600" dominant-baseline="central">Vá luồng thanh toán,</tspan><tspan x="904.0" y="751.5" font-weight="600" dominant-baseline="central">thêm telemetry &amp; Canary</tspan></text>
+</g>
+<g id="node_CHK_QA" filter="url(#softShadow)">
+<polygon points="1168.0,664.0 1284.0,733.0 1168.0,802.0 1052.0,733.0" fill="#27A86E" stroke="#1E8A59" stroke-width="1.6" stroke-linejoin="round"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="13px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1168.0" y="716.0" font-weight="700" dominant-baseline="central">QA Staging &amp; Canary</tspan><tspan x="1168.0" y="733.0" font-weight="600" dominant-baseline="central">10% → 50% → 100%</tspan><tspan x="1168.0" y="750.0" font-weight="600" dominant-baseline="central">đạt chuẩn kỹ thuật?</tspan></text>
+</g>
+<g id="node_IT_REOPEN" filter="url(#softShadow)">
+<rect x="1368.0" y="690.0" width="228.0" height="86.0" rx="3.5" ry="3.5" fill="#1868A8" stroke="#125388" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1482.0" y="714.5" font-weight="700" dominant-baseline="central">Kích hoạt Rollback Khẩn</tspan><tspan x="1482.0" y="733.0" font-weight="600" dominant-baseline="central">Quay về bản ổn định</tspan><tspan x="1482.0" y="751.5" font-weight="600" dominant-baseline="central">&amp; mở phiếu sửa lại</tspan></text>
+</g>
+<g id="node_D_SIGN" filter="url(#softShadow)">
+<polygon points="1681.0,690.0 1897.0,690.0 1879.0,776.0 1663.0,776.0" fill="#EBF5FF" stroke="#1868A8" stroke-width="2.1" stroke-linejoin="round"/>
+<text text-anchor="middle" fill="#0F2942" font-size="13px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1780.0" y="715.0" font-weight="700" dominant-baseline="central">Hồ sơ Nghiệm thu CVR</tspan><tspan x="1780.0" y="733.0" font-weight="600" dominant-baseline="central">Lưu kết quả phục hồi</tspan><tspan x="1780.0" y="751.0" font-weight="600" dominant-baseline="central">&amp; hiệu quả ngân sách</tspan></text>
+</g>
+<g id="node_MKT_ADJ" filter="url(#softShadow)">
+<rect x="1050.0" y="938.0" width="236.0" height="90.0" rx="3.5" ry="3.5" fill="#1868A8" stroke="#125388" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1168.0" y="964.5" font-weight="700" dominant-baseline="central">Marketing Chỉnh Ngân sách</tspan><tspan x="1168.0" y="983.0" font-weight="600" dominant-baseline="central">Hãm khi lỗi; sau vá chạy</tspan><tspan x="1168.0" y="1001.5" font-weight="600" dominant-baseline="central">thí điểm S1 + Geo-lift</tspan></text>
+</g>
+<g id="node_END_ROLL" filter="url(#softShadow)">
+<rect x="1375.0" y="950.0" width="214.0" height="66.0" rx="33.0" ry="33.0" fill="#F0444D" stroke="#D9323B" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1482.0" y="974.0" font-weight="800" dominant-baseline="central">Kết thúc: Giữ Bản</tspan><tspan x="1482.0" y="992.0" font-weight="600" dominant-baseline="central">Ổn định &amp; Vá lại</tspan></text>
+</g>
+<g id="node_END_DONE" filter="url(#softShadow)">
+<rect x="1672.0" y="950.0" width="216.0" height="66.0" rx="33.0" ry="33.0" fill="#F0444D" stroke="#D9323B" stroke-width="1.5"/>
+<text text-anchor="middle" fill="#FFFFFF" font-size="14px" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif"><tspan x="1780.0" y="974.0" font-weight="800" dominant-baseline="central">Kết thúc: Hoàn tất</tspan><tspan x="1780.0" y="992.0" font-weight="600" dominant-baseline="central">Khắc phục &amp; Tối ưu</tspan></text>
+</g>
+</g>
+<g id="edge_labels"><g id="edge_lbl_2"><rect x="1006.5" y="221.5" width="59.0" height="23.0" rx="11" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/><text x="1036.0" y="233.0" text-anchor="middle" dominant-baseline="central" fill="#B91C1C" font-size="11.8px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">KHÔNG</text></g><g id="edge_lbl_3"><rect x="880.0" y="346.5" width="48.0" height="23.0" rx="11" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.35"/><text x="904.0" y="358.0" text-anchor="middle" dominant-baseline="central" fill="#166534" font-size="11.8px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">CÓ</text></g><g id="edge_lbl_6"><rect x="1122.1" y="596.5" width="91.8" height="23.0" rx="11" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/><text x="1168.0" y="608.0" text-anchor="middle" dominant-baseline="central" fill="#B91C1C" font-size="11.8px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">KHÔNG ĐẠT</text></g><g id="edge_lbl_8"><rect x="1144.0" y="846.5" width="48.0" height="23.0" rx="11" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.35"/><text x="1168.0" y="858.0" text-anchor="middle" dominant-baseline="central" fill="#166534" font-size="11.8px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">ĐẠT</text></g><g id="edge_lbl_11"><rect x="1436.1" y="596.5" width="91.8" height="23.0" rx="11" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/><text x="1482.0" y="608.0" text-anchor="middle" dominant-baseline="central" fill="#B91C1C" font-size="11.8px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">KHÔNG ĐẠT</text></g><g id="edge_lbl_13"><rect x="1646.0" y="471.5" width="48.0" height="23.0" rx="11" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.35"/><text x="1670.0" y="483.0" text-anchor="middle" dominant-baseline="central" fill="#166534" font-size="11.8px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">ĐẠT</text></g></g>
+<g id="legend">
+  <rect x="28" y="1148" width="1904" height="46" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="48" y="1171" dominant-baseline="central" fill="#0F172A" font-size="12.5px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">CHÚ GIẢI KÝ HIỆU:</text>
+  <rect x="195" y="1158" width="74" height="26" rx="13" fill="#F0444D"/>
+  <text x="232" y="1171" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF" font-size="11px" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">Bắt đầu</text>
+  <text x="279" y="1171" dominant-baseline="central" fill="#475569" font-size="12px" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Bắt đầu / Kết thúc</text>
+  <rect x="425" y="1158" width="76" height="26" rx="3" fill="#1868A8"/>
+  <text x="463" y="1171" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF" font-size="11px" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">Xử lý</text>
+  <text x="511" y="1171" dominant-baseline="central" fill="#475569" font-size="12px" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Quy trình xử lý</text>
+  <polygon points="665,1156 707,1171 665,1186 623,1171" fill="#27A86E"/>
+  <text x="717" y="1171" dominant-baseline="central" fill="#475569" font-size="12px" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Điều kiện quyết định</text>
+  <polygon points="884,1158 958,1158 946,1184 872,1184" fill="#EBF5FF" stroke="#1868A8" stroke-width="1.9"/>
+  <text x="915" y="1171" text-anchor="middle" dominant-baseline="central" fill="#0F2942" font-size="10.5px" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">Dữ liệu</text>
+  <text x="968" y="1171" dominant-baseline="central" fill="#475569" font-size="12px" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Dữ liệu vào / ra / lưu trữ</text>
+  <line x1="1150" y1="1171" x2="1225" y2="1171" stroke="#1D6FA5" stroke-width="2.3" marker-end="url(#arrowBlue)"/>
+  <rect x="1238" y="1160" width="46" height="22" rx="11" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.3"/>
+  <text x="1261" y="1171" text-anchor="middle" dominant-baseline="central" fill="#166534" font-size="11px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">ĐẠT</text>
+  <rect x="1290" y="1160" width="84" height="22" rx="11" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.3"/>
+  <text x="1332" y="1171" text-anchor="middle" dominant-baseline="central" fill="#B91C1C" font-size="11px" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">KHÔNG ĐẠT</text>
+  <text x="1386" y="1171" dominant-baseline="central" fill="#475569" font-size="12px" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Luồng điều hướng &amp; Nhánh rẽ (CÓ / KHÔNG)</text>
+</g>
+</svg>

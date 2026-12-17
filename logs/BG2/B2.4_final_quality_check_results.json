@@ -1,0 +1,80 @@
+{
+  "check_1_event_timestamp": {
+    "raw_event_rows": 2309330,
+    "dedup_event_rows": 2303330,
+    "raw_session_event_type_gt1": 6000,
+    "dedup_session_event_type_gt1": 0,
+    "dedup_max_same_event_type_per_session": 1,
+    "total_out_of_order_pairs": 98269,
+    "session_presence_counts": {
+      "view_product": 1591677,
+      "add_to_cart": 350347,
+      "begin_checkout": 193922,
+      "payment_submitted": 102219,
+      "purchase": 65165
+    },
+    "session_strict_chronological_counts": {
+      "view_product": 1591677,
+      "add_to_cart": 346499,
+      "begin_checkout": 151683,
+      "payment_submitted": 50747,
+      "purchase": 16939
+    }
+  },
+  "check_2_funnel_separation": {
+    "session_funnel_orders_in_seq_col_before_fix": 3,
+    "visitor_funnel_orders_in_seq_col_before_fix": 3
+  },
+  "check_3_customer_id_observed_pattern": {
+    "first_orders_sess_cid_null": 38369,
+    "first_orders_sess_cid_nonnull": 0,
+    "repeat_orders_sess_cid_null": 0,
+    "repeat_orders_sess_cid_nonnull": 26796,
+    "logged_in_sessions_total": 271283,
+    "logged_in_sessions_no_order": 0,
+    "logged_in_sessions_before_1st_order": 0,
+    "logged_in_sessions_at_1st_order_sid": 0,
+    "logged_in_sessions_after_1st_order": 271283,
+    "buyers_without_logged_in_session": 4863,
+    "sessions_after_1st_order_for_those_4863_buyers": 479
+  },
+  "check_4_step_timings": {
+    "view_product->add_to_cart": {
+      "n": 350347,
+      "min": -34.0,
+      "median": 129.0,
+      "mean": 129.23,
+      "max": 292.0,
+      "neg_count": 3848,
+      "neg_rate_pct": 1.0983
+    },
+    "add_to_cart->begin_checkout": {
+      "n": 193922,
+      "min": -242.0,
+      "median": 131.0,
+      "mean": 130.44,
+      "max": 511.0,
+      "neg_count": 40107,
+      "neg_rate_pct": 20.682
+    },
+    "begin_checkout->payment_submitted": {
+      "n": 102219,
+      "min": -450.0,
+      "median": 129.0,
+      "mean": 128.9,
+      "max": 710.0,
+      "neg_count": 31239,
+      "neg_rate_pct": 30.5609
+    },
+    "payment_submitted->purchase": {
+      "n": 65165,
+      "min": -679.0,
+      "median": 127.0,
+      "mean": 128.98,
+      "max": 930.0,
+      "neg_count": 23075,
+      "neg_rate_pct": 35.4101
+    }
+  },
+  "duration_sec": 15.51
+}

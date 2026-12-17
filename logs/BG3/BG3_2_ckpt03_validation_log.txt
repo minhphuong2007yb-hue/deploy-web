@@ -1,0 +1,21 @@
+==========================================================================================
+BG3.2 CKPT-03 QUANTITY & ORDER VALUE REVIEW - INDEPENDENT VALIDATION LOG
+Timestamp: 2026-12-16 15:38:15
+==========================================================================================
+[CK3-01] PASS | Cấu trúc, độ phủ & tính không tự chọn của BG3_2_CKPT03_EXCEPTION_REGISTER.csv
+         Evidence: rows=495, cols=15, rule_counts={'CR-04': 330, 'CR-06': 145, 'CR-05': 20}, empty=0, all_pending=True, reversible_multi_opts=True
+[CK3-02] PASS | Đối chiếu độc lập số liệu CR-04, CR-05, CR-06 trực tiếp từ Phase 2 Parquet
+         Evidence: CR04(242 extra=242, drop_delta=76,860,000, norm_groups=330, diff_qty=89); CR05(shared_M2N=3); CR06(1x=65020, 10x=145, infl=854,253,000)
+[CK3-03] PASS | Phân tách rõ Evidence / Inference / Giới hạn bằng chứng & phương án đảo ngược trong báo cáo
+         Evidence: required_markers_present=True (9/9)
+[CK3-04] PASS | Xác nhận CHƯA thực thi CR-04/05/06, CHƯA tạo QT-04..07 & CHƯA tạo thư mục Phase 3
+         Evidence: quarantine_unchanged=True; cleaned_dirs=['phase1_auto_safe', 'phase2_ckpt02_dedup']
+[CK3-05] PASS | Bất biến SHA-256 trên toàn bộ 59 tệp (10 CSV nguồn + Phase 1 + Phase 2 + QT-01..03 + Baselines)
+         Evidence: total_immutable=59/59 (raw=10/10, P1=11/11, P2=11/11, QT01..03=6/6, docs_manifests=21/21)
+------------------------------------------------------------------------------------------
+CKPT-03 ARTIFACT CHECKSUMS (SHA-256):
+  reports\BG3\BG3.2\BG3_2_CKPT03_QUANTITY_ORDER_VALUE_REVIEW.md | 20,949 bytes | 99f2ae09b791fe767978c4ad02f041e6825b368ddb022a9e0fc306963e2f77a3
+  reports\BG3\BG3.2\BG3_2_CKPT03_EXCEPTION_REGISTER.csv | 177,273 bytes | b84502dbea0523044010fafdf65245de55cb81cca321dc772cf559a20b934d41
+------------------------------------------------------------------------------------------
+CKPT-03 VALIDATION SUMMARY: 5/5 PASSED | Elapsed: 0.74s | Exit: ALL_PASS
+==========================================================================================

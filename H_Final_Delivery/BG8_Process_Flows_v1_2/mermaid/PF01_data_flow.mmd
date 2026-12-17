@@ -1,0 +1,31 @@
+flowchart LR
+    classDef startEnd fill:#F0444D,stroke:#D9323B,color:#FFFFFF,font-weight:bold;
+    classDef proc fill:#1868A8,stroke:#125388,color:#FFFFFF,font-weight:bold;
+    classDef dec fill:#27A86E,stroke:#1E8A59,color:#FFFFFF,font-weight:bold;
+    classDef dataNode fill:#EBF5FF,stroke:#1868A8,stroke-width:2px,color:#0F2942,font-weight:bold;
+
+    START(["Bắt đầu Pipeline"]):::startEnd
+    RAW[/"Hệ thống Nguồn: 10 CSV gốc (4,53M dòng) + Lịch VN (731 ngày)"/]:::dataNode
+    INGEST["Tiếp nhận Dữ liệu: Đọc Read-Only & Khóa SHA-256"]:::proc
+    CHK_DQ{"Kiểm tra Schema, PK/FK & Đối soát B1–B2.3?"}:::dec
+    ERR_SCHEMA["Ghi Sổ Ngoại lệ & Báo Data Steward (HITL)"]:::proc
+    END_HALT(["Dừng Pipeline (Chờ xử lý HITL)"]):::startEnd
+    CLEAN["Làm sạch AUTO_SAFE: Chuẩn hóa CR-08..CR-14"]:::proc
+    CHK_ANOM{"Có bản sao trùng / ngoại lệ CR-01..06?"}:::dec
+    QT_STORE[/"Kho Quarantine QT-01..06 (Tách 10.150 dòng & Mirror)"/]:::dataNode
+    PROCESS["Xử lý & Tổng hợp: OPT-4A/5A/6A, Pre-Agg CR-05 & Lọc CR-07"]:::proc
+    PARQUET[/"Dữ liệu Phân tích: 13 Bảng Parquet Phase 3 & BG4–BG5"/]:::dataNode
+    CHK_RECON{"Đối soát 10/10 chỉ tiêu khớp BG5 (lệch = 0)?"}:::dec
+    ERR_RECON["Chặn xuất bản & Truy vết sai số"]:::proc
+    END_BLOCK(["Tạm dừng Xuất bản"]):::startEnd
+    DASH["Kết xuất Dashboard F (3 Trang + Nhãn KPI & Disclaimer)"]:::proc
+    END_OK(["Kết thúc: Dashboard Sẵn sàng (Port 8500)"]):::startEnd
+
+    START --> RAW --> INGEST --> CHK_DQ
+    CHK_DQ -- "KHÔNG ĐẠT" --> ERR_SCHEMA --> END_HALT
+    CHK_DQ -- "ĐẠT" --> CLEAN --> CHK_ANOM
+    CHK_ANOM -- "CÓ" --> QT_STORE --> PROCESS
+    CHK_ANOM -- "KHÔNG" --> PROCESS
+    PROCESS --> PARQUET --> CHK_RECON
+    CHK_RECON -- "KHÔNG ĐẠT" --> ERR_RECON --> END_BLOCK
+    CHK_RECON -- "ĐẠT" --> DASH --> END_OK

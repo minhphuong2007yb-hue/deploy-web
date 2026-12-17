@@ -1,0 +1,66 @@
+====================================================================================
+BG2 FINAL AUDIT & CLOSURE - INDEPENDENT VERIFICATION LOG
+Timestamp: 2026-12-16 14:45:39
+Mode: Read-only inspection of B1-B2.6 artifacts, logs, SHA-256 baselines & governance
+====================================================================================
+
+--- AUDIT CHECK MATRIX ---
+[AUD-01] PASS                   | Đầy đủ tệp sản phẩm, script & execution log B1–B2.6
+         Evidence: 62/62 tệp tồn tại & >0 bytes ({'B1': '9/9', 'B2.1': '6/6', 'B2.2': '9/9', 'B2.3': '11/11', 'B2.4': '11/11', 'B2.5': '9/9', 'B2.6': '7/7'}); thiếu=0, rỗng=0
+[AUD-02] PASS                   | Bảo toàn toàn bộ phiên bản lưu trữ cũ (v1.0_archive)
+         Evidence: B2.2_v1.0=6/6, B2.3_v1.0=1/1, B2.4_v1.0=4/4, B2.5_v1.0=4/4
+[AUD-03] PASS                   | Tính bất biến 10 tệp CSV dữ liệu gốc (byte-size check)
+         Evidence: 10/10 CSV gốc khớp chính xác kích thước byte ban đầu; sai lệch=0
+[AUD-04] PASS                   | Toàn vẹn SHA-256 của 2 baseline đã HITL APPROVED (B2.5 v1.1.1 & B2.6 v1.0)
+         Evidence: B2.5 v1.1.1=4/4 khớp SHA-256; B2.6 v1.0=4/4 khớp SHA-256
+[AUD-05] PASS                   | Đồng bộ trạng thái & phiên bản giữa VERSION_HISTORY, DELIVERY_MANIFEST & BG10
+         Evidence: 7/7 kiểm tra khớp (B2.5 v1.1.1 APPROVED 14:21, B2.6 v1.0 APPROVED 14:40, Manifest v1.18, LOG-18/20)
+[AUD-06] PASS                   | Ghi lưu tường minh mã băm SHA-256 baseline vào hồ sơ quản trị (VH/DM/BG10)
+         Evidence: SHA-256 trong VH/DM/BG10: B2.5=4/4, B2.6=4/4; lưu ý B2.6_validation_report giữ SHA-256 trước khi gắn dấu APPROVED (False) -> cần chốt bảng SHA-256 chuẩn trong BG2_FINAL_AUDIT_REPORT.md & VERSION_HISTORY.md
+[AUD-07] FAIL (PARTIAL_APPROVAL) | Độ phủ phê duyệt HITL chính thức trên toàn bộ 7 nhiệm vụ BG2 (B1–B2.6) & BG1
+         Evidence: Mới có 2/7 nhiệm vụ BG2 được HITL APPROVED tường minh (B2.5 v1.1.1 & B2.6 v1.0); 5/7 nhiệm vụ (B1, B2.1, B2.2 v1.1, B2.3 v1.1, B2.4 v1.1) & BG1 vẫn đang ở trạng thái READY_FOR_REVIEW (PENDING_HUMAN_REVIEW).
+[AUD-08] PASS                   | Kiểm tra lỗi thực thi (Traceback/FAIL) trên toàn bộ 10 execution log BG2
+         Evidence: 10/10 execution logs sạch (0 Traceback, 0 FAIL)
+[AUD-09] PASS                   | Bảo toàn nguyên trạng ngoại lệ UNKNOWN / NEEDS_CONFIRMATION bàn giao sang BG3
+         Evidence: Đã truy xuất đầy đủ: 11 cột gắn UNKNOWN/NEEDS_CONFIRMATION trong DD; 6/7 ngoại lệ B2.3 mở; 5/7 ngoại lệ B2.4 mở; 4 FK bị chặn parent-dup; 12 cột PROPOSED chưa tạo.
+[AUD-10] PASS                   | Đảm bảo tuân thủ Stage-Gate: chưa triển khai BG3 trước khi đóng kiểm toán BG2
+         Evidence: 0 tệp sản phẩm BG3 thực tế trong data/cleaned, data/quarantine, C_Data_Cleaning (chỉ có 3 tệp README.md khởi tạo cấu trúc từ LOG-03)
+
+--- UNKNOWN / NEEDS_CONFIRMATION COLUMNS IN B2.6 DD ---
+  - sessions.customer_id
+  - sessions.site_version
+  - events.event_ts
+  - orders.total
+  - order_items.qty
+  - products.size_chart_version
+  - customers.first_order_date
+  - customers.email_subscribed
+  - returns.return_date
+  - returns.refund_amount
+  - product_reviews.review_date
+
+--- SUBTASK APPROVAL MATRIX ---
+  - BG1 (Hạng mục A): READY_FOR_REVIEW (chưa HITL APPROVED chính thức)
+  - B1 (Data Profiling v1.0): READY_FOR_REVIEW (chưa HITL APPROVED riêng lẻ)
+  - B2.1 (Primary Key Audit v1.0): READY_FOR_REVIEW (chưa HITL APPROVED riêng lẻ)
+  - B2.2 (Foreign Key Audit v1.1): READY_FOR_HUMAN_REVIEW (chưa HITL APPROVED riêng lẻ)
+  - B2.3 (Data Reconciliation v1.1): READY_FOR_HUMAN_REVIEW (chưa HITL APPROVED riêng lẻ)
+  - B2.4 (Customer Journey v1.1): READY_FOR_HUMAN_REVIEW (chưa HITL APPROVED riêng lẻ)
+  - B2.5 (External Enrichment v1.1.1): APPROVED (HITL 16/12/2026 14:21)
+  - B2.6 (ERD & Data Dictionary v1.0): APPROVED (HITL 16/12/2026 14:40)
+
+--- LOCKED SHA-256 BASELINES VERIFIED ---
+  [B2.5 v1.1.1 APPROVED]
+    reports/BG2/B2.5/BG2_B2.5_external_data_enrichment_report.md | 25536 B | 2adbff6e5e117a90c014a171936fff04c67dc907604b12179a1a0603f03fea00
+    reports/BG2/B2.5/BG2_B2.5_external_data_catalog.csv | 25614 B | d47d2ecabf09e125f3f7f6b136a8a4be24ea3f3ec4ab47d330e4eacb48d6ba23
+    reports/BG2/B2.5/BG2_B2.5_integration_assessment.csv | 6512 B | 684c789232aa5871532e5de0de96a2e4e86efde49652b97afdc2d3ad754786c3
+    reports/BG2/B2.5/BG2_B2.5_vn_calendar_2024_2025.csv | 67181 B | a02ba5ad58a8c87d34e486eadfb3e1126b387feecb69d4201060d364ee7be0c0
+  [B2.6 v1.0 APPROVED]
+    reports/BG2/B2.6/BG2_B2.6_erd.md | 21056 B | 5efcdb7d6f9f0433dc6b86542a126bfc10c9f630d2682bc7f5e7f93f0ee3c0a1
+    reports/BG2/B2.6/BG2_B2.6_data_dictionary.csv | 64216 B | 31b74ec73a7aba93ca7fb7972e6531cd5ae4f6655c76d69a1696c6697e583ba0
+    reports/BG2/B2.6/BG2_B2.6_relationship_register.csv | 13049 B | bddea8fa01d1bfddd0e42ac277dd400741f90f541297020d713f5cb83e71ae5b
+    reports/BG2/B2.6/BG2_B2.6_validation_report.md | 9763 B | 679aa9f1b06bd3378223c2dd52084921ff18373a43e2117bd9d9c02bba429262
+------------------------------------------------------------------------------------
+SUMMARY: 9/10 PASS | Gaps/Conditions Found: 1 | Elapsed: 0.04s
+BG3 GATE RECOMMENDATION: CONDITIONAL GO (Technical Readiness = PASS; Governance/IT Gate = 2 conditions to clear before destructive BG3 execution)
+====================================================================================

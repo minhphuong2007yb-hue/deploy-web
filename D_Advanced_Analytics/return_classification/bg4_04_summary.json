@@ -1,0 +1,43 @@
+{
+  "KPI-08A_order_return_rate_overall_pct": 9.141,
+  "KPI-08A_order_return_rate_60d_cohort_pct": 8.9474,
+  "KPI-08B_status": "BLOCKED (MISSING return_qty)",
+  "KPI-08C_return_record_rate_proxy_pct": 4.9997,
+  "cohens_kappa": 0.909,
+  "annotator_agreement_pct": 92.67,
+  "eval_accuracy_pct": 100.0,
+  "eval_macro_f1_present_classes": 1.0,
+  "eval_macro_f1_all_7_classes": 0.8571,
+  "total_classified_returns": 5845,
+  "did_table": [
+    {
+      "group": "v1_CM031_032",
+      "period": "Post_2025_03_15",
+      "oi_line_rows": 1131,
+      "size_return_records": 13.0,
+      "size_return_record_rate_proxy_pct": 1.15
+    },
+    {
+      "group": "v1_CM031_032",
+      "period": "Pre_2025_03_15",
+      "oi_line_rows": 1440,
+      "size_return_records": 19.0,
+      "size_return_record_rate_proxy_pct": 1.32
+    },
+    {
+      "group": "v2_CM027_030",
+      "period": "Post_2025_03_15",
+      "oi_line_rows": 2263,
+      "size_return_records": 540.0,
+      "size_return_record_rate_proxy_pct": 23.86
+    },
+    {
+      "group": "v2_CM027_030",
+      "period": "Pre_2025_03_15",
+      "oi_line_rows": 3012,
+      "size_return_records": 49.0,
+      "size_return_record_rate_proxy_pct": 1.63
+    }
+  ],
+  "elapsed_sec": 2.63
+}

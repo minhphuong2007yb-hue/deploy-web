@@ -1,0 +1,19 @@
+============================================================================================
+BG3.2 CKPT-04 FINAL VALIDATION & CLOSURE - READ-ONLY AUDIT LOG
+Timestamp: 2026-12-16 15:52:55
+Mode: Reuse existing manifests, SHA-256, validation metrics & logs (0 re-runs on 4.5M rows)
+============================================================================================
+[CHK4-01] PASS | Đối soát toàn trình 10 bảng nguồn + lịch B2.5 (Raw -> Phase 1 -> Phase 2 -> Phase 3) & toàn bộ log kiểm chứng
+          Evidence: 11/11 bảng cân đối (4,534,646 raw + 731 cal == 4,524,496 + 731 Phase 3 + 10,150 extracted QT); P1=6/6 PASS, P2=7/7 PASS, P3=7/7 PASS
+[CHK4-02] PASS | Xác minh SHA-256 toàn diện (Raw 10 + P1 11 + P2 11 + P3/PreAgg 13 + QT01..06 12 + Locked Docs 28)
+          Evidence: sha256_verified=85/85 (raw=10/10, P1=11/11, P2=11/11, P3+PreAgg=13/13, QT01..03=6/6, QT04..06=6/6, docs=28/28)
+[CHK4-03] PASS | Kiểm tra QT-01..QT-06 (đầy đủ, không trùng ID toàn cục, có restore mapping) & xác nhận KHÔNG có QT-07
+          Evidence: 6/6 QT đạt (11,019 tổng bản ghi QT: 10,150 extracted + 869 mirrored), global_unique_ids=11019, no_QT07=True
+[CHK4-04] PASS | Xác nhận 2 bảng Pre-Aggregation (0 fan-out, 0 lệch tiền) & bằng chứng khôi phục Phase 2 / Phase 1
+          Evidence: oi_preagg=122,637 (41,801,579,000 VND); rt_preagg=5,842 (5,845 rec, 1,835,367,000 VND); P2V-04=PASS, P3V-04=PASS, P3V-05=PASS
+[CHK4-05] PASS | Xác nhận bảo toàn CR-07 (OPEN) & CR-15..CR-22 (BLOCKED), không tạo QT-07 & ghi nhận AUD-07 BG2
+          Evidence: CR-01..06=EXECUTED_AND_VALIDATED; CR-07=OPEN_PRESERVED(no QT-07); CR-15..22=BLOCKED_PRESERVED; BG2_AUD07_OPEN=True
+--------------------------------------------------------------------------------------------
+CKPT-04: PASS (5/5) | BG3.2: CONDITIONALLY_CLOSED | Elapsed: 1.06s
+OPEN/BLOCKED Items (10): ['CR-07', 'CR-15', 'CR-16', 'CR-17', 'CR-18', 'CR-19', 'CR-20', 'CR-21', 'CR-22', 'AUD-07 (BG2/BG1)']
+============================================================================================

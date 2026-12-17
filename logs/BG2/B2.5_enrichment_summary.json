@@ -1,0 +1,41 @@
+{
+  "calendar_stats": {
+    "total_days": 731,
+    "days_2024": 366,
+    "days_2025": 365,
+    "vn_holidays_2024": 18,
+    "vn_holidays_2025": 20,
+    "vn_holidays_total": 38,
+    "internal_supersale_days_2024": 21,
+    "internal_supersale_days_2025": 21,
+    "internal_supersale_days_total": 42,
+    "general_double_days_total": 24,
+    "holiday_supersale_overlap_days": 0,
+    "kol_window_overlap_supersale_days": 5,
+    "kol_window_overlap_holiday_days": 8,
+    "ad_daily_spend_date_coverage_100pct": true
+  },
+  "catalog_counts": {
+    "VERIFIED_SOURCE": 10,
+    "NOT_YET_COLLECTED": 5,
+    "ASSUMPTION_TO_VERIFY": 4
+  },
+  "integration_readiness_counts": {
+    "READY_FOR_JOIN": 2,
+    "CONTEXT_ONLY_NO_DIRECT_JOIN": 2,
+    "BLOCKED_NOT_COLLECTED": 2
+  },
+  "internal_categories_count": 9,
+  "internal_categories": [
+    "Quần jean",
+    "Quần lót – boxer",
+    "Quần short",
+    "Tất",
+    "Áo khoác",
+    "Áo polo",
+    "Áo sơ mi",
+    "Áo thun",
+    "Đồ thể thao"
+  ],
+  "duration_sec": 0.07
+}

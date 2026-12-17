@@ -1,0 +1,35 @@
+﻿table_name,duplicate_check_type,key_columns,total_rows,distinct_keys,duplicate_extra_rows,duplicate_groups,total_rows_in_dup_groups,duplicate_extra_pct,conflicting_content_groups,notes
+campaigns,Exact Full-Row Duplicate,ALL_COLUMNS,56,56,0,0,0,0.0,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+campaigns,Identifier Duplicate (campaign_id),campaign_id,56,56,0,0,0,0.0,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.
+ad_daily_spend,Exact Full-Row Duplicate,ALL_COLUMNS,3677,3677,0,0,0,0.0,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+ad_daily_spend,Identifier Duplicate (campaign_id),campaign_id,3677,42,3635,20,3655,98.8578,20,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+ad_daily_spend,"Composite Key Duplicate (date, campaign_id)",date+campaign_id,3677,3677,0,0,0,0.0,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.
+sessions,Exact Full-Row Duplicate,ALL_COLUMNS,1977412,1973412,4000,4000,8000,0.2023,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+sessions,Identifier Duplicate (campaign_id),campaign_id,1456172,56,1456116,56,1456172,99.9962,56,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+sessions,Identifier Duplicate (session_id),session_id,1977412,1973412,4000,4000,8000,0.2023,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.
+sessions,Identifier Duplicate (visitor_id),visitor_id,1977412,1215938,761474,422757,1184231,38.5086,421109,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+sessions,Identifier Duplicate (customer_id),customer_id,271798,33506,238292,29475,267767,87.6725,29465,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+events,Exact Full-Row Duplicate,ALL_COLUMNS,2309330,2303330,6000,6000,12000,0.2598,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+events,Identifier Duplicate (session_id),session_id,2309330,1591677,717653,353591,1071244,31.0762,350347,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+events,Identifier Duplicate (event_id),event_id,2309330,2303330,6000,6000,12000,0.2598,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.
+orders,Exact Full-Row Duplicate,ALL_COLUMNS,65315,65165,150,150,300,0.2297,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+orders,Identifier Duplicate (session_id),session_id,65315,65165,150,150,300,0.2297,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.
+orders,Identifier Duplicate (customer_id),customer_id,65315,38369,26946,15836,42782,41.2555,15790,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+orders,Identifier Duplicate (order_id),order_id,65315,65165,150,150,300,0.2297,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.
+order_items,Exact Full-Row Duplicate,ALL_COLUMNS,122968,122726,242,241,483,0.1968,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+order_items,Identifier Duplicate (order_id),order_id,122968,65165,57803,40917,98720,47.0065,40838,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+order_items,Identifier Duplicate (sku),sku,122968,64,122904,64,122968,99.948,64,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+order_items,"Composite Key Duplicate (order_id, sku, size - exact case)",order_id+sku+size,122968,122638,330,329,659,0.2684,88,Khác qty=88 nhóm; Khác unit_price=0 nhóm; Số đơn bị ảnh hưởng bởi trùng hoàn toàn=240
+order_items,"Composite Key Duplicate (order_id, sku, UPPER(size))",order_id+sku+UPPER(size),122968,122637,331,330,661,0.2692,89,Sau chuẩn hóa chữ hoa size (trong bộ nhớ): Khác qty=89 nhóm; Khác unit_price=0 nhóm.
+products,Exact Full-Row Duplicate,ALL_COLUMNS,64,64,0,0,0,0.0,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+products,Identifier Duplicate (sku),sku,64,64,0,0,0,0.0,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.
+customers,Exact Full-Row Duplicate,ALL_COLUMNS,38369,38369,0,0,0,0.0,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+customers,Identifier Duplicate (customer_id),customer_id,38369,38369,0,0,0,0.0,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.
+returns,Exact Full-Row Duplicate,ALL_COLUMNS,5845,5845,0,0,0,0.0,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+returns,Identifier Duplicate (order_id),order_id,5845,5660,185,181,366,3.1651,181,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+returns,Identifier Duplicate (sku),sku,5845,64,5781,64,5845,98.905,64,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+returns,Identifier Duplicate (return_id),return_id,5845,5845,0,0,0,0.0,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.
+product_reviews,Exact Full-Row Duplicate,ALL_COLUMNS,11610,11610,0,0,0,0.0,0,Trùng hoàn toàn tất cả các cột (chưa xóa ở B1).
+product_reviews,Identifier Duplicate (customer_id),customer_id,11610,9796,1814,1547,3361,15.6245,1547,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+product_reviews,Identifier Duplicate (sku),sku,11610,64,11546,64,11610,99.4488,64,Trùng khóa do quan hệ 1-nhiều tự nhiên hoặc lặp khóa (chưa xóa ở B1).
+product_reviews,Identifier Duplicate (review_id),review_id,11610,11610,0,0,0,0.0,0,Toàn bộ bản ghi trùng khóa đều trùng hoàn toàn nội dung.

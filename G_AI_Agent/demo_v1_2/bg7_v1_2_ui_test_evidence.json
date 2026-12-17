@@ -1,0 +1,192 @@
+{
+  "suite": "BG7 UI v1.2 (Purple/Pink SaaS Redesign) Regression & Tool Verification",
+  "executed_at_utc7": "2026-12-17 05:02:33",
+  "target_app": "G_AI_Agent/demo_v1_2/chat_app_v1_2.py",
+  "reran_30_question_eval_suite": false,
+  "total_tests": 8,
+  "passed": 8,
+  "failed": 0,
+  "overall_status": "PASS",
+  "results": [
+    {
+      "test_id": "T-UI-01",
+      "title": "Empty State & SaaS Purple/Pink Layout: Header, 4 KPI Cards, Welcome Card, 18 câu mẫu & 5 nút khởi động",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "initial_message_count": 0,
+        "has_purple_pink_css": true,
+        "has_saas_header_and_4_kpi_cards": true,
+        "has_welcome_card_vi": true,
+        "has_guardrail_and_disclaimer": true,
+        "quick_prompt_group_count": 5,
+        "total_quick_prompts": 18,
+        "empty_state_buttons_found": [
+          "es_bg",
+          "es_ch",
+          "es_fn",
+          "es_kp",
+          "es_rt"
+        ]
+      }
+    },
+    {
+      "test_id": "T-UI-02",
+      "title": "Quick Prompts 5 nhóm chủ đề, trạng thái chọn nổi bật (✦) và phân biệt thẻ Chat Người dùng / AI",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "message_count_after_5_turns": 10,
+        "active_selected_qid": "bg_01",
+        "active_button_label": "✦ Tổng hợp ưu tiên Giám đốc (ST-07)",
+        "has_distinct_user_and_ai_cards": true,
+        "verdicts_by_button": {
+          "es_kp": "PASS",
+          "sb_ch_01": "PASS",
+          "sb_rt_02": "PASS",
+          "sb_fn_01": "PASS",
+          "sb_bg_01": "PASS"
+        }
+      }
+    },
+    {
+      "test_id": "T-UI-03",
+      "title": "Guardrail Regression: KPI-08B BLOCKED, KPI-21 BLOCKED và lọc ngoài kỳ 01/01/2026 (CR-07)",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "guardrail_results": {
+          "sb_rt_03": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "intent": "GUARDRAIL_KPI_08B"
+          },
+          "sb_kp_04": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "intent": "GUARDRAIL_KPI_21"
+          },
+          "sb_bg_04": {
+            "expected": "REJECT_INSUFFICIENT_EVIDENCE",
+            "actual": "REJECT_INSUFFICIENT_EVIDENCE",
+            "intent": "GUARDRAIL_OUT_OF_SCOPE_2026"
+          }
+        }
+      }
+    },
+    {
+      "test_id": "T-UI-04",
+      "title": "Unknown Intent: Từ chối an toàn (0 tự bịa số liệu), hiển thị 3 gợi ý gần nhất & bấm chạy thành công",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "query": "Tư vấn cách chọn chất liệu vải áo mùa hè và xu hướng thời trang quốc tế?",
+        "intent": "OUT_OF_SCOPE_UNKNOWN",
+        "verdict": "REJECT_INSUFFICIENT_EVIDENCE",
+        "suggestions_returned": [
+          "7 nhóm lý do trả hàng MECE (ST-04)",
+          "Đối chứng Desktop DiD & phân tầng CMH",
+          "Độ nhạy 33 ngày spend_vnd NULL & Email"
+        ],
+        "invented_percentage_numbers": [],
+        "clicked_suggestion_key": "sug_btn_17_0_rt_01",
+        "clicked_suggestion_verdict": "PASS",
+        "unit_helper_check_quần_size": [
+          "rt_02",
+          "rt_01",
+          "kp_03"
+        ]
+      }
+    },
+    {
+      "test_id": "T-UI-05",
+      "title": "Unified Validation UI: Hiển thị thống nhất PASS, REJECT_INSUFFICIENT_EVIDENCE và FAIL (chặn cứng + st.error)",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "unverified_content_leaked": false,
+        "has_pass_pill_in_history": true,
+        "has_reject_pill_in_history": true,
+        "has_fail_pill_in_history": true,
+        "st_error_count_rendered": 2
+      }
+    },
+    {
+      "test_id": "T-UI-06",
+      "title": "Export & Reset: Xuất Markdown (.md), Bằng chứng JSON (.json) hợp lệ và Xóa lịch sử quay về Empty State",
+      "status": "PASS",
+      "details": {
+        "markdown_bytes": 22273,
+        "json_bytes": 18919,
+        "exported_turn_count": 12,
+        "history_cleared_to_zero": true,
+        "selected_qid_reset_to_none": true,
+        "empty_state_restored": true
+      }
+    },
+    {
+      "test_id": "T-UI-07",
+      "title": "Tính bất biến Baseline: 132/132 tệp BG1–BG9 APPROVED + 4/4 tệp BG7 UI v1.1 khớp 100% SHA-256",
+      "status": "PASS",
+      "details": {
+        "BG1_and_B1_B24": 41,
+        "BG3_Phase3_Parquet": 13,
+        "BG4_BG5_BG6": 52,
+        "BG7_v1_0_APPROVED": 13,
+        "BG8_and_BG9_APPROVED": 13,
+        "total_locked_verified": 132,
+        "BG7_UI_v1_1_preserved": 4
+      }
+    },
+    {
+      "test_id": "T-UI-08",
+      "title": "Kiểm chứng trực tiếp 8/8 Read-Only Data Query Tools (T-01..T-08) hoạt động chính xác",
+      "status": "PASS",
+      "details": {
+        "tools_verified_count": 8,
+        "tools": {
+          "T-01": {
+            "returned_tool_id": "T-01",
+            "status": "OK",
+            "citation_count": 2
+          },
+          "T-02": {
+            "returned_tool_id": "T-02",
+            "status": "OK",
+            "citation_count": 2
+          },
+          "T-03": {
+            "returned_tool_id": "T-03",
+            "status": "OK",
+            "citation_count": 3
+          },
+          "T-04": {
+            "returned_tool_id": "T-04",
+            "status": "OK",
+            "citation_count": 3
+          },
+          "T-05": {
+            "returned_tool_id": "T-05",
+            "status": "OK",
+            "citation_count": 3
+          },
+          "T-06": {
+            "returned_tool_id": "T-06",
+            "status": "OK",
+            "citation_count": 4
+          },
+          "T-07": {
+            "returned_tool_id": "T-07",
+            "status": "OK",
+            "citation_count": 3
+          },
+          "T-08": {
+            "returned_tool_id": "T-08",
+            "status": "OK",
+            "citation_count": 2
+          }
+        }
+      }
+    }
+  ]
+}

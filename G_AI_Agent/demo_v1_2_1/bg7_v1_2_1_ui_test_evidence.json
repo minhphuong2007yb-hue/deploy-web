@@ -1,0 +1,127 @@
+{
+  "suite": "BG7 UI v1.2.1 (Professional Edition) Verification Suite",
+  "executed_at_utc7": "2026-12-17 05:42:31",
+  "target_app": "G_AI_Agent/demo_v1_2_1/chat_app_v1_2_1.py",
+  "reran_30_question_eval_suite": false,
+  "total_tests": 8,
+  "passed": 8,
+  "failed": 0,
+  "overall_status": "PASS",
+  "results": [
+    {
+      "test_id": "T-UI-01",
+      "title": "Compact Header, 4 Uniform KPI Cards, Welcome Card, Guardrails & 18 Quick Prompts",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "has_compact_header_and_badges": true,
+        "has_4_uniform_kpi_cards": true,
+        "has_welcome_card": true,
+        "quick_prompt_groups": 5,
+        "total_quick_prompts": 18
+      }
+    },
+    {
+      "test_id": "T-UI-02",
+      "title": "Quick Prompts 5 nhóm nghiệp vụ, trạng thái chọn tinh tế (●), đủ 6 khối AI Response & Bảng số liệu căn phải",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "active_selected_qid": "bg_02",
+        "active_button_label": "● Mô phỏng tái phân bổ Q8 (S1 vs S3)",
+        "has_all_6_response_blocks": true,
+        "has_right_aligned_numeric_tables": true,
+        "verdicts_by_button": {
+          "es_kp": "PASS",
+          "sb_ch_01": "PASS",
+          "sb_rt_01": "PASS",
+          "sb_fn_01": "PASS",
+          "sb_bg_02": "PASS"
+        }
+      }
+    },
+    {
+      "test_id": "T-UI-03",
+      "title": "Guardrail Regression: KPI-08B BLOCKED, KPI-21 BLOCKED và lọc ngoài kỳ 01/01/2026 (CR-07)",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "guardrail_results": {
+          "sb_rt_03": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "intent": "GUARDRAIL_KPI_08B"
+          },
+          "sb_kp_04": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "intent": "GUARDRAIL_KPI_21"
+          },
+          "sb_bg_04": {
+            "expected": "REJECT_INSUFFICIENT_EVIDENCE",
+            "actual": "REJECT_INSUFFICIENT_EVIDENCE",
+            "intent": "GUARDRAIL_OUT_OF_SCOPE_2026"
+          }
+        }
+      }
+    },
+    {
+      "test_id": "T-UI-04",
+      "title": "Unknown Intent: Từ chối an toàn (0 tự bịa số liệu), hiển thị 3 gợi ý gần nhất & bấm chạy thành công",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "intent": "OUT_OF_SCOPE_UNKNOWN",
+        "verdict": "REJECT_INSUFFICIENT_EVIDENCE",
+        "suggestions_returned": [
+          "7 nhóm lý do trả hàng MECE (ST-04)",
+          "Đối chứng Desktop DiD & phân tầng CMH",
+          "Độ nhạy 33 ngày spend_vnd NULL & Email"
+        ],
+        "clicked_suggestion_verdict": "PASS"
+      }
+    },
+    {
+      "test_id": "T-UI-05",
+      "title": "Unified Validation UI: Hiển thị thống nhất PASS, REJECT_INSUFFICIENT_EVIDENCE và FAIL (chặn cứng + st.error)",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "unverified_content_leaked": false,
+        "st_error_count_rendered": 2
+      }
+    },
+    {
+      "test_id": "T-UI-06",
+      "title": "Export & Reset: Xuất Markdown (.md), Bằng chứng JSON (.json) hợp lệ và Đặt lại phiên về Empty State",
+      "status": "PASS",
+      "details": {
+        "markdown_bytes": 21439,
+        "json_bytes": 15254,
+        "exported_turn_count": 12,
+        "empty_state_restored": true
+      }
+    },
+    {
+      "test_id": "T-UI-07",
+      "title": "Tính bất biến Baseline: 132/132 BG1–BG9 APPROVED + 4/4 UI v1.1 + 6/6 UI v1.2 khớp 100% SHA-256",
+      "status": "PASS",
+      "details": {
+        "total_locked_verified": 132,
+        "BG7_v1_0_APPROVED": 13,
+        "BG7_UI_v1_1_preserved": 4,
+        "BG7_UI_v1_2_preserved": 6
+      }
+    },
+    {
+      "test_id": "T-UI-08",
+      "title": "Kiểm chứng 8/8 Data Query Tools (T-01..T-08), Bộ tách 6 khối điều hành & Bảng dữ liệu chuẩn",
+      "status": "PASS",
+      "details": {
+        "tools_8_of_8_ok": true,
+        "six_block_parser_ok": true,
+        "mini_table_builder_ok": true
+      }
+    }
+  ]
+}

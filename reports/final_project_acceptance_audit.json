@@ -1,0 +1,28 @@
+{
+  "project_id": "CM-GRW-DA-10",
+  "audit_name": "FINAL_PROJECT_ACCEPTANCE_AUDIT",
+  "audit_date_utc7": "2026-12-17 03:02",
+  "sha256_locked_baselines": {
+    "BG1_and_B1_B24": 41,
+    "BG3_Phase3_Parquet": 13,
+    "BG4": 22,
+    "BG5": 20,
+    "BG6": 10,
+    "BG7": 13,
+    "BG8": 5,
+    "BG9": 8,
+    "grand_total_verified": 132,
+    "mismatches": 0
+  },
+  "raw_csv_count": 10,
+  "quarantine_parquet_count": 6,
+  "governance_checks": {
+    "manifest_v150": true,
+    "bg9_approved_in_manifest": true,
+    "bg10_log53_present": true,
+    "bg10_team_placeholder_preserved": true
+  },
+  "final_conclusion": "READY_FOR_FINAL_SUBMISSION",
+  "lms_submitted": false,
+  "raw_csv_location": "workspace_root"
+}

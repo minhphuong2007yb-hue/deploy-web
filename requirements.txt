@@ -1,0 +1,10 @@
+streamlit
+plotly
+pandas
+numpy
+pyarrow
+scipy
+pillow
+matplotlib
+python-pptx
+python-docx

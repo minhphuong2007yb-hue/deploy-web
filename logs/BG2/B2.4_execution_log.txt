@@ -1,0 +1,64 @@
+2026-12-16 13:41:14,206 | INFO | ========================================================================================
+2026-12-16 13:41:14,206 | INFO | BẮT ĐẦU B2.4 – CUSTOMER JOURNEY ANALYSIS (CM-GRW-DA-10) | READ-ONLY
+2026-12-16 13:41:14,207 | INFO | Python: 3.12.10 | Pandas: 3.1.1 | NumPy: 2.5.5
+2026-12-16 13:41:14,207 | INFO | ========================================================================================
+2026-12-16 13:41:14,210 | INFO |   File mapping: sessions       -> sessions.csv
+2026-12-16 13:41:14,210 | INFO |   File mapping: events         -> events.csv
+2026-12-16 13:41:14,210 | INFO |   File mapping: orders         -> orders.csv
+2026-12-16 13:41:14,210 | INFO |   File mapping: order_items    -> order_items.csv
+2026-12-16 13:41:14,210 | INFO |   File mapping: customers      -> customers.csv
+2026-12-16 13:41:14,210 | INFO |   File mapping: products       -> products.csv
+2026-12-16 13:41:14,210 | INFO |   File mapping: returns        -> returns.csv
+2026-12-16 13:41:14,210 | INFO |   File mapping: campaigns      -> campaigns.csv
+2026-12-16 13:41:30,492 | INFO |   Loaded tables in 16.28s | sessions=1,977,412, events=2,309,330, orders=65,315, customers=38,369, order_items=122,968, returns=5,845, products=64, campaigns=56
+2026-12-16 13:41:36,422 | INFO | ----------------------------------------------------------------------------------------
+2026-12-16 13:41:36,422 | INFO | B2.4.1 – Kiểm tra khả năng nhận diện Visitor (pandas + pure-Python csv.reader)
+2026-12-16 13:41:42,128 | INFO |   [B2.4.1] Visitors=1,215,938 (1-sess=794,829, multi-sess=421,109) | null_vid=0 | w/_cid=33,506 (always=0, mixed=33,506) | multi_cid_per_vid=0 | multi_vid_per_cid=0/33506
+2026-12-16 13:41:42,128 | INFO | ----------------------------------------------------------------------------------------
+2026-12-16 13:41:42,128 | INFO | B2.4.2 & B2.4.4 – Tái dựng chuỗi sự kiện theo thời gian & Funnel (Session vs Visitor)
+2026-12-16 13:41:45,483 | INFO |   [Check] Max count of same (session_id, event_name) after dedup event_id = 1
+2026-12-16 13:41:53,798 | INFO |   [B2.4.4 Check] Visitor purchase presence=38369 == orders=38369 | strict chronological t5=20133 | dropped_by_out_of_order=18236
+2026-12-16 13:41:54,068 | INFO |   [B2.4.1 Extra] Via orders.session_id: unique_ord_vids=38369, unique_ord_cids=38369 | vid->multi_cid=0 | cid->multi_vid=0
+2026-12-16 13:41:54,078 | INFO |   [B2.4.4] Session funnel seq={'view_product': 1591677, 'add_to_cart': 346499, 'begin_checkout': 151683, 'payment_submitted': 50747, 'purchase': 16939} | Delivered=61,921 | Cancelled=3,244
+2026-12-16 13:41:54,078 | INFO |   [B2.4.4] Visitor funnel seq={'view_product': 1044613, 'add_to_cart': 249941, 'begin_checkout': 113007, 'payment_submitted': 42879, 'purchase': 20133} | Delivered_v=37,253 | Cancel_only_v=1,116
+2026-12-16 13:41:54,078 | INFO | ----------------------------------------------------------------------------------------
+2026-12-16 13:41:54,079 | INFO | B2.4.3 – Phân tích hành trình trước đơn hàng đầu tiên (First Order Journey)
+2026-12-16 13:42:06,814 | INFO |   [B2.4.3] First-order buyers=38,369 | 1st-sess=25,963 (67.67%) | multi-sess=12,406 (32.33%) | no_ord_obs=1,177,569 | neg_time=0
+2026-12-16 13:42:06,814 | INFO | ----------------------------------------------------------------------------------------
+2026-12-16 13:42:06,814 | INFO | B2.4.6 – Phân tích thời gian chuyển bước phễu & Kiểm tra bất thường/chồng lấn
+2026-12-16 13:42:06,867 | INFO |   [Timing] view_product -> add_to_cart            | n=  350,347 | med=  129.0s | mean=  129.2s | p95=  236.0s | neg=3848 | max=  292.0s
+2026-12-16 13:42:06,899 | INFO |   [Timing] add_to_cart -> begin_checkout          | n=  193,922 | med=  131.0s | mean=  130.4s | p95=  365.0s | neg=40107 | max=  511.0s
+2026-12-16 13:42:06,914 | INFO |   [Timing] begin_checkout -> payment_submitted    | n=  102,219 | med=  129.0s | mean=  128.9s | p95=  508.0s | neg=31239 | max=  710.0s
+2026-12-16 13:42:06,933 | INFO |   [Timing] payment_submitted -> purchase          | n=   65,165 | med=  127.0s | mean=  129.0s | p95=  661.0s | neg=23075 | max=  930.0s
+2026-12-16 13:42:09,458 | INFO |   [Overlap] same_start_pairs=11 (vids=11) | overlap_prev_event_pairs=513 (vids=513) | gap<30m_pairs=13874
+2026-12-16 13:42:09,458 | INFO | ----------------------------------------------------------------------------------------
+2026-12-16 13:42:09,458 | INFO | B2.4.5 – So sánh hành trình theo nhóm khách (Logged-in/Anon, Nguồn, Thiết bị, Mua lần đầu/Quay lại)
+2026-12-16 13:42:23,817 | INFO |   [Insight Check] First orders occurring in anonymous sessions (sessions.customer_id NULL) = 38369 / 38369
+2026-12-16 13:42:43,419 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.4\BG2_B2.4_visitor_profile.csv (10 dòng)
+2026-12-16 13:42:43,426 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.4\BG2_B2.4_customer_journey_summary.csv (33 dòng)
+2026-12-16 13:42:43,430 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.4\BG2_B2.4_session_funnel.csv (9 dòng)
+2026-12-16 13:42:43,431 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.4\BG2_B2.4_visitor_funnel.csv (9 dòng)
+2026-12-16 13:42:43,434 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.4\BG2_B2.4_first_order_journey.csv (5 dòng)
+2026-12-16 13:42:43,438 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.4\BG2_B2.4_journey_exceptions.csv (7 dòng)
+2026-12-16 13:42:43,439 | INFO | ========================================================================================
+2026-12-16 13:42:43,439 | INFO | HOÀN TẤT B2.4 CUSTOMER JOURNEY ANALYSIS TRONG 89.23 GIÂY | 0 LỖI
+2026-12-16 13:42:43,439 | INFO | 10/10 CSV gốc nguyên vẹn; chưa chạy BG3.
+2026-12-16 13:42:43,439 | INFO | ========================================================================================
+2026-12-16 13:51:25,781 | INFO | ========================================================================================
+2026-12-16 13:51:25,782 | INFO | BẮT ĐẦU B2.4 – FINAL QUALITY CHECK (READ-ONLY | 4 ĐIỂM KIỂM TRA)
+2026-12-16 13:51:25,782 | INFO | ========================================================================================
+2026-12-16 13:51:25,782 | INFO | [CHECK 1 & 4] Đọc trực tiếp events.csv bằng csv.reader để kiểm chứng độc lập
+2026-12-16 13:51:32,887 | INFO |   [C1] Independent csv.reader VERIFIED: total_neg_pairs=98269 | seq_purchase=16939 | dedup_max_same_type_per_session=1 (raw_multi_same_type=6000)
+2026-12-16 13:51:32,888 | INFO |   [C4] view_product->add_to_cart            | n= 350347 | min= -34.0s | med=129.0s | mean=129.23s | neg= 3848 (1.10%)
+2026-12-16 13:51:32,888 | INFO |   [C4] add_to_cart->begin_checkout          | n= 193922 | min=-242.0s | med=131.0s | mean=130.44s | neg=40107 (20.68%)
+2026-12-16 13:51:32,888 | INFO |   [C4] begin_checkout->payment_submitted    | n= 102219 | min=-450.0s | med=129.0s | mean=128.90s | neg=31239 (30.56%)
+2026-12-16 13:51:32,890 | INFO |   [C4] payment_submitted->purchase          | n=  65165 | min=-679.0s | med=127.0s | mean=128.98s | neg=23075 (35.41%)
+2026-12-16 13:51:32,890 | INFO | [CHECK 2] Kiểm tra công thức Presence & Strict Chronological trong 2 tệp CSV Funnel
+2026-12-16 13:51:32,905 | INFO |   [C2] Rows 6-8 (Orders) currently populated in sequential_count: session_funnel=3, visitor_funnel=3 -> CẦN TÁCH RỜI
+2026-12-16 13:51:32,905 | INFO | [CHECK 3] Kiểm chứng quy luật quan sát được của sessions.customer_id trước / tại / sau đơn đầu tiên
+2026-12-16 13:51:41,288 | INFO |   [C3] First orders: sess_cid NULL=38369, NON-NULL=0 | Repeat orders: sess_cid NULL=0, NON-NULL=26796
+2026-12-16 13:51:41,288 | INFO |   [C3] All 271283 logged-in sessions: no_order=0, before_1st_order=0, at_1st_order_sid=0, after_1st_order=271283
+2026-12-16 13:51:41,288 | INFO |   [C3] 4,863 buyers without any logged-in session: sessions strictly after 1st order_ts = 479
+2026-12-16 13:51:41,291 | INFO | ========================================================================================
+2026-12-16 13:51:41,291 | INFO | HOÀN TẤT B2.4 FINAL QUALITY CHECK TRONG 15.51 GIÂY | 0 LỖI
+2026-12-16 13:51:41,291 | INFO | ========================================================================================

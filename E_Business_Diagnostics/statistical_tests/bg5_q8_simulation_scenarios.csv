@@ -1,0 +1,9 @@
+﻿calibration_mode,scenario,quarterly_budget_vnd,base_quarterly_rev_vnd,delta_rev_p10_vnd,delta_rev_p50_vnd,delta_rev_p90_vnd,delta_pct_p50
+Incrementality_Adjusted_Assumption,S0_Status_Quo,568687625.0,2032111783.0,0.0,0.0,0.0,0.0
+Incrementality_Adjusted_Assumption,S1_Balanced_Reallocation,568687625.0,2032111783.0,47096599.0,61146165.0,75221773.0,3.01
+Incrementality_Adjusted_Assumption,S2_Acquisition_Push,568687625.0,2032111783.0,63254307.0,82604991.0,102287458.0,4.06
+Incrementality_Adjusted_Assumption,S3_Countertest_ST01_Double_Brand_Retarg,568687625.0,2032111783.0,-87809054.0,-50370768.0,-10441987.0,-2.48
+Naive_Attributed_Calibrated,S0_Status_Quo,568687625.0,3149649480.0,0.0,0.0,0.0,0.0
+Naive_Attributed_Calibrated,S1_Balanced_Reallocation,568687625.0,3149649480.0,-37058750.0,-9313798.0,16767097.0,-0.3
+Naive_Attributed_Calibrated,S2_Acquisition_Push,568687625.0,3149649480.0,-42571819.0,-6086148.0,27615151.0,-0.19
+Naive_Attributed_Calibrated,S3_Countertest_ST01_Double_Brand_Retarg,568687625.0,3149649480.0,158313544.0,263361937.0,367903631.0,8.36

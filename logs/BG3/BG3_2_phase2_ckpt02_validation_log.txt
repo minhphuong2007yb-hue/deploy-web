@@ -1,0 +1,21 @@
+==========================================================================================
+BG3.2 PHASE 2 (CKPT-02) - INDEPENDENT POST-EXECUTION VALIDATION LOG
+Timestamp: 2026-12-16 15:27:36
+==========================================================================================
+[P2V-01] PASS | Bảo toàn số dòng trước/sau (Phase1 == Phase2 + Quarantine) & 8 bảng passthrough bất biến
+          Evidence: sessions: 1,977,412==1,973,412+4,000; events: 2,309,330==2,303,330+6,000; orders: 65,315==65,165+150; passthrough_sha256=8/8
+[P2V-02] PASS | Tính duy nhất 100% & 0 NULL của Primary Key trên sessions, events, orders (Phase 2)
+          Evidence: sessions.session_id=1,973,412/1,973,412; events.event_id=2,303,330/2,303,330; orders.order_id=65,165/65,165
+[P2V-03] PASS | Đầy đủ audit trail, SHA-256 hash, MIN(source_row_id), reason_code & restore_mapping trên 10.150 dòng QT
+          Evidence: QT01(4,000)+QT02(6,000)+QT03(150)=10,150 rows; 20 audit cols + full payload; original_hash==kept_hash=100%; Parquet==CSV schema=True
+[P2V-04] PASS | Kiểm chứng khôi phục 100% UNION ALL (SORT_BY source_row_id == Phase 1 APPROVED via df.equals)
+          Evidence: sessions=True, events=True, orders=True
+[P2V-05] PASS | Kiểm chứng 4 quan hệ FK bị ảnh hưởng (0 orphan, 0 fan-out, 1:0..1) & khớp subtotal 41,801 tỷ
+          Evidence: FK04/05/07/09 orphans=0 & fanout=0; FK05 1:0..1 (max=1); events max/sess=5, purchase=65,165; orders.subtotal==order_items=41,801,579,000 VND (diff=0)
+[P2V-06] PASS | Xác nhận KHÔNG xử lý CR-04..CR-22 & KHÔNG có tệp QT-04..QT-07
+          Evidence: Q_files=QT01..03+manifest only(True); oi_dups=242; od_10x=145; spend_null=33; 2026(ord=2,ev=5); no_later_cols=True
+[P2V-07] PASS | Bất biến SHA-256 toàn bộ 38 tệp gốc & baseline APPROVED trước đó
+          Evidence: raw_10=10/10; phase1_parquet=11/11; locked_bg2_bg31_p1_ckpt02=17/17
+------------------------------------------------------------------------------------------
+PHASE 2 (CKPT-02) INDEPENDENT VALIDATION: 7/7 PASSED | Elapsed: 76.78s | Exit: ALL_PASS
+==========================================================================================

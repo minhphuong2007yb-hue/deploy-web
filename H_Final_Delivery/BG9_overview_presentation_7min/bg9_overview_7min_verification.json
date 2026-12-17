@@ -1,0 +1,107 @@
+{
+  "package": "BG9 Executive Overview Presentation – 7-Minute Board Edition (v1.0)",
+  "stage_gate_status": "READY_FOR_REVIEW",
+  "overall_status": "PASS",
+  "passed": 5,
+  "total": 5,
+  "baseline_approved_verified": "132/132",
+  "checks": [
+    {
+      "check_id": "OV7-01",
+      "description": "9 slides in 16:9 (13.333x7.500 in), all 9 mandatory topics, 7 embedded PNG charts/diagrams/UI screenshots, Arial font",
+      "status": "PASS",
+      "detail": {
+        "slide_count": 9,
+        "dimensions_in": "13.333x7.5",
+        "titles_matched": true,
+        "embedded_pngs": 7,
+        "fonts": [
+          "Arial"
+        ]
+      }
+    },
+    {
+      "check_id": "OV7-02",
+      "description": "Presentation PDF exists, valid PDF structure, and exact 9 pages matching PPTX",
+      "status": "PASS",
+      "detail": {
+        "pdf_bytes": 740307,
+        "pdf_page_count": 9
+      }
+    },
+    {
+      "check_id": "OV7-03",
+      "description": "Embedded speaker notes & standalone script sum to exact 420s (7m00s) across 9 slides at natural executive speaking pace",
+      "status": "PASS",
+      "detail": {
+        "pptx_notes_count": 9,
+        "pptx_total_seconds": 420,
+        "script_md_total_seconds": 420,
+        "per_slide_seconds": [
+          35,
+          45,
+          45,
+          45,
+          55,
+          55,
+          45,
+          55,
+          40
+        ],
+        "total_spoken_words": 1092,
+        "speaking_pace_wpm": 156.0
+      }
+    },
+    {
+      "check_id": "OV7-04",
+      "description": "All BG4-BG9 APPROVED business metrics & mandatory governance warnings present; 0 fabricated numbers; 0 raw LaTeX '$' leaks",
+      "status": "PASS",
+      "detail": {
+        "checked_tokens": 41,
+        "missing_tokens": [],
+        "no_latex_dollar_leak": true
+      }
+    },
+    {
+      "check_id": "OV7-05",
+      "description": "132/132 locked BG1-BG9 APPROVED baseline files (including 15-min presentation deck) remain 100% unchanged",
+      "status": "PASS",
+      "detail": {
+        "BG1_BG2": 41,
+        "BG3_Phase3": 13,
+        "BG4_BG6": 52,
+        "BG7_v1_0": 13,
+        "BG8_v1_1_and_BG9_v1_0": 13,
+        "total_matched": 132,
+        "approved_15min_pptx_intact": true
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min/BG9_executive_overview_7min.pptx",
+      "bytes": 1869958,
+      "sha256": "aff60813db257235d547d98351da070728c7a9b755432ab560f106bdeffca310"
+    },
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min/BG9_executive_overview_7min.pdf",
+      "bytes": 740307,
+      "sha256": "707ce70aefa7c1fbfe65657d550406fe85bfe7dd86afb797fc91f1d01e52290b"
+    },
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min/BG9_overview_7min_script_and_notes.md",
+      "bytes": 17852,
+      "sha256": "bddeb8a170ec706456cb750e450bfa5db3eaadea58554093e0ea9e10479a0c85"
+    },
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min/build_bg9_overview_7min.py",
+      "bytes": 54874,
+      "sha256": "6f7121faf922e453d6d4b77465251dfadad6f02c0609cb8475463d69cfa1d296"
+    },
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min/verify_bg9_overview_7min.py",
+      "bytes": 11764,
+      "sha256": "641cbfb68e8ba2226235b5d7fb4f2823dbf0eb6f76ba55e55c72eafc2ab115ce"
+    }
+  ]
+}

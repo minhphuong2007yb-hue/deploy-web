@@ -1,0 +1,32 @@
+flowchart LR
+    classDef startEnd fill:#F0444D,stroke:#D9323B,color:#FFFFFF,font-weight:bold;
+    classDef proc fill:#1868A8,stroke:#125388,color:#FFFFFF,font-weight:bold;
+    classDef dec fill:#27A86E,stroke:#1E8A59,color:#FFFFFF,font-weight:bold;
+    classDef dataNode fill:#EBF5FF,stroke:#1868A8,stroke-width:2px,color:#0F2942,font-weight:bold;
+
+    START(["Bắt đầu Truy vấn"]):::startEnd
+    USER_Q[/"Câu hỏi Người dùng (Tiếng Việt + Execution ID riêng)"/]:::dataNode
+    GUARD{"Input Guardrail: Chỉ đọc & trong kỳ 2024–2025?"}:::dec
+    REJ_GUARD["Từ chối Thao tác Ghi / Ngoài kỳ (CR-07: 2023, 2026)"]:::proc
+    END_REJ(["Kết thúc: Từ chối An toàn"]):::startEnd
+    INTENT["Intent Classifier: Chuẩn hóa & Phân loại Ý định"]:::proc
+    CHK_DATA{"Có đủ dữ liệu & KPI không bị BLOCKED?"}:::dec
+    MISS_DATA["Thông báo Thiếu Dữ liệu / KPI BLOCKED + Gợi ý Top-3"]:::proc
+    END_MISS(["Kết thúc: Báo Thiếu Dữ liệu / BLOCKED"]):::startEnd
+    PLANNER["Query Planner: Bóc tách Kỳ lọc, Chiều & Công thức"]:::proc
+    TOOLS["Data Query Tools (T-01..T-09 Read-Only + Cache SHA-256)"]:::proc
+    RAW_RES[/"Dữ liệu Kết quả Truy vấn: raw_metrics & row_counts"/]:::dataNode
+    PY_VAL{"Python Validation: Khớp số gốc, nhãn & disclaimer?"}:::dec
+    BLK_FAIL["Chặn Xuất Đầu ra (FAIL) & Ghi log kiểm toán"]:::proc
+    END_FAIL(["Kết thúc: Chặn Lỗi Validation"]):::startEnd
+    ANSWER["Tổng hợp Trả lời Có Bằng chứng (6 khối + Citations)"]:::proc
+    TRACE_OUT[/"Hồ sơ Phản hồi & Execution Trace (.md / .json)"/]:::dataNode
+    END_PASS(["Kết thúc: Trả lời Đạt Kiểm chứng"]):::startEnd
+
+    START --> USER_Q --> GUARD
+    GUARD -- "KHÔNG ĐẠT" --> REJ_GUARD --> END_REJ
+    GUARD -- "ĐẠT" --> INTENT --> CHK_DATA
+    CHK_DATA -- "KHÔNG" --> MISS_DATA --> END_MISS
+    CHK_DATA -- "CÓ" --> PLANNER --> TOOLS --> RAW_RES --> PY_VAL
+    PY_VAL -- "KHÔNG ĐẠT" --> BLK_FAIL --> END_FAIL
+    PY_VAL -- "ĐẠT" --> ANSWER --> TRACE_OUT --> END_PASS

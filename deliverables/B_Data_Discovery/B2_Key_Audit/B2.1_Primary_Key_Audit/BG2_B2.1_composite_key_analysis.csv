@@ -1,0 +1,17 @@
+﻿table_name,test_label,columns_tested,uses_temp_normalization,total_rows,distinct_keys,null_key_rows,duplicate_extra_rows,duplicate_groups,total_rows_in_dup_groups,exact_full_row_dup_groups,conflicting_content_groups,uniqueness_pct,assessment
+ad_daily_spend,Component: date,date,False,3677,731,0,2946,731,3677,0,731,19.880337,Không duy nhất đơn lẻ (thành phần của khóa ghép)
+ad_daily_spend,Component: campaign_id,campaign_id,False,3677,42,0,3635,20,3655,0,20,1.142236,Không duy nhất đơn lẻ (thành phần của khóa ghép)
+ad_daily_spend,Composite Raw: date + campaign_id,date + campaign_id,False,3677,3677,0,0,0,0,0,0,100.0,Đạt 100% duy nhất & 0 NULL -> COMPOSITE_KEY_CANDIDATE
+order_items,Component: order_id,order_id,False,122968,65165,0,57803,40917,98720,79,40838,52.993462,Không duy nhất
+order_items,Component: sku,sku,False,122968,64,0,122904,64,122968,0,64,0.052046,Không duy nhất
+order_items,Component: size (raw),size,False,122968,10,0,122958,10,122968,0,10,0.008132,Không duy nhất
+order_items,Component: UPPER(size) (temp),UPPER(size),True,122968,5,0,122963,5,122968,0,5,0.004066,Không duy nhất
+order_items,Component: qty,qty,False,122968,2,0,122966,2,122968,0,2,0.001626,Không duy nhất
+order_items,Component: unit_price,unit_price,False,122968,56,0,122912,56,122968,0,56,0.04554,Không duy nhất
+order_items,Partial Composite: order_id + sku,order_id + sku,False,122968,121708,0,1260,1247,2507,234,1013,98.975343,Không duy nhất
+order_items,Candidate Raw: order_id + sku + size,order_id + sku + size,False,122968,122638,0,330,329,659,241,88,99.731637,"KHÔNG hợp lệ PK: khác qty=88 nhóm, khác unit_price=0 nhóm; số đơn có dòng trùng hoàn toàn=240"
+order_items,Candidate Normalized (temp): order_id + sku + UPPER(size),order_id + sku + UPPER(size),True,122968,122637,0,331,330,661,241,89,99.730824,"Sau UPPER(size) tạm thời: khác qty=89 nhóm, khác unit_price=0 nhóm; vẫn KHÔNG duy nhất"
+order_items,Extended Raw: order_id + sku + size + qty,order_id + sku + size + qty,False,122968,122726,0,242,241,483,241,0,99.803201,Không duy nhất
+order_items,Extended Raw: order_id + sku + size + unit_price,order_id + sku + size + unit_price,False,122968,122638,0,330,329,659,241,88,99.731637,Không duy nhất
+order_items,Full-Row Raw: order_id + sku + size + qty + unit_price,order_id + sku + size + qty + unit_price,False,122968,122726,0,242,241,483,241,0,99.803201,Trùng hoàn toàn cả 5 cột: 242 bản ghi dư trong 241 nhóm (240 đơn hàng)
+order_items,Full-Row Normalized (temp): order_id + sku + UPPER(size) + qty + unit_price,order_id + sku + UPPER(size) + qty + unit_price,True,122968,122726,0,242,241,483,241,0,99.803201,Trùng hoàn toàn cả 5 cột: 242 bản ghi dư trong 241 nhóm (240 đơn hàng)

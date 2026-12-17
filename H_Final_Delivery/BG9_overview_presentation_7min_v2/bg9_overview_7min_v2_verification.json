@@ -1,0 +1,157 @@
+{
+  "package": "BG9 Executive Overview Presentation – 7-Slide / 7-Minute Consulting Edition (v2.0)",
+  "stage_gate_status": "READY_FOR_REVIEW",
+  "overall_status": "PASS",
+  "passed": 6,
+  "total": 6,
+  "baseline_approved_verified": "132/132",
+  "checks": [
+    {
+      "check_id": "V2-01",
+      "description": "Exact 7 slides in 16:9 widescreen (13.333x7.500 in) with 8 embedded high-res photos, 300-DPI charts & real UI screenshots",
+      "status": "PASS",
+      "detail": {
+        "slides": 7,
+        "size_in": "13.333x7.5",
+        "embedded_images": 8
+      }
+    },
+    {
+      "check_id": "V2-02",
+      "description": "Every slide complies with <= 25 main display words/tokens (excluding title & footer source)",
+      "status": "PASS",
+      "detail": [
+        {
+          "slide": 1,
+          "all_body_tokens": 21,
+          "alpha_words": 18,
+          "pictures": 1,
+          "body_preview": "Coolmate tăng trưởng, nhưng cần tối ưu chất lượng tăng trưởng và hiệu quả vận hành. 2024–2025 61.919 đơn 36,59 tỷ*"
+        },
+        {
+          "slide": 2,
+          "all_body_tokens": 24,
+          "alpha_words": 19,
+          "pictures": 1,
+          "body_preview": "+56,52% Tăng doanh thu & đơn 60%–66% ROAS cao nghiêng khách cũ -19,47 đ% Sụt thanh toán mobile-3.2 23,86%* Trả Jeans CM027–030 size v2"
+        },
+        {
+          "slide": 3,
+          "all_body_tokens": 24,
+          "alpha_words": 20,
+          "pictures": 0,
+          "body_preview": "Dữ liệu 4,52M dòng Phân tích 8 chẩn đoán Dashboard 3 trang AI Agent 30/30 PASS Quyết định 5 ưu tiên KPI-08B, KPI-21 [BLOCKED]"
+        },
+        {
+          "slide": 4,
+          "all_body_tokens": 18,
+          "alpha_words": 15,
+          "pictures": 3,
+          "body_preview": "23,86% Trả Jeans size v2 [PROXY] -19,47 đ% Rơi thanh toán mobile-3.2 50.785 đ CAC mới Google chung"
+        },
+        {
+          "slide": 5,
+          "all_body_tokens": 12,
+          "alpha_words": 9,
+          "pictures": 2,
+          "body_preview": "Dashboard 3 Trang 10/10 khớp gốc AI Growth Assistant 30/30 kiểm thử"
+        },
+        {
+          "slide": 6,
+          "all_body_tokens": 24,
+          "alpha_words": 18,
+          "pictures": 0,
+          "body_preview": "< 3% Chỉnh size v2 Jeans ≥ 54% Kiểm soát bản Mobile 15–20% Thí điểm S1* 28,8% CRM Siêu sale POAS Bổ sung COGS"
+        },
+        {
+          "slide": 7,
+          "all_body_tokens": 25,
+          "alpha_words": 23,
+          "pictures": 1,
+          "body_preview": "Khóa rò rỉ vận hành trước, mở rộng khách mới bằng dữ liệu kiểm chứng. 0 đ Tăng chi 100% Khớp gốc 24h Cảnh báo"
+        }
+      ]
+    },
+    {
+      "check_id": "V2-03",
+      "description": "Presentation PDF exists, valid structure, and exact 7 pages matching PPTX",
+      "status": "PASS",
+      "detail": {
+        "pdf_bytes": 897496,
+        "pdf_pages": 7
+      }
+    },
+    {
+      "check_id": "V2-04",
+      "description": "Speaker notes & standalone script cover exact 420s (7m00s) across 7 slides at natural executive speaking pace",
+      "status": "PASS",
+      "detail": {
+        "pptx_total_sec": 420,
+        "md_total_sec": 420,
+        "per_slide_sec": [
+          50,
+          65,
+          55,
+          75,
+          55,
+          65,
+          55
+        ],
+        "total_spoken_syllables": 936,
+        "syllables_per_minute": 133.7
+      }
+    },
+    {
+      "check_id": "V2-05",
+      "description": "Overarching storyline, dataset-scoped framing, BG4-BG9 APPROVED metrics & mandatory caveats verified; 0 raw '$' leaks",
+      "status": "PASS",
+      "detail": {
+        "checked": 26,
+        "missing": [],
+        "no_dollar_leak": true
+      }
+    },
+    {
+      "check_id": "V2-06",
+      "description": "132/132 locked BG1-BG9 APPROVED baseline files (including 15-min presentation deck) remain 100% unchanged",
+      "status": "PASS",
+      "detail": {
+        "total_matched": 132,
+        "expected": 132,
+        "approved_15min_pptx_intact": true
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min_v2/BG9_executive_overview_7min_v2.pptx",
+      "bytes": 2484094,
+      "sha256": "d99719ef0ea421051eda81a37d6693eedeb62c77f02e13e32ed7340a4509931e"
+    },
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min_v2/BG9_executive_overview_7min_v2.pdf",
+      "bytes": 897496,
+      "sha256": "f9633f36db5c0c5675e1e2bbc67e9ba0e10418c298c15f210fb6a417a7c8c923"
+    },
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min_v2/BG9_overview_7min_v2_script_and_notes.md",
+      "bytes": 11786,
+      "sha256": "5912d4b34d1e0828a822bf3a87ad19ac3470cf4fa6173d08b02973403a258221"
+    },
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min_v2/build_consulting_charts.py",
+      "bytes": 6426,
+      "sha256": "5e421f8279c3cf74a8832b25a2803768f872d6d0bd01ec2d8245d3ed271f707e"
+    },
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min_v2/build_bg9_overview_7min_v2.py",
+      "bytes": 34981,
+      "sha256": "f94565fdfcd9d98b52588bc6ee8246ea651318f18442cd65172f62f330a7dbd7"
+    },
+    {
+      "path": "H_Final_Delivery/BG9_overview_presentation_7min_v2/verify_bg9_overview_7min_v2.py",
+      "bytes": 11590,
+      "sha256": "7b343f6bfaf87e6c91226a579dd063164428976a3455c8e1538c5ff774b893c2"
+    }
+  ]
+}

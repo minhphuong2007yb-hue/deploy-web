@@ -1,0 +1,145 @@
+{
+  "suite": "COOLMATE ANALYTICS AGENT — Contextual Formula Explanation Suite (Unified App v1.2)",
+  "executed_at_utc7": "2026-12-17 15:49:57",
+  "overall_status": "PASS",
+  "passed": 7,
+  "failed": 0,
+  "glossary_terms_registered": [
+    "binomial_p",
+    "excess_mass_ratio",
+    "cvr",
+    "z_test",
+    "z_stat",
+    "pp",
+    "p_value",
+    "sci_notation",
+    "ci_95",
+    "rpr180",
+    "ltv",
+    "incremental_revenue",
+    "bootstrap",
+    "roas",
+    "did",
+    "cohens_kappa",
+    "cramers_v",
+    "monte_carlo",
+    "p50"
+  ],
+  "results": [
+    {
+      "test_id": "F-TEST-01",
+      "title": "Binomial p-value, Excess Mass Ratio & ký hiệu khoa học 8.59e-05 (đủ 5 mục + đúng số liệu 2.024 vs 1.791 & Execution ID)",
+      "status": "PASS",
+      "details": {
+        "execution_id": "EXEC-20261217-154949-14BCF36B",
+        "detected_terms": [
+          "binomial_p",
+          "excess_mass_ratio",
+          "p_value",
+          "sci_notation"
+        ]
+      }
+    },
+    {
+      "test_id": "F-TEST-02",
+      "title": "CVR, z-test, z và percentage point (pp) lấy đúng số liệu Q4/2025 (251.806 vs 93.804 phiên, -0,5570 pp, z = -7,76)",
+      "status": "PASS",
+      "details": {
+        "execution_id": "EXEC-20261217-154950-141E8EBA",
+        "detected_terms": [
+          "cvr",
+          "z_test",
+          "z_stat",
+          "pp",
+          "p_value",
+          "ci_95"
+        ],
+        "pp_example": "Phép trừ trực tiếp ở lượt `EXEC-20261217-154950-141E8EBA`: `CVR(Mobile) − CVR(Desktop) = 3,5047% − 4,0617% = -0,5570 pp` (`0,56 điểm phần trăm`)."
+      }
+    },
+    {
+      "test_id": "F-TEST-03",
+      "title": "RPR180, LTV và Khoảng tin cậy 95% CI (27.006 khách đủ 180d, 10.246 censored, 19,61% vs 28,77%, cảnh báo Profit LTV BLOCKED)",
+      "status": "PASS",
+      "details": {
+        "execution_id": "EXEC-20261217-154954-0E9C2EA1",
+        "detected_terms": [
+          "z_test",
+          "z_stat",
+          "pp",
+          "p_value",
+          "sci_notation",
+          "ci_95",
+          "rpr180",
+          "ltv",
+          "bootstrap"
+        ],
+        "rpr_example": "Lượt `EXEC-20261217-154954-0E9C2EA1` lọc đúng **`27.006` khách đủ 180 ngày** (loại `10.246` khách censored sau `04/07/2025`): Siêu sale `19,61%` vs Ngày thường `28,77%`."
+      }
+    },
+    {
+      "test_id": "F-TEST-04",
+      "title": "Incremental Revenue (KPI-20 CONDITIONAL), 95% CI của 16 KOL sạch và Bootstrap 95% CI của LTV",
+      "status": "PASS",
+      "details": {
+        "execution_id": "EXEC-20261217-154955-C1C0E349",
+        "detected_terms": [
+          "ci_95",
+          "incremental_revenue",
+          "roas"
+        ],
+        "kol_ci_example": "Số liệu `16` KOL sạch ở lượt `EXEC-20261217-154955-C1C0E349`: Trung bình `+112.210.710 VNĐ` / đợt, biên dao động 95% từ `+48.459.357 VNĐ` đến `+175.962.063 VNĐ` (đối chứng Placebo = `-4.092.245 VNĐ`).",
+        "ltv_bootstrap_example": "Chênh lệch điểm ở lượt `EXEC-20261217-154954-0E9C2EA1` là `-149.568 VNĐ`, nằm gọn trong dải Bootstrap 95% CI `[-165.764 VNĐ ; -132.332 VNĐ]` (không chứa `0 VNĐ`)."
+      }
+    },
+    {
+      "test_id": "F-TEST-05",
+      "title": "Monte Carlo, P50 (+61.146.165 VNĐ CONDITIONAL), đồng thời bao phủ đầy đủ DiD, Cohen's Kappa và Cramér's V",
+      "status": "PASS",
+      "details": {
+        "execution_id_q8": "EXEC-20261217-154955-9B00EE08",
+        "q8_terms": [
+          "monte_carlo",
+          "p50"
+        ],
+        "returns_terms": [
+          "ci_95",
+          "cohens_kappa",
+          "did",
+          "p_value",
+          "pp",
+          "z_stat",
+          "z_test"
+        ],
+        "attribution_terms": [
+          "cramers_v",
+          "p_value",
+          "roas"
+        ]
+      }
+    },
+    {
+      "test_id": "F-TEST-06",
+      "title": "Mở/đóng nhiều panel độc lập, nút Đóng tất cả, cách ly tuyệt đối giữa 2 câu hỏi liên tiếp, xử lý an toàn thuật ngữ chưa định nghĩa & 0 ảnh hưởng Dashboard F",
+      "status": "PASS",
+      "details": {
+        "multi_open_verified": true,
+        "single_close_verified": true,
+        "close_all_verified": true,
+        "turn3_q4_isolated": true,
+        "turn15_full_period_isolated": true,
+        "undefined_term_status": "UNDEFINED_TERM",
+        "glossary_term_count": 19
+      }
+    },
+    {
+      "test_id": "F-TEST-07",
+      "title": "Tính bất biến tuyệt đối: 132/132 BG1–BG9 APPROVED + 4/4 Query Planner & Live Data Query Tools v1.2 không bị chỉnh sửa",
+      "status": "PASS",
+      "details": {
+        "locked_bg1_bg9_approved": 132,
+        "query_tools_v1_2_untouched": 4
+      }
+    }
+  ]
+}

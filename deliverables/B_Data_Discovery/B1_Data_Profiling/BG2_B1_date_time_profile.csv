@@ -1,0 +1,10 @@
+﻿table_name,column_name,total_rows,non_null_count,format_distribution,format_count_types,unparseable_count,min_datetime,max_datetime,out_of_scope_before_2024,out_of_scope_after_2025,anomalies_and_observations
+campaigns,start_date,56,56,"{""YYYY-MM-DD"": 56}",1,0,2024-01-01 00:00:00,2025-12-10 00:00:00,0,0,"Định dạng thống nhất, nằm trong phạm vi 2024–2025."
+campaigns,end_date,56,56,"{""YYYY-MM-DD"": 56}",1,0,2024-02-07 00:00:00,2025-12-31 00:00:00,0,0,0 chiến dịch có end_date < start_date
+ad_daily_spend,date,3677,3677,"{""YYYY-MM-DD"": 3677}",1,0,2024-01-01 00:00:00,2025-12-31 00:00:00,0,0,"Định dạng thống nhất, nằm trong phạm vi 2024–2025."
+sessions,session_start,1977412,1977412,"{""YYYY-MM-DD HH:MM:SS"": 1740292, ""DD/MM/YYYY HH:MM"": 237120}",2,0,2024-01-01 00:03:20,2025-12-31 23:59:57,0,0,"Lẫn 2 định dạng ngày tháng (mất độ chính xác giây ở nhóm DD/MM/YYYY HH:MM); Phủ 24/24 giờ (min_hr_cnt=8232, max_hr_cnt=181168)"
+events,event_ts,2309330,2309330,"{""YYYY-MM-DD HH:MM:SS"": 2309330}",1,0,2024-01-01 00:04:17,2026-01-01 00:06:14,0,5,"5 dòng sau 2025-12-31 (VD: ['2026-01-01 00:00:40', '2026-01-01 00:01:40', '2026-01-01 00:06:14', '2026-01-01 00:00:03', '2026-01-01 00:00:17']); Phủ 24/24 giờ (min_hr_cnt=9620, max_hr_cnt=211154)"
+orders,order_ts,65315,65315,"{""YYYY-MM-DD HH:MM:SS"": 65315}",1,0,2024-01-01 00:50:32,2026-01-01 00:02:44,0,2,"2 dòng sau 2025-12-31 (VD: ['2026-01-01 00:01:08', '2026-01-01 00:02:44']); Phủ 24/24 giờ (min_hr_cnt=263, max_hr_cnt=5892)"
+customers,first_order_date,38369,38369,"{""YYYY-MM-DD"": 38369}",1,0,2024-01-01 00:00:00,2026-01-01 00:00:00,0,1,1 dòng sau 2025-12-31 (VD: ['2026-01-01'])
+returns,return_date,5845,5845,"{""YYYY-MM-DD"": 5845}",1,0,2024-01-07 00:00:00,2025-12-31 00:00:00,0,0,"Định dạng thống nhất, nằm trong phạm vi 2024–2025."
+product_reviews,review_date,11610,11610,"{""YYYY-MM-DD"": 11610}",1,0,2024-01-06 00:00:00,2025-12-31 00:00:00,0,0,"Định dạng thống nhất, nằm trong phạm vi 2024–2025."

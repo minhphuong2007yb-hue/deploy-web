@@ -1,0 +1,52 @@
+2026-12-15 15:43:24,962 | INFO | ==================================================================================
+2026-12-15 15:43:24,962 | INFO | BẮT ĐẦU B2.2 – FOREIGN KEY AUDIT & REFERENTIAL INTEGRITY (READ-ONLY)
+2026-12-15 15:43:24,962 | INFO | Python: 3.12.10 | Pandas: 3.1.1
+2026-12-15 15:43:24,963 | INFO | ==================================================================================
+2026-12-15 15:43:24,971 | INFO | Đã nạp mốc đối chiếu B1 (10 bảng) và B2.1 (10 bảng).
+2026-12-15 15:43:24,976 | INFO |   Loaded campaigns       :         56 rows (B1_match=True | 0.00s)
+2026-12-15 15:43:24,981 | INFO |   Loaded ad_daily_spend  :      3,677 rows (B1_match=True | 0.00s)
+2026-12-15 15:43:33,175 | INFO |   Loaded sessions        :  1,977,412 rows (B1_match=True | 8.19s)
+2026-12-15 15:43:40,536 | INFO |   Loaded events          :  2,309,330 rows (B1_match=True | 7.36s)
+2026-12-15 15:43:40,841 | INFO |   Loaded orders          :     65,315 rows (B1_match=True | 0.31s)
+2026-12-15 15:43:41,011 | INFO |   Loaded order_items     :    122,968 rows (B1_match=True | 0.17s)
+2026-12-15 15:43:41,015 | INFO |   Loaded products        :         64 rows (B1_match=True | 0.00s)
+2026-12-15 15:43:41,094 | INFO |   Loaded customers       :     38,369 rows (B1_match=True | 0.08s)
+2026-12-15 15:43:41,114 | INFO |   Loaded returns         :      5,845 rows (B1_match=True | 0.02s)
+2026-12-15 15:43:41,146 | INFO |   Loaded product_reviews :     11,610 rows (B1_match=True | 0.03s)
+2026-12-15 15:43:43,345 | INFO | PASS: 10/10 bảng khớp tuyệt đối tổng dòng B1 và số khóa duy nhất B2.1.
+2026-12-15 15:43:43,345 | INFO | ----------------------------------------------------------------------------------
+2026-12-15 15:43:43,346 | INFO | B2.2.1 & B2.2.2 – Kiểm tra 12 quan hệ Foreign Key (Raw Parent vs. Distinct Parent)
+2026-12-15 15:43:43,376 | INFO |   FK-01 (ad_daily_spend.campaign_id -> campaigns.campaign_id): non_null=3,677 | valid=3,677 | orphan=0 | RI=100.0000% | raw_fanout=+0 | indep=True
+2026-12-15 15:43:49,327 | INFO |   FK-02 (sessions.campaign_id -> campaigns.campaign_id): non_null=1,456,172 | valid=1,456,172 | orphan=0 | RI=100.0000% | raw_fanout=+0 | indep=True
+2026-12-15 15:43:56,000 | INFO |   FK-03 (sessions.customer_id -> customers.customer_id): non_null=271,798 | valid=271,798 | orphan=0 | RI=100.0000% | raw_fanout=+0 | indep=True
+2026-12-15 15:44:56,990 | INFO |   FK-04 (events.session_id -> sessions.session_id): non_null=2,309,330 | valid=2,309,330 | orphan=0 | RI=100.0000% | raw_fanout=+4,621 | indep=True
+2026-12-15 15:45:34,337 | INFO |   FK-05 (orders.session_id -> sessions.session_id): non_null=65,315 | valid=65,315 | orphan=0 | RI=100.0000% | raw_fanout=+126 | indep=True
+2026-12-15 15:45:35,590 | INFO |   FK-06 (orders.customer_id -> customers.customer_id): non_null=65,315 | valid=65,315 | orphan=0 | RI=100.0000% | raw_fanout=+0 | indep=True
+2026-12-15 15:45:37,545 | INFO |   FK-07 (order_items.order_id -> orders.order_id): non_null=122,968 | valid=122,968 | orphan=0 | RI=100.0000% | raw_fanout=+272 | indep=True
+2026-12-15 15:45:37,702 | INFO |   FK-08 (order_items.sku -> products.sku): non_null=122,968 | valid=122,968 | orphan=0 | RI=100.0000% | raw_fanout=+0 | indep=True
+2026-12-15 15:45:38,937 | INFO |   FK-09 (returns.order_id -> orders.order_id): non_null=5,845 | valid=5,845 | orphan=0 | RI=100.0000% | raw_fanout=+9 | indep=True
+2026-12-15 15:45:38,957 | INFO |   FK-10 (returns.sku -> products.sku): non_null=5,845 | valid=5,845 | orphan=0 | RI=100.0000% | raw_fanout=+0 | indep=True
+2026-12-15 15:45:38,990 | INFO |   FK-11 (product_reviews.sku -> products.sku): non_null=11,610 | valid=11,610 | orphan=0 | RI=100.0000% | raw_fanout=+0 | indep=True
+2026-12-15 15:45:39,772 | INFO |   FK-12 (product_reviews.customer_id -> customers.customer_id): non_null=11,610 | valid=11,610 | orphan=0 | RI=100.0000% | raw_fanout=+0 | indep=True
+2026-12-15 15:45:39,773 | INFO | ----------------------------------------------------------------------------------
+2026-12-15 15:45:39,773 | INFO | B2.2.3 – Kiểm tra quan hệ returns <-> order_items theo 4 cấp khóa
+2026-12-15 15:45:40,271 | INFO |   [L1_order_id] matched=5845/5845 (100.00%) | unmatched=0 | multi_ret_common=181 | multi_oi_common=4516 | M:N_both=181 | ret_LJ_rows=13456 (+7611)
+2026-12-15 15:45:41,143 | INFO |   [L2_order_id_sku] matched=5845/5845 (100.00%) | unmatched=0 | multi_ret_common=7 | multi_oi_common=97 | M:N_both=7 | ret_LJ_rows=5950 (+105)
+2026-12-15 15:45:42,500 | INFO |   [L3_order_id_sku_size_raw] matched=5826/5845 (99.67%) | unmatched=19 | multi_ret_common=3 | multi_oi_common=20 | M:N_both=3 | ret_LJ_rows=5868 (+23)
+2026-12-15 15:45:43,766 | INFO |   [L4_order_id_sku_UPPER_size_temp] matched=5845/5845 (100.00%) | unmatched=0 | multi_ret_common=3 | multi_oi_common=20 | M:N_both=3 | ret_LJ_rows=5868 (+23)
+2026-12-15 15:45:43,766 | INFO | ----------------------------------------------------------------------------------
+2026-12-15 15:45:43,767 | INFO | B2.2.4 – Đánh giá Cardinality & Join Fan-out Risk (Raw-to-Raw vs. Distinct-Parent)
+2026-12-15 15:46:24,113 | INFO | ----------------------------------------------------------------------------------
+2026-12-15 15:46:24,113 | INFO | B2.2.5 – Kiểm tra định lượng các điểm nghi vấn (Read-only)
+2026-12-15 15:46:29,050 | INFO |   [Suspicious] dup_sessions->events=4,621, orders=126 | dup_orders->oi=272, ret=9
+2026-12-15 15:46:29,050 | INFO |   [Suspicious] 2026-01-01 parent session_start: {'SS01973406': '2025-12-31 23:58:30', 'SS01973403': '2025-12-31 23:57:45', 'SS01973357': '2025-12-31 23:41:24', 'SS01973361': '2025-12-31 23:43:11', 'SS01973411': '2025-12-31 23:59:54', 'SS01973408': '2025-12-31 23:59:26'}
+2026-12-15 15:46:29,050 | INFO |   [Suspicious] 14 Email campaigns sessions=7,261
+2026-12-15 15:46:29,062 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B2_Key_Audit\B2.2_Foreign_Key_Audit\BG2_B2.2_referential_integrity.csv (12 dòng)
+2026-12-15 15:46:29,070 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B2_Key_Audit\B2.2_Foreign_Key_Audit\BG2_B2.2_orphan_records.csv (31 dòng)
+2026-12-15 15:46:29,077 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B2_Key_Audit\B2.2_Foreign_Key_Audit\BG2_B2.2_cardinality_analysis.csv (18 dòng)
+2026-12-15 15:46:29,084 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B2_Key_Audit\B2.2_Foreign_Key_Audit\BG2_B2.2_join_fanout_risk.csv (18 dòng)
+2026-12-15 15:46:29,091 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B2_Key_Audit\B2.2_Foreign_Key_Audit\BG2_B2.2_returns_order_items_match.csv (4 dòng)
+2026-12-15 15:46:29,093 | INFO | ==================================================================================
+2026-12-15 15:46:29,094 | INFO | HOÀN TẤT B2.2 FOREIGN KEY AUDIT TRONG 184.13 GIÂY | 0 LỖI
+2026-12-15 15:46:29,094 | INFO | 10/10 CSV gốc nguyên vẹn; chưa chạy B2.3 hoặc BG3.
+2026-12-15 15:46:29,094 | INFO | ==================================================================================

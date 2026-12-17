@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "id": "P3V-01",
+      "title": "Đối soát số dòng trước/sau trên cả 11 bảng (0 dòng bị xóa/gộp; 8 bảng passthrough khớp SHA-256)",
+      "status": "PASS",
+      "evidence": "order_items=122,968==122,968; orders=65,165==65,165; returns=5,845==5,845; passthrough_sha256=8/8"
+    },
+    {
+      "id": "P3V-02",
+      "title": "Tính duy nhất 100%, không NULL & ổn định của order_item_surrogate_id (OPT-4A)",
+      "status": "PASS",
+      "evidence": "unique=122,968/122,968; nulls=0; deterministic_1_to_N=True; flagged_CR04_rows=661"
+    },
+    {
+      "id": "P3V-03",
+      "title": "Đối soát qty, subtotal, bảo toàn orders.total gốc, công thức total_validated & ghi chú chưa xác minh thực thu",
+      "status": "PASS",
+      "evidence": "qty=140,425; oi_amt==subtotal=41,801,579,000; raw_total_untouched=True; 10x_flagged=145; total_validated_all=40,401,378,000 (Delivered=38,429,483,000); settlement_disclaimer=True"
+    },
+    {
+      "id": "P3V-04",
+      "title": "Kiểm chứng CR-05 Pre-Aggregation Contract (0 fan-out cả cấp khóa 5.842 & cấp return_id 5.845; 0 VNĐ lệch refund)",
+      "status": "PASS",
+      "evidence": "key_join=5,842 (fanout=0, refund=1,835,367,000); row_to_preagg_join=5,845 (fanout=0, refund=1,835,367,000); oi_preagg=122,637 (41,801,579,000); contract_doc=True"
+    },
+    {
+      "id": "P3V-05",
+      "title": "Kiểm chứng QT-04 (661), QT-05 (63), QT-06 (145) & khả năng khôi phục 100% về Phase 2 (df.equals)",
+      "status": "PASS",
+      "evidence": "QT04=661, QT05=63, QT06=145; FLAG_AND_MIRROR_NO_DELETE & SHA256_len64=True; reversible_to_P2(oi=True, od=True, rt=True)"
+    },
+    {
+      "id": "P3V-06",
+      "title": "Xác nhận ngoại lệ ngoài phạm vi (CR-07 & CR-15..CR-22 BLOCKED) giữ nguyên 100%, chưa tạo QT-07",
+      "status": "PASS",
+      "evidence": "no_QT07=True; CR07_intact=True (2 ord, 5 ev, 1 cust in 2026; 156 ret & 354 rev on 2025-12-31); BLOCKED_intact=True"
+    },
+    {
+      "id": "P3V-07",
+      "title": "Bất biến SHA-256 toàn bộ 61/61 tệp nguồn, Phase 0–1, Phase 2, QT-01..03 & Baselines APPROVED",
+      "status": "PASS",
+      "evidence": "immutable=61/61 (raw=10/10, P1=11/11, P2=11/11, QT01..03=6/6, locked_docs_manifests=23/23)"
+    }
+  ]
+}

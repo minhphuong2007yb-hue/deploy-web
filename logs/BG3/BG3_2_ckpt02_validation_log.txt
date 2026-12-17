@@ -1,0 +1,21 @@
+========================================================================================
+BG3.2 CKPT-02 DUPLICATE REVIEW - INDEPENDENT VALIDATION LOG
+Timestamp: 2026-12-16 15:22:54
+========================================================================================
+[CK2-01] PASS | Cấu trúc, số lượng & tính duy nhất của BG3_2_CKPT02_DUPLICATE_REGISTER.csv
+         Evidence: rows=10,150, cols=19, counts={'events': 6000, 'sessions': 4000, 'orders': 150}, empty=0, uniq_key=True, uniq_qrid=True
+[CK2-02] PASS | Kiểm chứng độc lập df.equals() cặp (kept vs quarantine) & khối đuôi liên tục trên 3 bảng
+         Evidence: details={'sessions': {'exact_df_equals': True, 'all_kept_in_head': True, 'quar_is_exact_contiguous_tail': True, 'head_100pct_unique_pk': True}, 'events': {'exact_df_equals': True, 'all_kept_in_head': True, 'quar_is_exact_contiguous_tail': True, 'head_100pct_unique_pk': True}, 'orders': {'exact_df_equals': True, 'all_kept_in_head': True, 'quar_is_exact_contiguous_tail': True, 'head_100pct_unique_pk': True}}
+[CK2-03] PASS | Thiết kế Quarantine (source_row_id, reason_code, original_row_hash, restore_mapping) & 0 xung đột
+         Evidence: exact_type=100%(True), hash_match=100%(True), sha256_len64=True, restore_mapping=True, review_doc_complete=True
+[CK2-04] PASS | Xác nhận CHƯA tạo dữ liệu Quarantine thực tế & CHƯA chạy Phase 2 deduplication
+         Evidence: quarantine_data_files=0, data/cleaned_entries=['phase1_auto_safe']
+[CK2-05] PASS | Xác minh bất biến SHA-256 trên toàn bộ 36 tệp nguồn & baseline APPROVED
+         Evidence: raw_10=10/10; phase1_parquet=11/11; phase1_meta=3/3; bg2_bg31_locked=12/12
+----------------------------------------------------------------------------------------
+CKPT-02 ARTIFACT CHECKSUMS (SHA-256):
+  reports\BG3\BG3.2\BG3_2_CKPT02_DUPLICATE_REVIEW.md | 13,960 bytes | 554301d7a91715c61b8d1cbc42a402e1b5a02bad7d31ea11bfb1c1ecb2dbd1ac
+  reports\BG3\BG3.2\BG3_2_CKPT02_DUPLICATE_REGISTER.csv | 4,621,212 bytes | b636b5cdd68662363cbb0ffb0e5af963b06bbf0ff1a97293c21de96141304e91
+----------------------------------------------------------------------------------------
+CKPT-02 VALIDATION SUMMARY: 5/5 PASSED | Elapsed: 1.58s | Exit: ALL_PASS
+========================================================================================

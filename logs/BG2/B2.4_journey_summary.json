@@ -1,0 +1,270 @@
+{
+  "inputs": {
+    "sessions_raw": 1977412,
+    "sessions_dedup": 1973412,
+    "sessions_dup": 4000,
+    "events_raw": 2309330,
+    "events_dedup": 2303330,
+    "events_dup": 6000,
+    "orders_raw": 65315,
+    "orders_dedup": 65165,
+    "orders_dup": 150,
+    "customers_table": 38369,
+    "returns_table": 5845,
+    "timestamp_invalid_counts": {
+      "session_start": 0,
+      "event_ts": 0,
+      "order_ts": 0
+    },
+    "session_start_dmy_no_sec_dedup": 236629
+  },
+  "B2.4.1_visitor_profile": {
+    "total_unique_visitors": 1215938,
+    "sessions_null_visitor_raw": 0,
+    "sessions_null_visitor_dedup": 0,
+    "visitors_1_session": 794829,
+    "visitors_multi_session": 421109,
+    "visitor_session_bins": {
+      "1": 794829,
+      "2": 318524,
+      "3": 65754,
+      "4_to_5": 15339,
+      "6_to_10": 10543,
+      "gt_10": 10949
+    },
+    "visitor_session_stats": {
+      "count": 1215938,
+      "min": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "mean": 1.62,
+      "p75": 2.0,
+      "p95": 3.0,
+      "max": 128.0
+    },
+    "visitors_with_customer_id": 33506,
+    "visitors_without_customer_id": 1182432,
+    "visitors_always_anon": 1182432,
+    "visitors_always_login": 0,
+    "visitors_mixed_anon_login": 33506,
+    "visitors_multi_customer_id": 0,
+    "customers_in_sessions": 33506,
+    "customers_multi_visitor_id": 0,
+    "customers_in_table_not_in_sessions": 4863,
+    "customers_in_orders_not_in_sessions": 4863,
+    "customer_to_visitor_stats": {
+      "count": 33506,
+      "min": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "mean": 1.0,
+      "p75": 1.0,
+      "p95": 1.0,
+      "max": 1.0
+    },
+    "visitor_to_customer_stats": {
+      "count": 33506,
+      "min": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "mean": 1.0,
+      "p75": 1.0,
+      "p95": 1.0,
+      "max": 1.0
+    },
+    "via_orders_unique_vids": 38369,
+    "via_orders_unique_cids": 38369,
+    "via_orders_vid_multi_cid": 0,
+    "via_orders_cid_multi_vid": 0,
+    "visitor_purchase_dropped_by_chronological_order": 18236,
+    "first_orders_in_anon_session": 38369
+  },
+  "B2.4.3_first_order": {
+    "total_purchasing_visitors": 38369,
+    "buy_first_session_visitors": 25963,
+    "buy_multi_session_visitors": 12406,
+    "unknown_no_visitor_id": 0,
+    "no_order_observed_visitors": 1177569,
+    "neg_time_to_first_order_total": 0,
+    "neg_time_to_first_order_first_sess": 0,
+    "neg_time_to_first_order_multi_sess": 0,
+    "neg_time_to_first_order_dmy": 0,
+    "first_ord_time_all_sec": {
+      "count": 38369,
+      "min": 300.0,
+      "p25": 740.0,
+      "median": 1183.0,
+      "mean": 55199.64,
+      "p75": 43368.0,
+      "p95": 316795.8,
+      "max": 1633588.0
+    },
+    "first_ord_time_first_sess_sec": {
+      "count": 25963,
+      "min": 300.0,
+      "p25": 595.0,
+      "median": 893.0,
+      "mean": 896.4,
+      "p75": 1197.0,
+      "p95": 1439.0,
+      "max": 1554.0
+    },
+    "first_ord_time_multi_sess_days": {
+      "count": 12406,
+      "min": 0.01,
+      "p25": 0.57,
+      "median": 1.34,
+      "mean": 1.95,
+      "p75": 2.74,
+      "p95": 5.85,
+      "max": 18.91
+    },
+    "multi_sess_sessions_before_stats": {
+      "count": 12406,
+      "min": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "mean": 1.25,
+      "p75": 1.0,
+      "p95": 2.0,
+      "max": 4.0
+    },
+    "multi_sess_events_in_prior_sess_stats": {
+      "count": 12406,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "mean": 1.28,
+      "p75": 2.0,
+      "p95": 3.0,
+      "max": 11.0
+    },
+    "all_buyers_events_before_first_purchase_stats": {
+      "count": 38369,
+      "min": 1.0,
+      "p25": 3.0,
+      "median": 4.0,
+      "mean": 3.79,
+      "p75": 4.0,
+      "p95": 6.0,
+      "max": 15.0
+    }
+  },
+  "B2.4.4_funnels": {
+    "session_presence": {
+      "view_product": 1591677,
+      "add_to_cart": 350347,
+      "begin_checkout": 193922,
+      "payment_submitted": 102219,
+      "purchase": 65165
+    },
+    "session_sequential": {
+      "view_product": 1591677,
+      "add_to_cart": 346499,
+      "begin_checkout": 151683,
+      "payment_submitted": 50747,
+      "purchase": 16939
+    },
+    "session_orders_total": 65165,
+    "session_orders_delivered": 61921,
+    "session_orders_cancelled": 3244,
+    "visitor_presence": {
+      "view_product": 1044613,
+      "add_to_cart": 251760,
+      "begin_checkout": 136539,
+      "payment_submitted": 67252,
+      "purchase": 38369
+    },
+    "visitor_sequential": {
+      "view_product": 1044613,
+      "add_to_cart": 249941,
+      "begin_checkout": 113007,
+      "payment_submitted": 42879,
+      "purchase": 20133
+    },
+    "visitor_any_order": 38369,
+    "visitor_delivered_order": 37253,
+    "visitor_cancel_only": 1116
+  },
+  "B2.4.6_timing_and_overlaps": {
+    "step_timings_sec": {
+      "view_product_to_add_to_cart": {
+        "count": 350347,
+        "min": -34.0,
+        "p25": 74.0,
+        "median": 129.0,
+        "mean": 129.23,
+        "p75": 184.0,
+        "p95": 236.0,
+        "max": 292.0,
+        "negative_count": 3848,
+        "zero_count": 342,
+        "gt_1hour_count": 0
+      },
+      "add_to_cart_to_begin_checkout": {
+        "count": 193922,
+        "min": -242.0,
+        "p25": 20.0,
+        "median": 131.0,
+        "mean": 130.44,
+        "p75": 241.0,
+        "p95": 365.0,
+        "max": 511.0,
+        "negative_count": 40107,
+        "zero_count": 430,
+        "gt_1hour_count": 0
+      },
+      "begin_checkout_to_payment_submitted": {
+        "count": 102219,
+        "min": -450.0,
+        "p25": -42.0,
+        "median": 129.0,
+        "mean": 128.9,
+        "p75": 299.0,
+        "p95": 508.0,
+        "max": 710.0,
+        "negative_count": 31239,
+        "zero_count": 146,
+        "gt_1hour_count": 0
+      },
+      "payment_submitted_to_purchase": {
+        "count": 65165,
+        "min": -679.0,
+        "p25": -101.0,
+        "median": 127.0,
+        "mean": 128.98,
+        "p75": 359.0,
+        "p95": 661.0,
+        "max": 930.0,
+        "negative_count": 23075,
+        "zero_count": 72,
+        "gt_1hour_count": 0
+      }
+    },
+    "out_of_order_pairs": {
+      "view_product->add_to_cart": 3848,
+      "add_to_cart->begin_checkout": 40107,
+      "begin_checkout->payment_submitted": 31239,
+      "payment_submitted->purchase": 23075
+    },
+    "events_before_session_start": 0,
+    "exact_same_start_pairs": 11,
+    "exact_same_start_vids": 11,
+    "overlap_with_prev_ev_pairs": 513,
+    "overlap_with_prev_ev_vids": 513,
+    "overlap_union_pairs": 514,
+    "overlap_union_vids": 514,
+    "inter_sess_lt30m_pairs": 13874,
+    "inter_sess_gap_sec_stats": {
+      "count": 757474,
+      "min": 0.0,
+      "p25": 37150.0,
+      "median": 161040.0,
+      "mean": 1313553.73,
+      "p75": 1005094.75,
+      "p95": 6851498.05,
+      "max": 52139937.0
+    }
+  },
+  "duration_sec": 89.23
+}

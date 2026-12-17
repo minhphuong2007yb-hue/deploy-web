@@ -1,0 +1,32 @@
+﻿fk_id,child_table,fk_column,parent_table,orphan_key_value,orphan_row_count,classification,notes
+FK-01,ad_daily_spend,campaign_id,campaigns,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 3,677 dòng FK khác NULL (NULL=0, indep_check=True)."
+FK-02,sessions,campaign_id,campaigns,NONE (0_ORPHANS),0,VALID_REFERENCE_AND_NULL_OPTIONAL,"0 bản ghi orphan trên 1,456,172 dòng FK khác NULL (NULL=521,240, indep_check=True)."
+FK-03,sessions,customer_id,customers,NONE (0_ORPHANS),0,VALID_REFERENCE_AND_NULL_OPTIONAL,"0 bản ghi orphan trên 271,798 dòng FK khác NULL (NULL=1,705,614, indep_check=True)."
+FK-04,events,session_id,sessions,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 2,309,330 dòng FK khác NULL (NULL=0, indep_check=True)."
+FK-05,orders,session_id,sessions,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 65,315 dòng FK khác NULL (NULL=0, indep_check=True)."
+FK-06,orders,customer_id,customers,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 65,315 dòng FK khác NULL (NULL=0, indep_check=True)."
+FK-07,order_items,order_id,orders,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 122,968 dòng FK khác NULL (NULL=0, indep_check=True)."
+FK-08,order_items,sku,products,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 122,968 dòng FK khác NULL (NULL=0, indep_check=True)."
+FK-09,returns,order_id,orders,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 5,845 dòng FK khác NULL (NULL=0, indep_check=True)."
+FK-10,returns,sku,products,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 5,845 dòng FK khác NULL (NULL=0, indep_check=True)."
+FK-11,product_reviews,sku,products,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 11,610 dòng FK khác NULL (NULL=0, indep_check=True)."
+FK-12,product_reviews,customer_id,customers,NONE (0_ORPHANS),0,VALID_REFERENCE,"0 bản ghi orphan trên 11,610 dòng FK khác NULL (NULL=0, indep_check=True)."
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0001498 | CM022 | XXL,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0004575 | CM056 | XXL,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0006482 | CM010 | S,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0011502 | CM017 | M,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0033642 | CM049 | L,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0035200 | CM030 | L,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0035582 | CM029 | L,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0038050 | CM015 | L,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0042931 | CM053 | M,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0046975 | CM030 | XL,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0048865 | CM018 | M,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0049242 | CM003 | L,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0049649 | CM034 | S,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0051315 | CM005 | XL,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0053035 | CM040 | L,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0054672 | CM026 | XXL,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0055028 | CM047 | M,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0061003 | CM044 | S,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).
+COMPOSITE_L3_order_id_sku_size_raw,returns,order_id+sku+size,order_items,DH0062713 | CM043 | XL,1,COMPOSITE_UNMATCHED_CASE_SENSITIVE,Không khớp dòng hàng ở order_items tại cấp khóa ghép (kiểm tra lệch hoa/thường size).

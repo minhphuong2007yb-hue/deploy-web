@@ -1,0 +1,224 @@
+{
+  "timestamp": "2026-12-16 16:36:42",
+  "groups": {
+    "BG1_v1_1_2": [
+      {
+        "path": "A_Planning/v1.1.2/BG1_analysis_plan_v1.1.2.md",
+        "bytes": 28767,
+        "sha256": "13c728e5d987a8e7155694c6e02c4b3c36e81f6855b75f5968b159c97beb1afa"
+      },
+      {
+        "path": "A_Planning/v1.1.1/Q3_claims_reference.md",
+        "bytes": 20095,
+        "sha256": "3b960263ee7d5235c90312346942cabb731d636d2f20656a35e122920cc90776"
+      },
+      {
+        "path": "A_Planning/v1.1.1/BG1_KPI_validation_summary.md",
+        "bytes": 12338,
+        "sha256": "3cf5fd5d02a11c3a59ef85fd2f3be34051af991e9ee1f8c259ed913200122654"
+      },
+      {
+        "path": "A_Planning/v1.1.1/BG1_final_review_v1.1.1.md",
+        "bytes": 16320,
+        "sha256": "c39fb19fee024cf20f90c01e7247f4d8e12c75d8119f0125b7b21f561d201636"
+      },
+      {
+        "path": "A_Planning/v1.1/BG1_KPI_dictionary_v1.1.csv",
+        "bytes": 37297,
+        "sha256": "aa23f794badca2c859fe33f8fcdcab229ebb149a22b377af3e781bd7d23802d6"
+      },
+      {
+        "path": "A_Planning/v1.1/BG1_market_research_v1.1.md",
+        "bytes": 20662,
+        "sha256": "7f9122e5feec73f632279355d09d27da1ca47fe149532cf0d328dc9f36e7576c"
+      },
+      {
+        "path": "A_Planning/v1.1/BG1_return_reason_sample_analysis_v1.1.md",
+        "bytes": 10009,
+        "sha256": "e2fef7f980465b20b2b7a57e244940181556ebed7fb6c1a15a970a579c17493b"
+      },
+      {
+        "path": "A_Planning/v1.1/BG1_risk_and_assumption_register_v1.1.md",
+        "bytes": 23007,
+        "sha256": "8da8859df4dc4eacf3875ea5973aaa4ac53025263af60c4f0ac43e83910e8817"
+      },
+      {
+        "path": "A_Planning/v1.1/BG1_independent_audit_report_v1.1.md",
+        "bytes": 15160,
+        "sha256": "35945eddab3dccb53cf39b753f905cfe046fe30420c878030e6124da1a9e07b5"
+      }
+    ],
+    "B1": [
+      {
+        "path": "deliverables/B_Data_Discovery/B1_Data_Profiling/BG2_B1_data_profiling_report.md",
+        "bytes": 33930,
+        "sha256": "24fc139f3b370aa02e73b189165c4ed5d38151132e4a463ad92737085d2c3470"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B1_Data_Profiling/BG2_B1_column_profile.csv",
+        "bytes": 18841,
+        "sha256": "977c9b486d01824e65a4979bd46cef738d534d51a330145ce13bb96fcb3503c1"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B1_Data_Profiling/BG2_B1_missing_value_report.csv",
+        "bytes": 9951,
+        "sha256": "803c5f31ebd8095ebd44a62b33f0f55ee30e49dd8148017577f423e24c48e9d4"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B1_Data_Profiling/BG2_B1_duplicate_report.csv",
+        "bytes": 5765,
+        "sha256": "b0a9953ac02af6cb5ef4c3dc22fb17183ff9ca808593b9b43d7fa39d9d3c4406"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B1_Data_Profiling/BG2_B1_identifier_profile.csv",
+        "bytes": 6178,
+        "sha256": "77dfa3302edf34848e01b8273e76f989b6839f469c0793e6f2a3c70a85e18855"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B1_Data_Profiling/BG2_B1_date_time_profile.csv",
+        "bytes": 2076,
+        "sha256": "5c82eb1ae533a9ba4971ebfff8683389ab5a8bd8e09bdd6654005c9031666ef2"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B1_Data_Profiling/BG2_B1_quality_assessment.csv",
+        "bytes": 4734,
+        "sha256": "ec5e347cc54996aa2a692d0d5e71da035de07140b4d90582a91610c11a1da167"
+      }
+    ],
+    "B2_1": [
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.1_Primary_Key_Audit/BG2_B2.1_primary_key_audit_report.md",
+        "bytes": 11850,
+        "sha256": "0878aeac9cc3b2dd479ceee98604e51f15184363c95717a0b52fb95995669a67"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.1_Primary_Key_Audit/BG2_B2.1_primary_key_summary.csv",
+        "bytes": 4003,
+        "sha256": "7bae4e37723d63669f433ef60f0f4dd301f56df62bfa19f27d648a30a537236f"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.1_Primary_Key_Audit/BG2_B2.1_duplicate_key_details.csv",
+        "bytes": 650280,
+        "sha256": "94d38c2224236b5ce4b9f342ac46a0afedc84bcb5012c78d3c970e114f76a486"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.1_Primary_Key_Audit/BG2_B2.1_composite_key_analysis.csv",
+        "bytes": 2819,
+        "sha256": "f66ef9595b9fb903e2033af675ad328ac4ffb0ecc61d9cc21690cbcab7b4bae4"
+      }
+    ],
+    "B2_2_v1_1": [
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.2_Foreign_Key_Audit/BG2_B2.2_foreign_key_audit_report.md",
+        "bytes": 21461,
+        "sha256": "b6ab892332e3ef7a0cb2f9d46829644a25076eba0c95bfdd2b7225ae23ab097a"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.2_Foreign_Key_Audit/BG2_B2.2_final_audit_review.md",
+        "bytes": 7356,
+        "sha256": "ccb795d5845cead6cf0cbd67c85e7c068e713214106f3b4d85e2c270d60f6d87"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.2_Foreign_Key_Audit/BG2_B2.2_referential_integrity.csv",
+        "bytes": 4336,
+        "sha256": "f9c529246eb235a38d776a1bef3027af8d12ac5b12e2d944ae7ab0765c1b2e21"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.2_Foreign_Key_Audit/BG2_B2.2_orphan_records.csv",
+        "bytes": 8684,
+        "sha256": "b2f5f41a2adae2675067306000fb58c62fa870af94463ec8b042b4bf752db886"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.2_Foreign_Key_Audit/BG2_B2.2_cardinality_analysis.csv",
+        "bytes": 3813,
+        "sha256": "543a92821403bfe27615c5317ca366cda677ee9bc0ffcc402691c2aff7cc8a57"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.2_Foreign_Key_Audit/BG2_B2.2_join_fanout_risk.csv",
+        "bytes": 3926,
+        "sha256": "7b652c40da90e133ccefb9d4934f258b66b0c78f7374c79812160a8fffba21c8"
+      },
+      {
+        "path": "deliverables/B_Data_Discovery/B2_Key_Audit/B2.2_Foreign_Key_Audit/BG2_B2.2_returns_order_items_match.csv",
+        "bytes": 1413,
+        "sha256": "8cd8086ecf3d2beba81ffc1289ecceac8175b2f23c69866c7490f86e00f1f647"
+      }
+    ],
+    "B2_3_v1_1": [
+      {
+        "path": "reports/BG2/B2.3/BG2_B2.3_data_reconciliation_report.md",
+        "bytes": 55083,
+        "sha256": "d4f3fb6c7bb8433139e362098e6a7e5e5bd89dc0710953ba7bd9323c78deebba"
+      },
+      {
+        "path": "reports/BG2/B2.3/BG2_B2.3_clicks_sessions_reconciliation.csv",
+        "bytes": 1570275,
+        "sha256": "a5a39a3631b4d53b151a4bd5aa25a8f98ee9b761f00b29f90ad43f80b0015ed5"
+      },
+      {
+        "path": "reports/BG2/B2.3/BG2_B2.3_sessions_events_reconciliation.csv",
+        "bytes": 1976,
+        "sha256": "e75537f95c16ec0a74f6e3976b6c68da94ffe9f000c4d3792dcc8c234ef7a93c"
+      },
+      {
+        "path": "reports/BG2/B2.3/BG2_B2.3_purchase_orders_reconciliation.csv",
+        "bytes": 2305,
+        "sha256": "be632b06fdbf8a10858617a36d63fc48c5ca705781696768a14b0a853c50ea6b"
+      },
+      {
+        "path": "reports/BG2/B2.3/BG2_B2.3_orders_order_items_reconciliation.csv",
+        "bytes": 1913,
+        "sha256": "2e4fb686562b6f077097535c73b5ce808b4b2ab5f79cdd6a386f427ba359b5ae"
+      },
+      {
+        "path": "reports/BG2/B2.3/BG2_B2.3_returns_reconciliation.csv",
+        "bytes": 2268,
+        "sha256": "ed7c77f9e8a927bc1655a462807fb83652679805704b7482959808b9b6b9a258"
+      },
+      {
+        "path": "reports/BG2/B2.3/BG2_B2.3_data_quality_exceptions.csv",
+        "bytes": 3913,
+        "sha256": "c25e76cbcb7b2c436b029c2b48c03657e7a991f1dc1af52c6102e9c7896d170f"
+      }
+    ],
+    "B2_4_v1_1": [
+      {
+        "path": "reports/BG2/B2.4/BG2_B2.4_customer_journey_report.md",
+        "bytes": 39375,
+        "sha256": "e9645c4d04f1ecda03ac91d4ddc7d155baa5abb8e93616faba96dd454ed037a4"
+      },
+      {
+        "path": "reports/BG2/B2.4/BG2_B2.4_visitor_profile.csv",
+        "bytes": 2254,
+        "sha256": "406109782c371186dad16f19314e12e79b83f96843b5627df4f5b99cbf251211"
+      },
+      {
+        "path": "reports/BG2/B2.4/BG2_B2.4_customer_journey_summary.csv",
+        "bytes": 9898,
+        "sha256": "f033c30b7cd6d303cefd15c3fb75a78023ae86f72ea24b259d5fd4c01ec244f6"
+      },
+      {
+        "path": "reports/BG2/B2.4/BG2_B2.4_session_funnel.csv",
+        "bytes": 3731,
+        "sha256": "9f6e7db56c83ba3170f52b246a00bd448010e1abc455bc67054fd8f218a2a579"
+      },
+      {
+        "path": "reports/BG2/B2.4/BG2_B2.4_visitor_funnel.csv",
+        "bytes": 3570,
+        "sha256": "244756cf12fd4feb087baf41e44ffea6901467f61ffff710f1f184a8b2960e43"
+      },
+      {
+        "path": "reports/BG2/B2.4/BG2_B2.4_first_order_journey.csv",
+        "bytes": 1809,
+        "sha256": "895824736439ac3a63d8ff98017df6fc9e4f9d67d0b98f98889ec8e84be4c09e"
+      },
+      {
+        "path": "reports/BG2/B2.4/BG2_B2.4_journey_exceptions.csv",
+        "bytes": 4438,
+        "sha256": "a747e6266f30fa915042c986298e181017de439fa274a7c4507d2c5b72161689"
+      }
+    ]
+  },
+  "total_files": 41,
+  "missing_files": []
+}

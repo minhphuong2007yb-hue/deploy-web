@@ -1,0 +1,21 @@
+============================================================================================
+BG3.2 PHASE 3 (CKPT-03) - INDEPENDENT POST-EXECUTION VALIDATION LOG
+Timestamp: 2026-12-16 15:46:18
+============================================================================================
+[P3V-01] PASS | Đối soát số dòng trước/sau trên cả 11 bảng (0 dòng bị xóa/gộp; 8 bảng passthrough khớp SHA-256)
+          Evidence: order_items=122,968==122,968; orders=65,165==65,165; returns=5,845==5,845; passthrough_sha256=8/8
+[P3V-02] PASS | Tính duy nhất 100%, không NULL & ổn định của order_item_surrogate_id (OPT-4A)
+          Evidence: unique=122,968/122,968; nulls=0; deterministic_1_to_N=True; flagged_CR04_rows=661
+[P3V-03] PASS | Đối soát qty, subtotal, bảo toàn orders.total gốc, công thức total_validated & ghi chú chưa xác minh thực thu
+          Evidence: qty=140,425; oi_amt==subtotal=41,801,579,000; raw_total_untouched=True; 10x_flagged=145; total_validated_all=40,401,378,000 (Delivered=38,429,483,000); settlement_disclaimer=True
+[P3V-04] PASS | Kiểm chứng CR-05 Pre-Aggregation Contract (0 fan-out cả cấp khóa 5.842 & cấp return_id 5.845; 0 VNĐ lệch refund)
+          Evidence: key_join=5,842 (fanout=0, refund=1,835,367,000); row_to_preagg_join=5,845 (fanout=0, refund=1,835,367,000); oi_preagg=122,637 (41,801,579,000); contract_doc=True
+[P3V-05] PASS | Kiểm chứng QT-04 (661), QT-05 (63), QT-06 (145) & khả năng khôi phục 100% về Phase 2 (df.equals)
+          Evidence: QT04=661, QT05=63, QT06=145; FLAG_AND_MIRROR_NO_DELETE & SHA256_len64=True; reversible_to_P2(oi=True, od=True, rt=True)
+[P3V-06] PASS | Xác nhận ngoại lệ ngoài phạm vi (CR-07 & CR-15..CR-22 BLOCKED) giữ nguyên 100%, chưa tạo QT-07
+          Evidence: no_QT07=True; CR07_intact=True (2 ord, 5 ev, 1 cust in 2026; 156 ret & 354 rev on 2025-12-31); BLOCKED_intact=True
+[P3V-07] PASS | Bất biến SHA-256 toàn bộ 61/61 tệp nguồn, Phase 0–1, Phase 2, QT-01..03 & Baselines APPROVED
+          Evidence: immutable=61/61 (raw=10/10, P1=11/11, P2=11/11, QT01..03=6/6, locked_docs_manifests=23/23)
+--------------------------------------------------------------------------------------------
+PHASE 3 (CKPT-03) INDEPENDENT VALIDATION: 7/7 PASSED | Elapsed: 1.12s | Exit: ALL_PASS
+============================================================================================

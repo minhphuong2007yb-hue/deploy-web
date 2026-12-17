@@ -1,0 +1,151 @@
+﻿model,segment,channel,attributed_net_rev,attributed_orders,lookback_days
+Last-click,New,Email,898296000.0,1533.0,30
+Last-click,New,Facebook Ads,3403625000.0,5808.0,30
+Last-click,New,Google – từ khóa chung,5234514000.0,8986.0,30
+Last-click,New,Google – từ khóa thương hiệu,1891880000.0,3172.0,30
+Last-click,New,KOL/KOC,329886000.0,588.0,30
+Last-click,New,TikTok Ads,1899648000.0,3236.0,30
+Last-click,New,Tiếp thị lại,2439618000.0,4137.0,30
+Last-click,New,Trực tiếp (Direct),3265196000.0,5509.0,30
+Last-click,New,Tự nhiên (Organic),2546788000.0,4283.0,30
+Last-click,Returning,Email,1737431000.0,2915.0,30
+Last-click,Returning,Google – từ khóa thương hiệu,3700861000.0,6216.0,30
+Last-click,Returning,Tiếp thị lại,3669514000.0,6137.0,30
+Last-click,Returning,Trực tiếp (Direct),4394886000.0,7411.0,30
+Last-click,Returning,Tự nhiên (Organic),1181351000.0,1988.0,30
+Linear,New,Email,590595685.8585858,1012.3762626262626,30
+Linear,New,Facebook Ads,4251479200.0,7240.966666666666,30
+Linear,New,Google – từ khóa chung,6527059900.0,11193.416666666666,30
+Linear,New,Google – từ khóa thương hiệu,1215608388.3838384,2052.9025252525253,30
+Linear,New,KOL/KOC,429434800.0,742.0333333333333,30
+Linear,New,TikTok Ads,2357733866.6666665,4002.4166666666665,30
+Linear,New,Tiếp thị lại,1558422456.5656567,2662.6449494949493,30
+Linear,New,Trực tiếp (Direct),2490584669.1919193,4175.8429292929295,30
+Linear,New,Tự nhiên (Organic),2488532033.3333335,4169.4,30
+Linear,Returning,Email,1699820241.6666667,2833.0680014430013,30
+Linear,Returning,Facebook Ads,105789520.56277056,183.9516233766234,30
+Linear,Returning,Google – từ khóa chung,190334970.63492063,321.5579365079365,30
+Linear,Returning,Google – từ khóa thương hiệu,3556679138.7085137,5964.253535353535,30
+Linear,Returning,KOL/KOC,14046283.333333332,22.916666666666668,30
+Linear,Returning,TikTok Ads,64905165.47619048,111.76904761904761,30
+Linear,Returning,Tiếp thị lại,3588049363.3116884,6015.695165945166,30
+Linear,Returning,Trực tiếp (Direct),4266215986.4718614,7204.360966810967,30
+Linear,Returning,Tự nhiên (Organic),1198202329.8340547,2009.4270562770562,30
+Position-based,New,Email,585102377.7777778,1003.1444444444445,30
+Position-based,New,Facebook Ads,4265184633.3333335,7262.9,30
+Position-based,New,Google – từ khóa chung,6548836633.333333,11227.733333333334,30
+Position-based,New,Google – từ khóa thương hiệu,1209712352.3809524,2043.7142857142858,30
+Position-based,New,KOL/KOC,429417400.0,743.2666666666667,30
+Position-based,New,TikTok Ads,2364441166.6666665,4013.1,30
+Position-based,New,Tiếp thị lại,1543310987.3015873,2639.7015873015876,30
+Position-based,New,Trực tiếp (Direct),2476434399.2063494,4148.6896825396825,30
+Position-based,New,Tự nhiên (Organic),2487011050.0,4169.75,30
+Position-based,Returning,Email,1691931472.2222223,2821.161746031746,30
+Position-based,Returning,Facebook Ads,116646433.33333333,201.65,30
+Position-based,Returning,Google – từ khóa chung,208192170.0,353.68,30
+Position-based,Returning,Google – từ khóa thương hiệu,3549559183.6507936,5958.285,30
+Position-based,Returning,KOL/KOC,14929666.666666666,24.666666666666668,30
+Position-based,Returning,TikTok Ads,73029716.66666667,124.51666666666667,30
+Position-based,Returning,Tiếp thị lại,3586532561.5873017,6012.170238095238,30
+Position-based,Returning,Trực tiếp (Direct),4244710510.952381,7162.235476190476,30
+Position-based,Returning,Tự nhiên (Organic),1198511284.920635,2008.6342063492064,30
+Last-click,New,Email,898296000.0,1533.0,14
+Last-click,New,Facebook Ads,3403625000.0,5808.0,14
+Last-click,New,Google – từ khóa chung,5234514000.0,8986.0,14
+Last-click,New,Google – từ khóa thương hiệu,1891880000.0,3172.0,14
+Last-click,New,KOL/KOC,329886000.0,588.0,14
+Last-click,New,TikTok Ads,1899648000.0,3236.0,14
+Last-click,New,Tiếp thị lại,2439618000.0,4137.0,14
+Last-click,New,Trực tiếp (Direct),3265196000.0,5509.0,14
+Last-click,New,Tự nhiên (Organic),2546788000.0,4283.0,14
+Last-click,Returning,Email,1737431000.0,2915.0,14
+Last-click,Returning,Google – từ khóa thương hiệu,3700861000.0,6216.0,14
+Last-click,Returning,Tiếp thị lại,3669514000.0,6137.0,14
+Last-click,Returning,Trực tiếp (Direct),4394886000.0,7411.0,14
+Last-click,Returning,Tự nhiên (Organic),1181351000.0,1988.0,14
+Linear,New,Email,591408242.8571428,1016.2928571428571,14
+Linear,New,Facebook Ads,4249556200.0,7235.683333333333,14
+Linear,New,Google – từ khóa chung,6522149400.0,11184.116666666667,14
+Linear,New,Google – từ khóa thương hiệu,1217596878.5714285,2057.195238095238,14
+Linear,New,KOL/KOC,429371800.0,741.5333333333333,14
+Linear,New,TikTok Ads,2355158200.0,3997.8333333333335,14
+Linear,New,Tiếp thị lại,1561782326.1904762,2667.6761904761906,14
+Linear,New,Trực tiếp (Direct),2495398519.047619,4184.802380952381,14
+Linear,New,Tự nhiên (Organic),2487029433.3333335,4166.866666666667,14
+Linear,Returning,Email,1722412834.5238094,2887.157142857143,14
+Linear,Returning,Facebook Ads,49157983.333333336,81.85,14
+Linear,Returning,Google – từ khóa chung,98543161.9047619,158.57619047619048,14
+Linear,Returning,Google – từ khóa thương hiệu,3641933473.8095236,6112.838095238095,14
+Linear,Returning,KOL/KOC,5477766.666666667,9.866666666666667,14
+Linear,Returning,TikTok Ads,31387350.0,54.36666666666667,14
+Linear,Returning,Tiếp thị lại,3607340803.571429,6031.808333333333,14
+Linear,Returning,Trực tiếp (Direct),4335902033.333333,7326.657142857142,14
+Linear,Returning,Tự nhiên (Organic),1191887592.857143,2003.8797619047618,14
+Position-based,New,Email,585396333.3333334,1006.5066666666667,14
+Position-based,New,Facebook Ads,4262666933.3333335,7256.6,14
+Position-based,New,Google – từ khóa chung,6542701633.333333,11216.233333333334,14
+Position-based,New,Google – từ khóa thương hiệu,1212886233.3333333,2049.846666666667,14
+Position-based,New,KOL/KOC,429354400.0,742.7666666666667,14
+Position-based,New,TikTok Ads,2361542366.6666665,4007.9,14
+Position-based,New,Tiếp thị lại,1546476066.6666667,2645.2066666666665,14
+Position-based,New,Trực tiếp (Direct),2482391666.6666665,4158.94,14
+Position-based,New,Tự nhiên (Organic),2486035366.6666665,4168.0,14
+Position-based,Returning,Email,1720949960.0,2886.5933333333332,14
+Position-based,Returning,Facebook Ads,50645000.0,85.0,14
+Position-based,Returning,Google – từ khóa chung,102778100.0,166.0,14
+Position-based,Returning,Google – từ khóa thương hiệu,3638910526.6666665,6113.076666666667,14
+Position-based,Returning,KOL/KOC,5487200.0,10.0,14
+Position-based,Returning,TikTok Ads,33912900.0,58.2,14
+Position-based,Returning,Tiếp thị lại,3610561626.6666665,6032.783333333334,14
+Position-based,Returning,Trực tiếp (Direct),4327845836.666667,7308.676666666666,14
+Position-based,Returning,Tự nhiên (Organic),1192951850.0,2006.67,14
+Last-click,New,Email,898296000.0,1533.0,7
+Last-click,New,Facebook Ads,3403625000.0,5808.0,7
+Last-click,New,Google – từ khóa chung,5234514000.0,8986.0,7
+Last-click,New,Google – từ khóa thương hiệu,1891880000.0,3172.0,7
+Last-click,New,KOL/KOC,329886000.0,588.0,7
+Last-click,New,TikTok Ads,1899648000.0,3236.0,7
+Last-click,New,Tiếp thị lại,2439618000.0,4137.0,7
+Last-click,New,Trực tiếp (Direct),3265196000.0,5509.0,7
+Last-click,New,Tự nhiên (Organic),2546788000.0,4283.0,7
+Last-click,Returning,Email,1737431000.0,2915.0,7
+Last-click,Returning,Google – từ khóa thương hiệu,3700861000.0,6216.0,7
+Last-click,Returning,Tiếp thị lại,3669514000.0,6137.0,7
+Last-click,Returning,Trực tiếp (Direct),4394886000.0,7411.0,7
+Last-click,Returning,Tự nhiên (Organic),1181351000.0,1988.0,7
+Linear,New,Email,596776050.0,1026.95,7
+Linear,New,Facebook Ads,4229474933.3333335,7205.133333333333,7
+Linear,New,Google – từ khóa chung,6490471083.333333,11133.016666666666,7
+Linear,New,Google – từ khóa thương hiệu,1232571666.6666667,2083.8333333333335,7
+Linear,New,KOL/KOC,427018633.3333333,737.2833333333333,7
+Linear,New,TikTok Ads,2345312583.3333335,3980.616666666667,7
+Linear,New,Tiếp thị lại,1584792500.0,2701.5166666666664,7
+Linear,New,Trực tiếp (Direct),2516899216.6666665,4217.4,7
+Linear,New,Tự nhiên (Organic),2486134333.3333335,4166.25,7
+Linear,Returning,Email,1728077416.6666667,2905.15,7
+Linear,Returning,Facebook Ads,19734450.0,33.7,7
+Linear,Returning,Google – từ khóa chung,52988316.666666664,84.35,7
+Linear,Returning,Google – từ khóa thương hiệu,3682802016.6666665,6179.716666666666,7
+Linear,Returning,KOL/KOC,3360100.0,5.366666666666666,7
+Linear,Returning,TikTok Ads,15459583.333333332,25.416666666666668,7
+Linear,Returning,Tiếp thị lại,3632341516.6666665,6065.9,7
+Linear,Returning,Trực tiếp (Direct),4358799733.333333,7363.466666666666,7
+Linear,Returning,Tự nhiên (Organic),1190479866.6666667,2003.9333333333334,7
+Position-based,New,Email,592203116.6666666,1019.85,7
+Position-based,New,Facebook Ads,4240492666.6666665,7222.333333333333,7
+Position-based,New,Google – từ khóa chung,6507749433.333333,11158.733333333334,7
+Position-based,New,Google – từ khóa thương hiệu,1228673766.6666667,2078.5333333333333,7
+Position-based,New,KOL/KOC,426849000.0,738.1666666666666,7
+Position-based,New,TikTok Ads,2350560600.0,3988.366666666667,7
+Position-based,New,Tiếp thị lại,1572362833.3333333,2683.5,7
+Position-based,New,Trực tiếp (Direct),2504722250.0,4194.483333333334,7
+Position-based,New,Tự nhiên (Organic),2485837333.3333335,4168.033333333334,7
+Position-based,Returning,Email,1730177566.6666667,2907.016666666667,7
+Position-based,Returning,Facebook Ads,19402700.0,33.4,7
+Position-based,Returning,Google – từ khóa chung,53794900.0,85.93333333333334,7
+Position-based,Returning,Google – từ khóa thương hiệu,3681150366.6666665,6180.183333333333,7
+Position-based,Returning,KOL/KOC,3434300.0,5.5,7
+Position-based,Returning,TikTok Ads,16205000.0,26.7,7
+Position-based,Returning,Tiếp thị lại,3631912316.6666665,6063.833333333333,7
+Position-based,Returning,Trực tiếp (Direct),4355800183.333333,7358.45,7
+Position-based,Returning,Tự nhiên (Organic),1192165666.6666667,2005.9833333333333,7

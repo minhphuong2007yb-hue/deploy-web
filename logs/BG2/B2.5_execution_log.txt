@@ -1,0 +1,29 @@
+2026-12-16 13:59:38,086 | INFO | ========================================================================================
+2026-12-16 13:59:38,086 | INFO | BẮT ĐẦU B2.5 – EXTERNAL DATA ENRICHMENT (CM-GRW-DA-10) | READ-ONLY & LIGHTWEIGHT
+2026-12-16 13:59:38,086 | INFO | ========================================================================================
+2026-12-16 13:59:38,126 | INFO |   Internal lightweight checks: campaigns=56 (Email=14, KOL=22), ad_daily_spend_dates=731, product_categories=9
+2026-12-16 13:59:38,136 | INFO |   Calendar 731 days VERIFIED: VN holidays 2024=18, 2025=20 (total=38) | Internal supersale 2024=21, 2025=21 (total=42) | Hol∩Sale=0 | KOL∩Sale=5, KOL∩Hol=8
+2026-12-16 13:59:38,140 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.5\BG2_B2.5_external_data_catalog.csv (19 dòng)
+2026-12-16 13:59:38,143 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.5\BG2_B2.5_integration_assessment.csv (6 dòng)
+2026-12-16 13:59:38,147 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.5\BG2_B2.5_vn_calendar_2024_2025.csv (731 dòng)
+2026-12-16 13:59:38,154 | INFO |   Catalog classification counts: {'VERIFIED_SOURCE': 10, 'NOT_YET_COLLECTED': 5, 'ASSUMPTION_TO_VERIFY': 4}
+2026-12-16 13:59:38,154 | INFO |   Integration readiness counts : {'READY_FOR_JOIN': 2, 'CONTEXT_ONLY_NO_DIRECT_JOIN': 2, 'BLOCKED_NOT_COLLECTED': 2}
+2026-12-16 13:59:38,154 | INFO | ========================================================================================
+2026-12-16 13:59:38,154 | INFO | HOÀN TẤT B2.5 EXTERNAL DATA ENRICHMENT TRONG 0.07 GIÂY | 0 LỖI
+2026-12-16 13:59:38,154 | INFO | ========================================================================================
+2026-12-16 14:12:08,881 | INFO | ========================================================================================
+2026-12-16 14:12:08,881 | INFO | BẮT ĐẦU B2.5 v1.1 REMEDIATION (CM-GRW-DA-10) | READ-ONLY ON RAW CSVs
+2026-12-16 14:12:08,881 | INFO | ========================================================================================
+2026-12-16 14:12:08,882 | INFO |   Archived v1.0: BG2_B2.5_external_data_enrichment_report.md -> BG2_B2.5_external_data_enrichment_report_v1.0.md
+2026-12-16 14:12:08,883 | INFO |   Archived v1.0: BG2_B2.5_external_data_catalog.csv -> BG2_B2.5_external_data_catalog_v1.0.csv
+2026-12-16 14:12:08,885 | INFO |   Archived v1.0: BG2_B2.5_integration_assessment.csv -> BG2_B2.5_integration_assessment_v1.0.csv
+2026-12-16 14:12:08,886 | INFO |   Archived v1.0: BG2_B2.5_vn_calendar_2024_2025.csv -> BG2_B2.5_vn_calendar_2024_2025_v1.0.csv
+2026-12-16 14:12:08,910 | INFO |   [YC4 VERIFIED] 731 unique dates | double_day=24 | black_friday=['2024-11-29', '2025-11-28'] | public_shopping=26 | internal_CP043_56=42
+2026-12-16 14:12:08,910 | INFO |   [YC4 Match] {'REGULAR_DAY': 677, 'INTERNAL_PRE_SALE_WINDOW_ONLY': 28, 'MATCHED_PUBLIC_AND_INTERNAL': 14, 'PUBLIC_SHOPPING_DAY_NO_INTERNAL_EMAIL': 12}
+2026-12-16 14:12:08,910 | INFO |   [YC4 Overlaps (descriptive only)] KOL∩InternalSale=5 (['2024-11-10', '2024-11-11', '2024-12-10', '2024-12-11', '2024-12-12']) | KOL∩PublicShop=5 | KOL∩Hol=8 | Hol∩InternalSale=0 | Hol∩PublicShop=3 (['2024-01-01', '2025-01-01', '2025-02-02'])
+2026-12-16 14:12:08,929 | INFO | Đã xuất v1.1: BG2_B2.5_external_data_catalog.csv (28 dòng)
+2026-12-16 14:12:08,930 | INFO | Đã xuất v1.1: BG2_B2.5_integration_assessment.csv (7 dòng)
+2026-12-16 14:12:08,930 | INFO | Đã xuất v1.1: BG2_B2.5_vn_calendar_2024_2025.csv (731 dòng)
+2026-12-16 14:12:08,930 | INFO | ========================================================================================
+2026-12-16 14:12:08,930 | INFO | HOÀN TẤT B2.5 v1.1 REMEDIATION TRONG 0.05 GIÂY | 0 LỖI
+2026-12-16 14:12:08,930 | INFO | ========================================================================================

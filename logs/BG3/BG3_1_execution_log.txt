@@ -1,0 +1,29 @@
+====================================================================================
+BG3.1 SPECIFICATION VALIDATION EXECUTION LOG
+Timestamp: 2026-12-16 15:00:11
+Mode: Structural & Consistency Validation ONLY (0 cleaning executed, 0 raw CSVs loaded)
+====================================================================================
+[SPEC-01] PASS | Cấu trúc & tính đầy đủ của BG3_1_CLEANING_RULES_REGISTER.csv
+          Evidence: rows=22, cols=15/15, unique_ids=True, empty_cells=0
+[SPEC-02] PASS | Phân loại 3 nhóm bắt buộc (AUTO_SAFE / QUARANTINE_PENDING_HITL / BLOCKED) & trạng thái HITL
+          Evidence: distribution={'QUARANTINE_PENDING_HITL': 7, 'AUTO_SAFE': 7, 'BLOCKED': 8}, violations=0
+[SPEC-03] PASS | Tuân thủ 6 ràng buộc không sửa đổi bắt buộc của BG3.1
+          Evidence: 6/6 safeguards verified ({'SG1_order_items_no_delete': True, 'SG2_orders_total_10x_no_edit': True, 'SG3_dup_pk_no_fk_or_auto_del': True, 'SG4_events_ts_blocked_no_reorder': True, 'SG5_spend_null_blocked_no_zero': True, 'SG6_returns_qty_refund_blocked': True})
+[SPEC-04] PASS | Nhất quán giữa Cleaning Rules Register và Quarantine Specification (QT-01..QT-07)
+          Evidence: 7/7 QT targets matched; required audit trail & recovery fields present (issues=0)
+[SPEC-05] PASS | Tính không chu trình của đồ thị phụ thuộc (DAG) & cú pháp Mermaid trong Cleaning Plan
+          Evidence: DAG topo_sorted=22/22 (0 cycles); 4/4 checkpoints present=True; Mermaid flowchart valid=True
+[SPEC-06] PASS | Độ phủ 100% ngoại lệ BG2 (EXC-B23-01..07, EXC-B24-01..06 & 11 cột UNKNOWN/NEEDS_CONFIRMATION)
+          Evidence: BG2 EXC coverage=13/13; B2.6 UNKNOWN cols coverage=11/11
+[SPEC-07] PASS | Đảm bảo CHƯA triển khai BG3.2 (0 tệp dữ liệu sạch / 0 tệp dữ liệu cách ly)
+          Evidence: Non-README files in data/cleaned & data/quarantine = 0
+[SPEC-08] PASS | Bất biến 10/10 CSV nguồn & 8/8 tệp baseline BG2 APPROVED (B2.5 v1.1.1, B2.6 v1.0)
+          Evidence: raw_10_immutable=10/10; bg2_approved_sha256=8/8
+------------------------------------------------------------------------------------
+BG3.1 ARTIFACT CHECKSUMS (SHA-256):
+  reports\BG3\BG3.1\BG3_1_CLEANING_RULES_REGISTER.csv | 22050 bytes | 68b0d336b494692b5bb48bf65cb8f024538c1bfde7a67e0f2f915b660512f9d7
+  reports\BG3\BG3.1\BG3_1_QUARANTINE_SPEC.md | 12949 bytes | 71da3bd3234338ffd66237dfe7653ce1ac156a8da7a7f334979d62feef595744
+  reports\BG3\BG3.1\BG3_1_CLEANING_PLAN.md | 11851 bytes | 7ed9e62ceb97e6df4992c30d5af695c98f12e12c829188934e9daefa9b41ae5b
+------------------------------------------------------------------------------------
+SUMMARY: 8/8 CHECKS PASSED | Elapsed: 0.00s | Exit Status: ALL_PASS
+====================================================================================

@@ -1,0 +1,25 @@
+==========================================================================================
+BG3.2 PHASE 2 (CKPT-02) EXACT DUPLICATE EXTRACTION LOG | Run ID: BG3_2_P2_CKPT02_20261216_152629
+Timestamp: 2026-12-16 15:26:29 | Authorization: LOG-27 (USER - HITL APPROVED CKPT-02 2026-12-16 15:25 UTC+7)
+Criterion: MIN_SOURCE_ROW_ID_CONTENT_INVARIANT | Scope: CR-01/QT-01, CR-02/QT-02, CR-03/QT-03 ONLY
+==========================================================================================
+
+--- STEP 1: PRE-FLIGHT VERIFICATION ---
+[PRE-01] PASS: 17/17 locked baselines verified (BG2 8/8, BG3.1 4/4, Phase1 meta 3/3, CKPT-02 review 2/2)
+[PRE-02] PASS: 10/10 raw CSVs & 11/11 Phase 0-1 Parquet copies verified 100% intact
+[PRE-03] PASS: Clean pre-execution state confirmed (0 Quarantine files, no existing Phase 2 dir)
+
+--- STEP 2: ATOMIC STAGING EXECUTION (CR-01, CR-02, CR-03) ---
+  [OK] sessions   | before=1,977,412 -> cleaned=1,973,412 + QT-01=4,000 | PK_unique=True | UNION_ALL_restore=100% | 10.11s
+  [OK] events     | before=2,309,330 -> cleaned=2,303,330 + QT-02=6,000 | PK_unique=True | UNION_ALL_restore=100% | 9.09s
+  [OK] orders     | before=   65,315 -> cleaned=   65,165 + QT-03=  150 | PK_unique=True | UNION_ALL_restore=100% | 0.74s
+
+--- STEP 3: PASSTHROUGH COPY OF 8 UNCHANGED TABLES (0 MODIFICATIONS) ---
+  [OK] 8/8 passthrough tables copied bit-for-bit identically to Phase 1 (SHA-256 matched 8/8)
+
+--- STEP 4: ATOMIC COMMIT TO TARGET DIRECTORIES ---
+  [COMMIT] Phase 2 working copy committed: data\cleaned\phase2_ckpt02_dedup (11 Parquet + run manifest)
+  [COMMIT] Quarantine files committed:     data\quarantine (QT01..QT03 Parquet+CSV + BG3_quarantine_manifest.csv)
+------------------------------------------------------------------------------------------
+BG3.2 PHASE 2 (CKPT-02) EXTRACTION COMPLETED | Extracted: 10,150 exact duplicates (4,000 + 6,000 + 150) | Elapsed: 20.66s
+==========================================================================================

@@ -1,0 +1,9 @@
+﻿test_id,question,test,stat,p_value,effect_size,ci_95
+STAT-01A,Q1 (H0a),Two-proportion z-test (Session CVR 2025 vs 2024),z=28.0606,0.0,"diff=0.701 pp, h=0.0405","[np.float64(0.6527), np.float64(0.7494)]"
+STAT-01B,Q1 (H0b),Two-proportion z-test & Mann-Whitney U (Super Sale vs Normal),z=12.2615; U=28892,0.0,CVR diff=0.4469 pp; Rev_SS/Rev_NM=1.96x,"[np.float64(0.372), np.float64(0.5218)]"
+STAT-01C,Q1 (H0c),Two-proportion z-test (Mobile vs Desktop Session CVR),z=-23.0343,0.0,"diff=-0.6462 pp, h=-0.0363","[np.float64(-0.7037), np.float64(-0.5887)]"
+STAT-02,Q2/Q3 (ST-01),Chi-square Independence (Returning share: Brand+Retarg vs Prospecting),chi2=16847.16,0.0,Cramer's V=0.6686,N/A
+STAT-03,Q5/Q3 (ST-03),CMH Stratified Test & DiD (mobile-3.2 vs mobile-3.1 | traffic_channel),CMH_chi2=432.92; DiD=-1.3221 pp,0.0,Checkout->Pay diff=-19.47 pp,p < 0.0001
+STAT-04,Q6/Q3 (ST-04),Proportion z-test (L6 Remorse < 50%) & v2 Jeans Size Return z-test,z_L6=-53.82; z_v2=25.3785,0.0,"L6=14.8% (CI (np.float64(13.91), np.float64(15.73))); v2 +22.2353 pp","[np.float64(20.4219), np.float64(24.0487)]"
+STAT-05,Q7/Q3 (ST-05),"Two-prop z (RPR 180d), Mann-Whitney U (LTV), Kaplan-Meier Log-Rank",z_RPR=-12.1393; LR_chi2=307.4024,0.0,"RPR diff=-9.1587 pp; LTV diff=[-165764.0, -132332.0] VND","[-165764.0, -132332.0]"
+STAT-06,Q7/Q3 (ST-06),"Binomial Bunching Asymmetry Test ([299k,319k) vs [279k,299k))","above=2024, below=1791",8.590990308396596e-05,Excess ratio=1.1301x,Non-causal bunching only

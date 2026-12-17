@@ -1,0 +1,182 @@
+{
+  "timestamp_utc7": "2026-12-16 15:52:55",
+  "ckpt04_status": "PASS",
+  "bg3_2_closure_status": "CONDITIONALLY_CLOSED",
+  "checks_passed": 5,
+  "checks_total": 5,
+  "checks": [
+    {
+      "id": "CHK4-01",
+      "title": "Đối soát toàn trình 10 bảng nguồn + lịch B2.5 (Raw -> Phase 1 -> Phase 2 -> Phase 3) & toàn bộ log kiểm chứng",
+      "status": "PASS",
+      "evidence": "11/11 bảng cân đối (4,534,646 raw + 731 cal == 4,524,496 + 731 Phase 3 + 10,150 extracted QT); P1=6/6 PASS, P2=7/7 PASS, P3=7/7 PASS"
+    },
+    {
+      "id": "CHK4-02",
+      "title": "Xác minh SHA-256 toàn diện (Raw 10 + P1 11 + P2 11 + P3/PreAgg 13 + QT01..06 12 + Locked Docs 28)",
+      "status": "PASS",
+      "evidence": "sha256_verified=85/85 (raw=10/10, P1=11/11, P2=11/11, P3+PreAgg=13/13, QT01..03=6/6, QT04..06=6/6, docs=28/28)"
+    },
+    {
+      "id": "CHK4-03",
+      "title": "Kiểm tra QT-01..QT-06 (đầy đủ, không trùng ID toàn cục, có restore mapping) & xác nhận KHÔNG có QT-07",
+      "status": "PASS",
+      "evidence": "6/6 QT đạt (11,019 tổng bản ghi QT: 10,150 extracted + 869 mirrored), global_unique_ids=11019, no_QT07=True"
+    },
+    {
+      "id": "CHK4-04",
+      "title": "Xác nhận 2 bảng Pre-Aggregation (0 fan-out, 0 lệch tiền) & bằng chứng khôi phục Phase 2 / Phase 1",
+      "status": "PASS",
+      "evidence": "oi_preagg=122,637 (41,801,579,000 VND); rt_preagg=5,842 (5,845 rec, 1,835,367,000 VND); P2V-04=PASS, P3V-04=PASS, P3V-05=PASS"
+    },
+    {
+      "id": "CHK4-05",
+      "title": "Xác nhận bảo toàn CR-07 (OPEN) & CR-15..CR-22 (BLOCKED), không tạo QT-07 & ghi nhận AUD-07 BG2",
+      "status": "PASS",
+      "evidence": "CR-01..06=EXECUTED_AND_VALIDATED; CR-07=OPEN_PRESERVED(no QT-07); CR-15..22=BLOCKED_PRESERVED; BG2_AUD07_OPEN=True"
+    }
+  ],
+  "table_lineage_reconciliation": {
+    "campaigns": {
+      "raw_rows": 56,
+      "phase1_rows": 56,
+      "phase2_rows": 56,
+      "phase2_extracted_qt": 0,
+      "phase3_rows": 56,
+      "conserved": true
+    },
+    "ad_daily_spend": {
+      "raw_rows": 3677,
+      "phase1_rows": 3677,
+      "phase2_rows": 3677,
+      "phase2_extracted_qt": 0,
+      "phase3_rows": 3677,
+      "conserved": true
+    },
+    "sessions": {
+      "raw_rows": 1977412,
+      "phase1_rows": 1977412,
+      "phase2_rows": 1973412,
+      "phase2_extracted_qt": 4000,
+      "phase3_rows": 1973412,
+      "conserved": true
+    },
+    "events": {
+      "raw_rows": 2309330,
+      "phase1_rows": 2309330,
+      "phase2_rows": 2303330,
+      "phase2_extracted_qt": 6000,
+      "phase3_rows": 2303330,
+      "conserved": true
+    },
+    "orders": {
+      "raw_rows": 65315,
+      "phase1_rows": 65315,
+      "phase2_rows": 65165,
+      "phase2_extracted_qt": 150,
+      "phase3_rows": 65165,
+      "conserved": true
+    },
+    "order_items": {
+      "raw_rows": 122968,
+      "phase1_rows": 122968,
+      "phase2_rows": 122968,
+      "phase2_extracted_qt": 0,
+      "phase3_rows": 122968,
+      "conserved": true
+    },
+    "products": {
+      "raw_rows": 64,
+      "phase1_rows": 64,
+      "phase2_rows": 64,
+      "phase2_extracted_qt": 0,
+      "phase3_rows": 64,
+      "conserved": true
+    },
+    "customers": {
+      "raw_rows": 38369,
+      "phase1_rows": 38369,
+      "phase2_rows": 38369,
+      "phase2_extracted_qt": 0,
+      "phase3_rows": 38369,
+      "conserved": true
+    },
+    "returns": {
+      "raw_rows": 5845,
+      "phase1_rows": 5845,
+      "phase2_rows": 5845,
+      "phase2_extracted_qt": 0,
+      "phase3_rows": 5845,
+      "conserved": true
+    },
+    "product_reviews": {
+      "raw_rows": 11610,
+      "phase1_rows": 11610,
+      "phase2_rows": 11610,
+      "phase2_extracted_qt": 0,
+      "phase3_rows": 11610,
+      "conserved": true
+    },
+    "vn_calendar_2024_2025": {
+      "raw_rows": 731,
+      "phase1_rows": 731,
+      "phase2_rows": 731,
+      "phase2_extracted_qt": 0,
+      "phase3_rows": 731,
+      "conserved": true
+    }
+  },
+  "quarantine_summary_qt01_to_qt06": {
+    "QT-01": {
+      "rows": 4000,
+      "unique_ids": 4000,
+      "mode_ok": true,
+      "restore_ok": true
+    },
+    "QT-02": {
+      "rows": 6000,
+      "unique_ids": 6000,
+      "mode_ok": true,
+      "restore_ok": true
+    },
+    "QT-03": {
+      "rows": 150,
+      "unique_ids": 150,
+      "mode_ok": true,
+      "restore_ok": true
+    },
+    "QT-04": {
+      "rows": 661,
+      "unique_ids": 661,
+      "mode_ok": true,
+      "restore_ok": true
+    },
+    "QT-05": {
+      "rows": 63,
+      "unique_ids": 63,
+      "mode_ok": true,
+      "restore_ok": true
+    },
+    "QT-06": {
+      "rows": 145,
+      "unique_ids": 145,
+      "mode_ok": true,
+      "restore_ok": true
+    }
+  },
+  "sha256_verified_count": 85,
+  "sha256_expected_count": 85,
+  "open_or_blocked_items": [
+    "CR-07",
+    "CR-15",
+    "CR-16",
+    "CR-17",
+    "CR-18",
+    "CR-19",
+    "CR-20",
+    "CR-21",
+    "CR-22",
+    "AUD-07 (BG2/BG1)"
+  ],
+  "bg2_aud07_open": true
+}

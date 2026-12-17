@@ -1,0 +1,66 @@
+﻿table_name,column_name,total_rows,missing_count,missing_pct,empty_or_null_count,whitespace_only_count,special_token_count,missing_type,impact_assessment,next_check_recommendation
+campaigns,campaign_id,56,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+campaigns,channel,56,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+campaigns,campaign_name,56,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+campaigns,objective,56,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+campaigns,start_date,56,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+campaigns,end_date,56,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+ad_daily_spend,date,3677,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+ad_daily_spend,campaign_id,3677,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+ad_daily_spend,spend_vnd,3677,33,0.8975,33,0,0,empty_string/NULL(33),High (Thiếu chi phí quảng cáo trên ngày đang phát sinh impressions/clicks),Kiểm tra phân bố theo chiến dịch/ngày; giữ NULL trong staging và chạy độ nhạy ở BG4/BG5 (không gán 0).
+ad_daily_spend,impressions,3677,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+ad_daily_spend,clicks,3677,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+sessions,session_id,1977412,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+sessions,visitor_id,1977412,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+sessions,customer_id,1977412,1705614,86.2549,1705614,0,0,empty_string/NULL(1705614),High (Phiên ẩn danh chưa đăng nhập - ảnh hưởng ghép hành trình Multi-touch Q2),Kiểm tra khả năng stitching qua visitor_id ở B2 (không tự điền).
+sessions,session_start,1977412,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+sessions,device,1977412,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+sessions,site_version,1977412,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+sessions,traffic_channel,1977412,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+sessions,campaign_id,1977412,521240,26.3597,521240,0,0,empty_string/NULL(521240),"Medium (Phiên không gắn mã chiến dịch: Direct, Organic, KOL untagged)",Đối chiếu tỷ lệ thiếu campaign_id theo traffic_channel ở B2 để tách kênh tự nhiên vs. mất UTM.
+sessions,landing_page,1977412,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+sessions,pages_viewed,1977412,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+events,event_id,2309330,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+events,session_id,2309330,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+events,event_ts,2309330,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+events,event_name,2309330,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,order_id,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,session_id,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,customer_id,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,order_ts,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,subtotal,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,discount,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,shipping_fee,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,total,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,payment_method,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+orders,order_status,65315,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+order_items,order_id,122968,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+order_items,sku,122968,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+order_items,size,122968,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+order_items,qty,122968,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+order_items,unit_price,122968,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+products,sku,64,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+products,category,64,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+products,product_name,64,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+products,price,64,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+products,size_chart_version,64,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+customers,customer_id,38369,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+customers,first_order_date,38369,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+customers,city,38369,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+customers,gender,38369,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+customers,birth_year,38369,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+customers,email_subscribed,38369,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+returns,return_id,5845,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+returns,order_id,5845,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+returns,sku,5845,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+returns,size,5845,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+returns,return_date,5845,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+returns,reason_text,5845,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+returns,refund_amount,5845,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+returns,return_qty [SCHEMA_ABSENT],5845,5845,100.0,0,0,0,COLUMN_NOT_EXIST_IN_SCHEMA,Critical (Chặn tính KPI-08B Unit Return Rate),Xác nhận với nghiệp vụ xem 1 dòng trả hàng có luôn = 1 sản phẩm không; dùng KPI-08C (Return Record Rate proxy) trong khi KPI-08B BLOCKED.
+product_reviews,review_id,11610,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+product_reviews,sku,11610,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+product_reviews,customer_id,11610,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+product_reviews,review_date,11610,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+product_reviews,rating,11610,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.
+product_reviews,review_text,11610,0,0.0,0,0,0,None,Low (Không thiếu),Không cần xử lý thiếu; kiểm tra ràng buộc nghiệp vụ ở B2.

@@ -1,0 +1,5 @@
+﻿group,period,oi_line_rows,size_return_records,size_return_record_rate_proxy_pct
+v1_CM031_032,Post_2025_03_15,1131,13.0,1.15
+v1_CM031_032,Pre_2025_03_15,1440,19.0,1.32
+v2_CM027_030,Post_2025_03_15,2263,540.0,23.86
+v2_CM027_030,Pre_2025_03_15,3012,49.0,1.63

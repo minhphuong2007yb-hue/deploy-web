@@ -1,0 +1,194 @@
+{
+  "q1_h0a_cvr": {
+    "p1_pct": 3.4482,
+    "p2_pct": 2.7472,
+    "diff_pp": 0.701,
+    "ci95_pp": [
+      0.6527,
+      0.7494
+    ],
+    "z": 28.0606,
+    "p_value": 0.0,
+    "cohens_h": 0.0405
+  },
+  "q1_h0a_daily_rev_mwu_p": 2.7255850775132346e-51,
+  "q1_h0b_cvr": {
+    "p1_pct": 3.5248,
+    "p2_pct": 3.0778,
+    "diff_pp": 0.4469,
+    "ci95_pp": [
+      0.372,
+      0.5218
+    ],
+    "z": 12.2615,
+    "p_value": 0.0,
+    "cohens_h": 0.025
+  },
+  "q1_h0b_daily_rev_ss_mean": 91599870.0,
+  "q1_h0b_daily_rev_nm_mean": 46746087.0,
+  "q1_h0b_daily_rev_mwu_p": 1.189404857381657e-12,
+  "q1_h0c_cvr": {
+    "p1_pct": 2.9652,
+    "p2_pct": 3.6114,
+    "diff_pp": -0.6462,
+    "ci95_pp": [
+      -0.7037,
+      -0.5887
+    ],
+    "z": -23.0343,
+    "p_value": 0.0,
+    "cohens_h": -0.0363
+  },
+  "q1_cust_type": [
+    {
+      "cust_type": "New",
+      "orders": 37252,
+      "net_rev": 21909451000.0,
+      "aov": 616925.3999785247,
+      "rev_share_pct": 59.87
+    },
+    {
+      "cust_type": "Returning",
+      "orders": 24667,
+      "net_rev": 14684043000.0,
+      "aov": 626227.5915190335,
+      "rev_share_pct": 40.13
+    }
+  ],
+  "q1_top_cities": [
+    {
+      "city": "TP.HCM",
+      "orders": 21083,
+      "customers": 12600,
+      "net_rev": 12426872000.0,
+      "aov": 619510.6958212778,
+      "rev_share_pct": 33.96
+    },
+    {
+      "city": "Hà Nội",
+      "orders": 18736,
+      "customers": 11354,
+      "net_rev": 11045422000.0,
+      "aov": 619002.8821520068,
+      "rev_share_pct": 30.18
+    },
+    {
+      "city": "Tỉnh khác",
+      "orders": 13348,
+      "customers": 8056,
+      "net_rev": 7919877000.0,
+      "aov": 622392.4932574169,
+      "rev_share_pct": 21.64
+    },
+    {
+      "city": "Đà Nẵng",
+      "orders": 3738,
+      "customers": 2195,
+      "net_rev": 2223896000.0,
+      "aov": 622886.3028357411,
+      "rev_share_pct": 6.08
+    },
+    {
+      "city": "Hải Phòng",
+      "orders": 2531,
+      "customers": 1513,
+      "net_rev": 1504459000.0,
+      "aov": 626377.3212169103,
+      "rev_share_pct": 4.11
+    }
+  ],
+  "st01_chi2": 16847.16,
+  "st01_p": 0.0,
+  "st01_cramers_v": 0.6686,
+  "st03_cmh_chi2": 432.92,
+  "st03_cmh_p": 0.0,
+  "st04_l6_ci": [
+    13.91,
+    15.73
+  ],
+  "st04_size_ci": [
+    45.02,
+    47.58
+  ],
+  "st04_v2_test": {
+    "p1_pct": 23.8621,
+    "p2_pct": 1.6268,
+    "diff_pp": 22.2353,
+    "ci95_pp": [
+      20.4219,
+      24.0487
+    ],
+    "z": 25.3785,
+    "p_value": 0.0,
+    "cohens_h": 0.7649
+  },
+  "st05_rpr_test": {
+    "p1_pct": 19.6069,
+    "p2_pct": 28.7656,
+    "diff_pp": -9.1587,
+    "ci95_pp": [
+      -10.5053,
+      -7.8121
+    ],
+    "z": -12.1393,
+    "p_value": 0.0,
+    "cohens_h": -0.2147
+  },
+  "st05_ltv_mwu_p": 5.312187615848667e-56,
+  "st05_ltv_diff_boot_ci": [
+    -165764.0,
+    -132332.0
+  ],
+  "st05_km_logrank_chi2": 307.4024,
+  "st05_km_logrank_p": 0.0,
+  "st06_below_20k": 1791,
+  "st06_above_20k": 2024,
+  "st06_binom_p": 8.590990308396596e-05,
+  "st06_excess_ratio": 1.1301,
+  "st06_rr_below_pct": 6.2,
+  "st06_rr_above_pct": 7.3,
+  "q8_spend_daily_cv": {
+    "Facebook Ads": 0.458,
+    "Google – từ khóa chung": 0.443,
+    "Google – từ khóa thương hiệu": 0.445,
+    "KOL/KOC": 0.788,
+    "TikTok Ads": 0.43,
+    "Tiếp thị lại": 0.44
+  },
+  "q8_quarterly_base_rev_vnd": 3149649480.0,
+  "q8_scenarios": [
+    {
+      "scenario": "S0_Status_Quo",
+      "quarterly_budget_vnd": 568687625.0,
+      "delta_rev_p10_vnd": 0.0,
+      "delta_rev_p50_vnd": 0.0,
+      "delta_rev_p90_vnd": 0.0,
+      "delta_pct_p50": 0.0
+    },
+    {
+      "scenario": "S1_Balanced_Reallocation",
+      "quarterly_budget_vnd": 568687625.0,
+      "delta_rev_p10_vnd": -51058391.0,
+      "delta_rev_p50_vnd": -25198060.0,
+      "delta_rev_p90_vnd": 1146907.0,
+      "delta_pct_p50": -0.8
+    },
+    {
+      "scenario": "S2_Acquisition_Push",
+      "quarterly_budget_vnd": 568687625.0,
+      "delta_rev_p10_vnd": -56553256.0,
+      "delta_rev_p50_vnd": -24478647.0,
+      "delta_rev_p90_vnd": 8946738.0,
+      "delta_pct_p50": -0.78
+    },
+    {
+      "scenario": "S3_Countertest_ST01_Double_Brand_Retarg",
+      "quarterly_budget_vnd": 568687625.0,
+      "delta_rev_p10_vnd": 155360786.0,
+      "delta_rev_p50_vnd": 262016336.0,
+      "delta_rev_p90_vnd": 378161581.0,
+      "delta_pct_p50": 8.32
+    }
+  ],
+  "elapsed_sec": 12.74
+}

@@ -1,0 +1,19 @@
+﻿relation_id,parent_or_left_table,child_or_right_table,join_key,evaluation_mode,left_total_rows,left_distinct_non_null_keys,left_keys_with_multiple_rows,right_total_rows,right_distinct_non_null_keys,right_keys_with_multiple_rows,common_distinct_keys,common_keys_multi_left,common_keys_multi_right,common_keys_multi_both_M_to_N,observed_cardinality,duplication_structure_note
+REL-01,sessions,events,session_id,RAW_TO_RAW,1977412,1973412,4000,2309330,1591677,353591,1591677,3175,353591,707,Many-to-Many (M:N - 707 shared M:N keys),"Shared M:N keys=707 (cùng khóa lặp cả 2 phía; parent_dup=3175, child_dup=353591)"
+REL-01,sessions,events,session_id,DISTINCT_PARENT_KEY,1973412,1973412,0,2309330,1591677,353591,1591677,0,353591,0,One-to-Many (1:N),Duplicate child keys only=353591 (0 shared M:N keys)
+REL-02,sessions,orders,session_id,RAW_TO_RAW,1977412,1973412,4000,65315,65165,150,65165,126,150,0,Raw parent-key duplication / mixed cardinality (0 shared M:N keys),0 shared M:N keys (duplicate parent keys=126 và duplicate child keys=150 KHÔNG giao nhau)
+REL-02,sessions,orders,session_id,DISTINCT_PARENT_KEY,1973412,1973412,0,65315,65165,150,65165,0,150,0,One-to-Zero-or-One (1:0..1) after deduplicating both sides (raw orders still has 150 child dups),Duplicate child keys only=150 (0 shared M:N keys)
+REL-03,orders,order_items,order_id,RAW_TO_RAW,65315,65165,150,122968,65165,40917,65165,150,40917,91,Many-to-Many (M:N - 91 shared M:N keys),"Shared M:N keys=91 (cùng khóa lặp cả 2 phía; parent_dup=150, child_dup=40917)"
+REL-03,orders,order_items,order_id,DISTINCT_PARENT_KEY,65165,65165,0,122968,65165,40917,65165,0,40917,0,One-to-Many (1:N),Duplicate child keys only=40917 (0 shared M:N keys)
+REL-04,orders,returns,order_id,RAW_TO_RAW,65315,65165,150,5845,5660,181,5660,9,181,0,Raw parent-key duplication (0 shared M:N keys),0 shared M:N keys (duplicate parent keys=9 và duplicate child keys=181 KHÔNG giao nhau)
+REL-04,orders,returns,order_id,DISTINCT_PARENT_KEY,65165,65165,0,5845,5660,181,5660,0,181,0,One-to-Many (1:N),Duplicate child keys only=181 (0 shared M:N keys)
+REL-06,products,order_items,sku,RAW_TO_RAW,64,64,0,122968,64,64,64,0,64,0,One-to-Many (1:N),Duplicate child keys only=64 (0 shared M:N keys)
+REL-07,products,returns,sku,RAW_TO_RAW,64,64,0,5845,64,64,64,0,64,0,One-to-Many (1:N),Duplicate child keys only=64 (0 shared M:N keys)
+REL-08,customers,sessions,customer_id,RAW_TO_RAW,38369,38369,0,1977412,33506,29475,33506,0,29475,0,One-to-Many (1:N),Duplicate child keys only=29475 (0 shared M:N keys)
+REL-09,customers,orders,customer_id,RAW_TO_RAW,38369,38369,0,65315,38369,15836,38369,0,15836,0,One-to-Many (1:N),Duplicate child keys only=15836 (0 shared M:N keys)
+REL-10,customers,product_reviews,customer_id,RAW_TO_RAW,38369,38369,0,11610,9796,1547,9796,0,1547,0,One-to-Many (1:N),Duplicate child keys only=1547 (0 shared M:N keys)
+REL-11,campaigns,ad_daily_spend,campaign_id,RAW_TO_RAW,56,56,0,3677,42,20,42,0,20,0,One-to-Many (1:N),Duplicate child keys only=20 (0 shared M:N keys)
+REL-12,campaigns,sessions,campaign_id,RAW_TO_RAW,56,56,0,1977412,56,56,56,0,56,0,One-to-Many (1:N),Duplicate child keys only=56 (0 shared M:N keys)
+REL-13,products,product_reviews,sku,RAW_TO_RAW,64,64,0,11610,64,64,64,0,64,0,One-to-Many (1:N),Duplicate child keys only=64 (0 shared M:N keys)
+REL-05A,order_items,returns,order_id + sku + size (raw),RAW_TO_RAW,122968,122638,329,5845,5842,3,5823,20,3,3,Many-to-Many (M:N - 3 shared M:N keys),"Shared M:N keys=3 (cùng khóa lặp cả 2 phía; parent_dup=20, child_dup=3)"
+REL-05B,order_items,returns,order_id + sku + UPPER(TRIM(size)) (temp),TEMP_UPPER_SIZE,122968,122637,330,5845,5842,3,5842,20,3,3,Many-to-Many (M:N - 3 shared M:N keys),"Shared M:N keys=3 (cùng khóa lặp cả 2 phía; parent_dup=20, child_dup=3)"

@@ -1,0 +1,24 @@
+============================================================================================
+BG3.2 PHASE 3 (CKPT-03) ATOMIC EXECUTION LOG | Run ID: BG3_2_P3_CKPT03_20261216_154406
+Timestamp: 2026-12-16 15:44:06
+Authorization: LOG-29 (USER - HITL CONDITIONAL APPROVAL CKPT-03: OPT-4A, OPT-5A, OPT-6A | 2026-12-16 15:41 UTC+7)
+============================================================================================
+
+--- STEP 1: PRE-FLIGHT VERIFICATION (61 LOCKED ASSETS) ---
+[PRE-01] PASS: 61/61 pre-existing files verified 100% SHA-256 intact (10 raw + 11 P1 + 11 P2 + 6 QT01..03 + 23 baselines)
+
+--- STEP 2: EXECUTING CR-04 (OPT-4A) & CR-05 (OPT-5A) ---
+  [CR-04 OPT-4A] order_items rows=122,968 (0 deleted) | surrogate_id=1..122,968 unique | QT-04 mirrored=661 rows (330 groups)
+  [CR-05 OPT-5A] multi-valued keys=20 | QT-05 mirrored=63 rows (40 oi + 23 ret) | Pre-Agg Contract: 5,842 keys, fanout=0, refund=1,835,367,000 VND (inflation=0)
+
+--- STEP 3: EXECUTING CR-06 (OPT-6A) ON ORDERS ---
+  [CR-06 OPT-6A] orders rows=65,165 (raw total untouched) | 10x flagged=145 -> QT-06 | SUM(total_validated)=40,401,378,000 VND
+
+--- STEP 4: STAGING & PRE-COMMIT REVERSIBILITY VERIFICATION ---
+
+--- STEP 5: ATOMIC COMMIT TO TARGET DIRECTORIES ---
+  [COMMIT] Phase 3 working copy committed: data\cleaned\phase3_ckpt03 (11 tables + 2 Pre-Agg Contract views + manifest)
+  [COMMIT] Quarantine mirrors committed:   data\quarantine (QT04, QT05, QT06 Parquet+CSV + BG3_quarantine_manifest_ckpt03.csv)
+--------------------------------------------------------------------------------------------
+BG3.2 PHASE 3 (CKPT-03) COMPLETED SUCCESSFULLY | 0 rows deleted | Elapsed: 9.38s
+============================================================================================

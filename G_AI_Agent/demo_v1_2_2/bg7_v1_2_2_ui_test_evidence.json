@@ -1,0 +1,121 @@
+{
+  "suite": "BG7 UI v1.2.2 (Sidebar Redesign) Verification Suite",
+  "executed_at_utc7": "2026-12-17 13:16:05",
+  "target_app": "G_AI_Agent/demo_v1_2_2/chat_app_v1_2_2.py",
+  "reran_30_question_eval_suite": false,
+  "total_tests": 8,
+  "passed": 8,
+  "failed": 0,
+  "overall_status": "PASS",
+  "results": [
+    {
+      "test_id": "T-UI-01",
+      "title": "Sidebar Redesign: Logo COOLMATE AI, Khu vực Read-Only riêng, 3 nhóm TỔNG QUAN / TRUY VẤN PHÂN TÍCH / CÔNG CỤ & 18 câu mẫu bất biến",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "has_coolmate_ai_brand": true,
+        "has_separate_readonly_zone": true,
+        "has_3_section_headings": true,
+        "18_prompts_identical_to_v1_2_1": true,
+        "initial_nav_view": "overview",
+        "initial_overview_icon": ":material/radio_button_checked:",
+        "initial_chat_nav_disabled": true
+      }
+    },
+    {
+      "test_id": "T-UI-02",
+      "title": "Điều hướng Sidebar: Chọn câu hỏi 5 nhóm, cập nhật chỉ báo active, chuyển đổi TỔNG QUAN ↔ Phiên Hội thoại bảo toàn 100% lịch sử & 6 khối AI",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "active_selected_qid": "bg_02",
+        "active_icon": ":material/radio_button_checked:",
+        "inactive_icon": ":material/chevron_right:",
+        "overview_toggle_preserved_10_messages": true,
+        "chat_stream_restored_6_blocks": true,
+        "verdicts_by_button": {
+          "es_kp": "PASS",
+          "sb_ch_01": "PASS",
+          "sb_rt_01": "PASS",
+          "sb_fn_01": "PASS",
+          "sb_bg_02": "PASS"
+        }
+      }
+    },
+    {
+      "test_id": "T-UI-03",
+      "title": "Guardrail Regression: KPI-08B BLOCKED, KPI-21 BLOCKED và lọc ngoài kỳ 01/01/2026 (CR-07)",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "guardrail_results": {
+          "sb_rt_03": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "intent": "GUARDRAIL_KPI_08B"
+          },
+          "sb_kp_04": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "intent": "GUARDRAIL_KPI_21"
+          },
+          "sb_bg_04": {
+            "expected": "REJECT_INSUFFICIENT_EVIDENCE",
+            "actual": "REJECT_INSUFFICIENT_EVIDENCE",
+            "intent": "GUARDRAIL_OUT_OF_SCOPE_2026"
+          }
+        }
+      }
+    },
+    {
+      "test_id": "T-UI-04",
+      "title": "Unknown Intent: Từ chối an toàn, tự động đánh dấu Phiên Hội thoại trên Sidebar & chạy gợi ý thành công",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "chat_nav_active_on_freetext": true,
+        "clicked_suggestion_verdict": "PASS"
+      }
+    },
+    {
+      "test_id": "T-UI-05",
+      "title": "Unified Validation UI: Hiển thị thống nhất PASS, REJECT_INSUFFICIENT_EVIDENCE và FAIL (chặn cứng + st.error)",
+      "status": "PASS",
+      "details": {
+        "exceptions": 0,
+        "st_error_count": 2
+      }
+    },
+    {
+      "test_id": "T-UI-06",
+      "title": "Nhóm CÔNG CỤ: Xuất Markdown (.md), Bằng chứng JSON (.json) và Đặt lại phiên khôi phục TỔNG QUAN",
+      "status": "PASS",
+      "details": {
+        "markdown_bytes": 21418,
+        "json_bytes": 15272,
+        "overview_restored_after_reset": true
+      }
+    },
+    {
+      "test_id": "T-UI-07",
+      "title": "Tính bất biến Baseline: 132/132 BG1–BG9 APPROVED + 4/4 v1.1 + 6/6 v1.2 + 7/7 v1.2.1 khớp 100% SHA-256",
+      "status": "PASS",
+      "details": {
+        "total_locked_verified": 132,
+        "BG7_v1_0_APPROVED": 13,
+        "BG7_UI_v1_1_preserved": 4,
+        "BG7_UI_v1_2_preserved": 6,
+        "BG7_UI_v1_2_1_preserved": 7
+      }
+    },
+    {
+      "test_id": "T-UI-08",
+      "title": "Kiểm chứng trực tiếp 8/8 Data Query Tools (T-01..T-08) hoạt động chính xác",
+      "status": "PASS",
+      "details": {
+        "tools_8_of_8_ok": true
+      }
+    }
+  ]
+}

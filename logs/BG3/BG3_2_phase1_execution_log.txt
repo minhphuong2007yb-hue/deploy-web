@@ -1,0 +1,39 @@
+======================================================================================
+BG3.2 PHASE 0 & PHASE 1 AUTO_SAFE EXECUTION LOG | Run ID: BG3_2_P0_P1_20261216_150808
+Timestamp: 2026-12-16 15:08:08
+Scope: ONLY CR-13 (Phase 0) & CR-08..CR-12, CR-14 (Phase 1 AUTO_SAFE)
+Forbidden: CR-01..CR-07, CR-15..CR-22, row deletion, dedup, Quarantine writes, raw edits
+======================================================================================
+
+--- STEP 1: PRE-FLIGHT VERIFICATION ---
+[PRE-01] PASS: 12/12 locked APPROVED baselines verified (BG2 B2.5 4/4, B2.6 4/4, BG3.1 4/4)
+[PRE-02] PASS: 10/10 raw CSVs verified (byte sizes exact & pre-run SHA-256 recorded)
+[PRE-03] PASS: data/quarantine/ confirmed empty (0 non-README files)
+
+--- STEP 2: EXECUTING PHASE 0 (CR-13) & PHASE 1 AUTO_SAFE (CR-08..CR-12) ---
+  [OK] campaigns        | rows=       56 | raw_cols= 6 -> working_cols= 8 (+['source_row_id', 'source_file_sha256']) |   0.01 MB | 0.45s
+  [OK] ad_daily_spend   | rows=    3,677 | raw_cols= 5 -> working_cols= 7 (+['source_row_id', 'source_file_sha256']) |   0.08 MB | 0.02s
+  [OK] sessions         | rows=1,977,412 | raw_cols=10 -> working_cols=16 (+['source_row_id', 'source_file_sha256', 'session_start_ts_std', 'is_minute_precision_only', 'session_date', 'traffic_channel_normalized']) |  57.26 MB | 16.15s
+  [OK] events           | rows=2,309,330 | raw_cols= 4 -> working_cols= 7 (+['source_row_id', 'source_file_sha256', 'event_date']) |  44.02 MB | 8.29s
+  [OK] orders           | rows=   65,315 | raw_cols=10 -> working_cols=14 (+['source_row_id', 'source_file_sha256', 'order_date', 'freeship_eligible_value']) |   2.58 MB | 0.49s
+  [OK] order_items      | rows=  122,968 | raw_cols= 5 -> working_cols= 8 (+['source_row_id', 'source_file_sha256', 'size_normalized']) |   1.62 MB | 0.35s
+  [OK] products         | rows=       64 | raw_cols= 5 -> working_cols= 7 (+['source_row_id', 'source_file_sha256']) |   0.01 MB | 0.03s
+  [OK] customers        | rows=   38,369 | raw_cols= 6 -> working_cols= 8 (+['source_row_id', 'source_file_sha256']) |   0.58 MB | 0.13s
+  [OK] returns          | rows=    5,845 | raw_cols= 7 -> working_cols= 9 (+['source_row_id', 'source_file_sha256']) |   0.14 MB | 0.11s
+  [OK] product_reviews  | rows=   11,610 | raw_cols= 6 -> working_cols= 8 (+['source_row_id', 'source_file_sha256']) |   0.25 MB | 0.11s
+
+--- STEP 3: CR-14 CALENDAR STAGING & NON-FANOUT LEFT JOIN VERIFICATION ---
+  [CR-14] LEFT JOIN ad_daily_spend  -> vn_calendar | pre=    3,677 == post=    3,677 | fanout=0 | matched=    3,677 | OOS_preserved=0
+  [CR-14] LEFT JOIN sessions        -> vn_calendar | pre=1,977,412 == post=1,977,412 | fanout=0 | matched=1,977,412 | OOS_preserved=0
+  [CR-14] LEFT JOIN events          -> vn_calendar | pre=2,309,330 == post=2,309,330 | fanout=0 | matched=2,309,325 | OOS_preserved=5
+  [CR-14] LEFT JOIN orders          -> vn_calendar | pre=   65,315 == post=   65,315 | fanout=0 | matched=   65,313 | OOS_preserved=2
+  [CR-14] LEFT JOIN returns         -> vn_calendar | pre=    5,845 == post=    5,845 | fanout=0 | matched=    5,845 | OOS_preserved=0
+
+--- STEP 4: POST-FLIGHT IMMUTABILITY VERIFICATION ---
+[POST-01] PASS: 10/10 raw CSVs 100% immutable (SHA-256 & byte-size identical)
+[POST-02] PASS: 12/12 locked BG2 & BG3.1 APPROVED baselines 100% immutable
+[POST-03] PASS: 0 files written to data/quarantine/
+--------------------------------------------------------------------------------------
+BG3.2 PHASE 0 & PHASE 1 AUTO_SAFE COMPLETED SUCCESSFULLY | Total Rows Preserved: 4,534,646 + 731 cal | Elapsed: 27.45s
+Manifest saved: data\cleaned\phase1_auto_safe\BG3_2_phase1_run_manifest.json
+======================================================================================

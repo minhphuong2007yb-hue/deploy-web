@@ -1,0 +1,488 @@
+{
+  "file_map": {
+    "campaigns": "campaigns.csv",
+    "ad_daily_spend": "ad_daily_spend.csv",
+    "sessions": "sessions.csv",
+    "events": "events.csv",
+    "orders": "orders.csv",
+    "order_items": "order_items.csv",
+    "returns": "returns.csv",
+    "products": "products.csv"
+  },
+  "B2.3.1_clicks_sessions": {
+    "total_clicks_ad_daily_spend": 2191908,
+    "independent_clicks_match": true,
+    "sessions_total_raw": 1977412,
+    "sessions_total_distinct": 1973412,
+    "sessions_dup_rows": 4000,
+    "sessions_no_campaign_id_raw": 521240,
+    "sessions_no_campaign_id_distinct": 520167,
+    "sessions_with_campaign_id_raw": 1456172,
+    "sessions_with_campaign_id_distinct": 1453245,
+    "sessions_unknown_campaign_id": 0,
+    "sessions_in_42_paid_campaigns_distinct": 1445993,
+    "sessions_in_14_email_campaigns_distinct": 7252,
+    "diff_clicks_minus_paid_distinct_sessions": 745915,
+    "overall_paid_sessions_per_click_ratio": 0.659696,
+    "paid_campaign_date_pairs_matched": 3677,
+    "paid_campaign_date_pairs_spend_only": 0,
+    "paid_campaign_date_pairs_session_only": 272,
+    "email_campaign_date_pairs_session_only": 42,
+    "total_campaign_daily_rows": 3991,
+    "sessions_no_campaign_by_channel_dedup": {
+      "Trực tiếp (Direct)": 257180,
+      "Tự nhiên (Organic)": 187334,
+      "Email": 73667,
+      "trực tiếp (direct)": 944,
+      "tự nhiên (organic)": 747,
+      "email": 295
+    },
+    "utm_channel_exact_mismatch_rows": 669155,
+    "utm_channel_case_insensitive_mismatch_rows": 666086,
+    "null_spend_days_count": 33,
+    "null_spend_days_clicks": 13110,
+    "null_spend_days_distinct_sessions": 11074,
+    "kol_session_offset_min_days": 0,
+    "kol_session_offset_max_days": 14,
+    "kol_session_days_span_range": [
+      11,
+      15
+    ],
+    "kol_sessions_after_campaign_end_date": 1038,
+    "by_channel_objective": [
+      {
+        "channel": "Facebook Ads",
+        "objective": "Tiếp thị lại",
+        "campaigns": 4,
+        "total_clicks": 150187,
+        "distinct_sessions": 199202,
+        "diff": -49015,
+        "ratio": 1.32636
+      },
+      {
+        "channel": "Facebook Ads",
+        "objective": "Tìm khách mới",
+        "campaigns": 4,
+        "total_clicks": 374906,
+        "distinct_sessions": 450136,
+        "diff": -75230,
+        "ratio": 1.200664
+      },
+      {
+        "channel": "Google Ads",
+        "objective": "Thương hiệu",
+        "campaigns": 4,
+        "total_clicks": 1014179,
+        "distinct_sessions": 164944,
+        "diff": 849235,
+        "ratio": 0.162638
+      },
+      {
+        "channel": "Google Ads",
+        "objective": "Tìm khách mới",
+        "campaigns": 4,
+        "total_clicks": 385724,
+        "distinct_sessions": 301940,
+        "diff": 83784,
+        "ratio": 0.782788
+      },
+      {
+        "channel": "KOL/KOC",
+        "objective": "KOL",
+        "campaigns": 22,
+        "total_clicks": 35600,
+        "distinct_sessions": 20044,
+        "diff": 15556,
+        "ratio": 0.563034
+      },
+      {
+        "channel": "TikTok Ads",
+        "objective": "Tìm khách mới",
+        "campaigns": 4,
+        "total_clicks": 231312,
+        "distinct_sessions": 309727,
+        "diff": -78415,
+        "ratio": 1.339001
+      }
+    ],
+    "abnormal_campaigns_count": 19,
+    "abnormal_campaigns": [
+      {
+        "campaign_id": "CP002",
+        "channel": "Facebook Ads",
+        "clicks": 97570,
+        "distinct_sessions": 118394,
+        "ratio": 1.213426,
+        "spend_days": 184,
+        "session_days": 184
+      },
+      {
+        "campaign_id": "CP004",
+        "channel": "Facebook Ads",
+        "clicks": 110298,
+        "distinct_sessions": 133300,
+        "ratio": 1.208544,
+        "spend_days": 184,
+        "session_days": 184
+      },
+      {
+        "campaign_id": "CP005",
+        "channel": "TikTok Ads",
+        "clicks": 48970,
+        "distinct_sessions": 65091,
+        "ratio": 1.329202,
+        "spend_days": 182,
+        "session_days": 182
+      },
+      {
+        "campaign_id": "CP006",
+        "channel": "TikTok Ads",
+        "clicks": 60122,
+        "distinct_sessions": 80937,
+        "ratio": 1.346213,
+        "spend_days": 184,
+        "session_days": 184
+      },
+      {
+        "campaign_id": "CP007",
+        "channel": "TikTok Ads",
+        "clicks": 53805,
+        "distinct_sessions": 72151,
+        "ratio": 1.340972,
+        "spend_days": 181,
+        "session_days": 181
+      },
+      {
+        "campaign_id": "CP008",
+        "channel": "TikTok Ads",
+        "clicks": 68415,
+        "distinct_sessions": 91548,
+        "ratio": 1.338128,
+        "spend_days": 184,
+        "session_days": 184
+      },
+      {
+        "campaign_id": "CP013",
+        "channel": "Google Ads",
+        "clicks": 210490,
+        "distinct_sessions": 24050,
+        "ratio": 0.114257,
+        "spend_days": 182,
+        "session_days": 182
+      },
+      {
+        "campaign_id": "CP014",
+        "channel": "Google Ads",
+        "clicks": 276083,
+        "distinct_sessions": 38302,
+        "ratio": 0.138734,
+        "spend_days": 184,
+        "session_days": 184
+      },
+      {
+        "campaign_id": "CP015",
+        "channel": "Google Ads",
+        "clicks": 233201,
+        "distinct_sessions": 44308,
+        "ratio": 0.189999,
+        "spend_days": 181,
+        "session_days": 181
+      },
+      {
+        "campaign_id": "CP016",
+        "channel": "Google Ads",
+        "clicks": 294405,
+        "distinct_sessions": 58284,
+        "ratio": 0.197972,
+        "spend_days": 184,
+        "session_days": 184
+      },
+      {
+        "campaign_id": "CP019",
+        "channel": "Facebook Ads",
+        "clicks": 34861,
+        "distinct_sessions": 52669,
+        "ratio": 1.510829,
+        "spend_days": 181,
+        "session_days": 181
+      },
+      {
+        "campaign_id": "CP020",
+        "channel": "Facebook Ads",
+        "clicks": 43197,
+        "distinct_sessions": 68028,
+        "ratio": 1.574832,
+        "spend_days": 184,
+        "session_days": 184
+      },
+      {
+        "campaign_id": "CP022",
+        "channel": "KOL/KOC",
+        "clicks": 1200,
+        "distinct_sessions": 554,
+        "ratio": 0.461667,
+        "spend_days": 1,
+        "session_days": 14
+      },
+      {
+        "campaign_id": "CP023",
+        "channel": "KOL/KOC",
+        "clicks": 3200,
+        "distinct_sessions": 1442,
+        "ratio": 0.450625,
+        "spend_days": 1,
+        "session_days": 15
+      },
+      {
+        "campaign_id": "CP024",
+        "channel": "KOL/KOC",
+        "clicks": 600,
+        "distinct_sessions": 261,
+        "ratio": 0.435,
+        "spend_days": 1,
+        "session_days": 11
+      },
+      {
+        "campaign_id": "CP028",
+        "channel": "KOL/KOC",
+        "clicks": 2000,
+        "distinct_sessions": 902,
+        "ratio": 0.451,
+        "spend_days": 1,
+        "session_days": 14
+      },
+      {
+        "campaign_id": "CP037",
+        "channel": "KOL/KOC",
+        "clicks": 1200,
+        "distinct_sessions": 477,
+        "ratio": 0.3975,
+        "spend_days": 1,
+        "session_days": 11
+      },
+      {
+        "campaign_id": "CP040",
+        "channel": "KOL/KOC",
+        "clicks": 4800,
+        "distinct_sessions": 1961,
+        "ratio": 0.408542,
+        "spend_days": 1,
+        "session_days": 15
+      },
+      {
+        "campaign_id": "CP041",
+        "channel": "KOL/KOC",
+        "clicks": 600,
+        "distinct_sessions": 261,
+        "ratio": 0.435,
+        "spend_days": 1,
+        "session_days": 13
+      }
+    ]
+  },
+  "B2.3.2_sessions_events": {
+    "distinct_sessions": 1973412,
+    "sessions_with_event": 1591677,
+    "sessions_without_event": 381735,
+    "event_coverage_pct": 80.6561,
+    "unique_events": 2303330,
+    "dup_events": 6000,
+    "raw_join_fanout_from_4000_dup_sessions": 4621,
+    "dist_dedup_events_per_session": {
+      "0": 381735,
+      "1": 1241330,
+      "2": 156425,
+      "3": 91703,
+      "4": 37054,
+      "5": 65165
+    },
+    "dist_raw_events_per_session": {
+      "0": 381735,
+      "1": 1238086,
+      "2": 158847,
+      "3": 91810,
+      "4": 37373,
+      "5": 64743,
+      "6": 813,
+      "7": 5
+    },
+    "gt5_analysis": {
+      "sessions_gt5_events_raw": 818,
+      "sessions_gt5_events_dedup": 0,
+      "sessions_gt5_explained_by_dup_event_id": 818,
+      "max_events_per_session_raw": 7,
+      "max_events_per_session_dedup": 5
+    },
+    "events_before_session_start": 0,
+    "events_before_session_start_dmy": 0,
+    "no_event_sessions_pages_viewed_dist": {
+      "1": 42362,
+      "10": 143,
+      "11": 35,
+      "12": 5,
+      "13": 1,
+      "2": 92852,
+      "3": 102952,
+      "4": 74469,
+      "5": 41343,
+      "6": 18212,
+      "7": 6617,
+      "8": 2187,
+      "9": 557
+    }
+  },
+  "B2.3.3_purchase_orders": {
+    "events_columns": [
+      "event_id",
+      "session_id",
+      "event_ts",
+      "event_name"
+    ],
+    "events_has_order_id": false,
+    "event_names_raw": {
+      "view_product": 1595845,
+      "add_to_cart": 351241,
+      "begin_checkout": 194445,
+      "payment_submitted": 102474,
+      "purchase": 65325
+    },
+    "raw_purchase_events": 65325,
+    "unique_purchase_events": 65165,
+    "dup_purchase_events": 160,
+    "raw_orders": 65315,
+    "unique_orders": 65165,
+    "dup_orders": 150,
+    "matched_sessions": 65165,
+    "unmatched_purchase_sessions": 0,
+    "unmatched_order_sessions": 0,
+    "exact_same_timestamp_count": 51,
+    "max_abs_timestamp_diff_sec": 1403.0,
+    "signed_ts_diff_order_minus_event": {
+      "min_sec": -705.0,
+      "p25_sec": 34.0,
+      "median_sec": 347.0,
+      "p75_sec": 662.0,
+      "max_sec": 1403.0,
+      "order_gt_event_count": 50354,
+      "order_eq_event_count": 51,
+      "order_lt_event_count": 14760
+    },
+    "orders_2026_count": 2,
+    "purchase_events_2026_count": 0,
+    "orders_2026_matching_purchase_2026": 0,
+    "order_status_breakdown_unique": {
+      "Đã giao": 61921,
+      "Hủy": 3244
+    }
+  },
+  "B2.3.4_orders_order_items": {
+    "unique_orders": 65165,
+    "orders_with_items": 65165,
+    "orders_without_items": 0,
+    "orphan_order_items": 0,
+    "sum_orders_subtotal_vnd": 41801579000.0,
+    "sum_raw_order_items_vnd": 41801579000.0,
+    "raw_subtotal_mismatch_orders": 0,
+    "raw_subtotal_abs_diff_vnd": 0.0,
+    "sim_drop_242_mismatch_orders": 240,
+    "sim_drop_242_abs_diff_vnd": 76860000.0,
+    "diff_qty_88_orders_count": 88,
+    "diff_qty_88_raw_mismatch": 0,
+    "orders_10x_total_count": 145,
+    "orders_10x_overstatement_vnd": 854253000.0
+  },
+  "B2.3.5_returns": {
+    "total_returns": 5845,
+    "matched_orders": 5845,
+    "order_status_breakdown": {
+      "Đã giao": 5845
+    },
+    "refund_gt_order_subtotal_count": 0,
+    "lag_days_min": 0,
+    "lag_days_median": 11.0,
+    "lag_days_max": 19,
+    "ret_before_order_date": 0,
+    "ret_same_day_as_order": 15,
+    "ret_dec31_same_day": 15,
+    "ret_dec31_total": 156,
+    "ret_dec31_lag_range": [
+      0,
+      19
+    ],
+    "m2m_l4_details": [
+      {
+        "order_id": "DH0004901",
+        "sku": "CM002",
+        "size_upper": "M",
+        "returns_rows": 2,
+        "order_items_rows": 2
+      },
+      {
+        "order_id": "DH0042982",
+        "sku": "CM036",
+        "size_upper": "M",
+        "returns_rows": 2,
+        "order_items_rows": 2
+      },
+      {
+        "order_id": "DH0052484",
+        "sku": "CM030",
+        "size_upper": "L",
+        "returns_rows": 2,
+        "order_items_rows": 2
+      }
+    ],
+    "ret_gt_60_days": 0,
+    "levels": {
+      "L1": {
+        "level": "L1_order_id",
+        "key_cols": "order_id",
+        "temp_norm": false,
+        "unique_ret_keys": 5660,
+        "matched": 5845,
+        "unmatched": 0,
+        "shared_m2m": 181,
+        "oi_multi_hit": 4516,
+        "ret_lj_rows": 13456,
+        "fanout_extra": 7611
+      },
+      "L2": {
+        "level": "L2_order_id_sku",
+        "key_cols": "order_id + sku",
+        "temp_norm": false,
+        "unique_ret_keys": 5838,
+        "matched": 5845,
+        "unmatched": 0,
+        "shared_m2m": 7,
+        "oi_multi_hit": 97,
+        "ret_lj_rows": 5950,
+        "fanout_extra": 105
+      },
+      "L3": {
+        "level": "L3_order_id_sku_size_raw",
+        "key_cols": "order_id + sku + size",
+        "temp_norm": false,
+        "unique_ret_keys": 5842,
+        "matched": 5826,
+        "unmatched": 19,
+        "shared_m2m": 3,
+        "oi_multi_hit": 20,
+        "ret_lj_rows": 5868,
+        "fanout_extra": 23
+      },
+      "L4": {
+        "level": "L4_order_id_sku_UPPER_size_temp",
+        "key_cols": "order_id + sku + UPPER(TRIM(size))",
+        "temp_norm": true,
+        "unique_ret_keys": 5842,
+        "matched": 5845,
+        "unmatched": 0,
+        "shared_m2m": 3,
+        "oi_multi_hit": 20,
+        "ret_lj_rows": 5868,
+        "fanout_extra": 23
+      }
+    }
+  },
+  "duration_sec": 37.05
+}

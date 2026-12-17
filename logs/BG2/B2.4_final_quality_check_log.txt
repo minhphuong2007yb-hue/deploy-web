@@ -1,0 +1,18 @@
+2026-12-16 13:51:25,781 | INFO | ========================================================================================
+2026-12-16 13:51:25,782 | INFO | BẮT ĐẦU B2.4 – FINAL QUALITY CHECK (READ-ONLY | 4 ĐIỂM KIỂM TRA)
+2026-12-16 13:51:25,782 | INFO | ========================================================================================
+2026-12-16 13:51:25,782 | INFO | [CHECK 1 & 4] Đọc trực tiếp events.csv bằng csv.reader để kiểm chứng độc lập
+2026-12-16 13:51:32,887 | INFO |   [C1] Independent csv.reader VERIFIED: total_neg_pairs=98269 | seq_purchase=16939 | dedup_max_same_type_per_session=1 (raw_multi_same_type=6000)
+2026-12-16 13:51:32,888 | INFO |   [C4] view_product->add_to_cart            | n= 350347 | min= -34.0s | med=129.0s | mean=129.23s | neg= 3848 (1.10%)
+2026-12-16 13:51:32,888 | INFO |   [C4] add_to_cart->begin_checkout          | n= 193922 | min=-242.0s | med=131.0s | mean=130.44s | neg=40107 (20.68%)
+2026-12-16 13:51:32,888 | INFO |   [C4] begin_checkout->payment_submitted    | n= 102219 | min=-450.0s | med=129.0s | mean=128.90s | neg=31239 (30.56%)
+2026-12-16 13:51:32,890 | INFO |   [C4] payment_submitted->purchase          | n=  65165 | min=-679.0s | med=127.0s | mean=128.98s | neg=23075 (35.41%)
+2026-12-16 13:51:32,890 | INFO | [CHECK 2] Kiểm tra công thức Presence & Strict Chronological trong 2 tệp CSV Funnel
+2026-12-16 13:51:32,905 | INFO |   [C2] Rows 6-8 (Orders) currently populated in sequential_count: session_funnel=3, visitor_funnel=3 -> CẦN TÁCH RỜI
+2026-12-16 13:51:32,905 | INFO | [CHECK 3] Kiểm chứng quy luật quan sát được của sessions.customer_id trước / tại / sau đơn đầu tiên
+2026-12-16 13:51:41,288 | INFO |   [C3] First orders: sess_cid NULL=38369, NON-NULL=0 | Repeat orders: sess_cid NULL=0, NON-NULL=26796
+2026-12-16 13:51:41,288 | INFO |   [C3] All 271283 logged-in sessions: no_order=0, before_1st_order=0, at_1st_order_sid=0, after_1st_order=271283
+2026-12-16 13:51:41,288 | INFO |   [C3] 4,863 buyers without any logged-in session: sessions strictly after 1st order_ts = 479
+2026-12-16 13:51:41,291 | INFO | ========================================================================================
+2026-12-16 13:51:41,291 | INFO | HOÀN TẤT B2.4 FINAL QUALITY CHECK TRONG 15.51 GIÂY | 0 LỖI
+2026-12-16 13:51:41,291 | INFO | ========================================================================================

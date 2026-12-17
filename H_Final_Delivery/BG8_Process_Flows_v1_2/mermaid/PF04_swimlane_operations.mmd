@@ -1,0 +1,40 @@
+flowchart LR
+    classDef startEnd fill:#F0444D,stroke:#D9323B,color:#FFFFFF,font-weight:bold;
+    classDef proc fill:#1868A8,stroke:#125388,color:#FFFFFF,font-weight:bold;
+    classDef dec fill:#27A86E,stroke:#1E8A59,color:#FFFFFF,font-weight:bold;
+    classDef dataNode fill:#EBF5FF,stroke:#1868A8,stroke-width:2px,color:#0F2942,font-weight:bold;
+
+    subgraph L1["Làn 1: BI & Phân tích Dữ liệu (BI Lead / Data Analyst)"]
+        S_ALERT(["Bắt đầu: Phát hiện Cảnh báo Phễu Giảm"]):::startEnd
+        D_ALERT[/"Dữ liệu Cảnh báo: Checkout → Payment giảm (-19,47 pp ở mobile-3.2)"/]:::dataNode
+        CHK_NOISE{"Kiểm định DiD & CMH: Lỗi do phiên bản (không phải mùa vụ)?"}:::dec
+        END_NOISE(["Kết thúc: Ghi nhận Biến động Mùa vụ"]):::startEnd
+        REMEASURE["Đo lại Chuyển đổi: Presence & Strict (CR-16; mobile-3.3 = 55,35%)"]:::proc
+    end
+
+    subgraph L2["Làn 2: Bộ phận Sản phẩm Số (Digital Product Manager)"]
+        PROD_CHK["Product Kiểm tra: Khoanh vùng bản mobile-3.2 & bước rơi thanh toán"]:::proc
+        PROD_ROLL["Phối hợp Rollback Khẩn & Bổ sung Đặc tả Log Cổng TT"]:::proc
+        CHK_RECOV{"CVR phục hồi đạt ngưỡng chuẩn (>= 54,10%)?"}:::dec
+    end
+
+    subgraph L3["Làn 3: Bộ phận Công nghệ / IT & QA (Engineering Lead & QA)"]
+        IT_FIX["IT Sửa lỗi: Vá luồng thanh toán, thêm telemetry & Canary"]:::proc
+        CHK_QA{"QA Staging & Canary 10%→50% đạt chuẩn?"}:::dec
+        IT_REOPEN["IT Kích hoạt Rollback Bản ổn định & Mở phiếu vá lại"]:::proc
+        D_SIGN[/"Hồ sơ Nghiệm thu Phục hồi CVR & Hiệu quả Kịch bản"/]:::dataNode
+    end
+
+    subgraph L4["Làn 4: Bộ phận Marketing & Ban Giám đốc (Growth Lead & HITL)"]
+        MKT_ADJ["Marketing Điều chỉnh Ngân sách: Hãm khi lỗi; sau vá thí điểm S1 (15–20%) + Geo-lift"]:::proc
+        END_ROLL(["Dừng Thí điểm: Giữ Bản Ổn định"]):::startEnd
+        END_DONE(["Kết thúc: Hoàn tất Khắc phục & Tối ưu"]):::startEnd
+    end
+
+    S_ALERT --> D_ALERT --> CHK_NOISE
+    CHK_NOISE -- "KHÔNG" --> END_NOISE
+    CHK_NOISE -- "CÓ" --> PROD_CHK --> IT_FIX --> CHK_QA
+    CHK_QA -- "KHÔNG ĐẠT" --> PROD_ROLL --> PROD_CHK
+    CHK_QA -- "ĐẠT" --> MKT_ADJ --> REMEASURE --> CHK_RECOV
+    CHK_RECOV -- "KHÔNG ĐẠT" --> IT_REOPEN --> END_ROLL
+    CHK_RECOV -- "ĐẠT" --> D_SIGN --> END_DONE

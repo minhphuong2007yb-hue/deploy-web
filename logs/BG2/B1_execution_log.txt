@@ -1,0 +1,85 @@
+2026-12-15 15:21:48,692 | INFO | ==============================================================================
+2026-12-15 15:21:48,692 | INFO | BẮT ĐẦU B1 – DATA PROFILING (CM-GRW-DA-10) | READ-ONLY, SINGLE-TABLE
+2026-12-15 15:21:48,692 | INFO | Python: 3.12.10 | Pandas: 3.1.1 | NumPy: 2.5.5 | Random Seed: 42
+2026-12-15 15:21:48,692 | INFO | ==============================================================================
+2026-12-15 15:21:48,703 | INFO | Phát hiện thành công 10/10 tệp CSV gốc:
+2026-12-15 15:21:48,703 | INFO |   campaigns          -> C:\Users\cong chua sofia\Downloads\COOLMATE\campaigns.csv
+2026-12-15 15:21:48,703 | INFO |   ad_daily_spend     -> C:\Users\cong chua sofia\Downloads\COOLMATE\ad_daily_spend.csv
+2026-12-15 15:21:48,703 | INFO |   sessions           -> C:\Users\cong chua sofia\Downloads\COOLMATE\sessions.csv
+2026-12-15 15:21:48,703 | INFO |   events             -> C:\Users\cong chua sofia\Downloads\COOLMATE\events.csv
+2026-12-15 15:21:48,703 | INFO |   orders             -> C:\Users\cong chua sofia\Downloads\COOLMATE\orders.csv
+2026-12-15 15:21:48,703 | INFO |   order_items        -> C:\Users\cong chua sofia\Downloads\COOLMATE\order_items.csv
+2026-12-15 15:21:48,703 | INFO |   products           -> C:\Users\cong chua sofia\Downloads\COOLMATE\products.csv
+2026-12-15 15:21:48,703 | INFO |   customers          -> C:\Users\cong chua sofia\Downloads\COOLMATE\customers.csv
+2026-12-15 15:21:48,703 | INFO |   returns            -> C:\Users\cong chua sofia\Downloads\COOLMATE\returns.csv
+2026-12-15 15:21:48,703 | INFO |   product_reviews    -> C:\Users\cong chua sofia\Downloads\COOLMATE\product_reviews.csv
+2026-12-15 15:21:48,703 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:21:48,703 | INFO | Đang profile bảng [campaigns] (campaigns.csv | 4,371 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:21:48,713 | INFO |   Rows (pandas): 56 | Rows (csv.reader indep): 56 | Match: True | Cols: 6
+2026-12-15 15:21:48,724 | INFO |   [Duplicates] Exact full-row extra=0 (groups=0)
+2026-12-15 15:21:48,731 | INFO |   [DateTime] campaigns.start_date | formats={'YYYY-MM-DD': 56} | range=[2024-01-01 00:00:00 .. 2025-12-10 00:00:00] | after2025=0
+2026-12-15 15:21:48,738 | INFO |   [DateTime] campaigns.end_date | formats={'YYYY-MM-DD': 56} | range=[2024-02-07 00:00:00 .. 2025-12-31 00:00:00] | after2025=0
+2026-12-15 15:21:48,738 | INFO |   Hoàn tất bảng [campaigns] trong 0.04s
+2026-12-15 15:21:48,739 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:21:48,739 | INFO | Đang profile bảng [ad_daily_spend] (ad_daily_spend.csv | 132,718 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:21:48,744 | INFO |   Rows (pandas): 3,677 | Rows (csv.reader indep): 3,677 | Match: True | Cols: 5
+2026-12-15 15:21:48,756 | INFO |   [Duplicates] Exact full-row extra=0 (groups=0)
+2026-12-15 15:21:48,774 | INFO |   [DateTime] ad_daily_spend.date | formats={'YYYY-MM-DD': 3677} | range=[2024-01-01 00:00:00 .. 2025-12-31 00:00:00] | after2025=0
+2026-12-15 15:21:48,778 | INFO |   Hoàn tất bảng [ad_daily_spend] trong 0.04s
+2026-12-15 15:21:48,778 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:21:48,778 | INFO | Đang profile bảng [sessions] (sessions.csv | 201,418,452 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:22:00,632 | INFO |   Rows (pandas): 1,977,412 | Rows (csv.reader indep): 1,977,412 | Match: True | Cols: 10
+2026-12-15 15:22:20,534 | INFO |   [Duplicates] Exact full-row extra=4000 (groups=4000)
+2026-12-15 15:22:38,107 | INFO |   [DateTime] sessions.session_start | formats={'YYYY-MM-DD HH:MM:SS': 1740292, 'DD/MM/YYYY HH:MM': 237120} | range=[2024-01-01 00:03:20 .. 2025-12-31 23:59:57] | after2025=0
+2026-12-15 15:22:40,575 | INFO |   Hoàn tất bảng [sessions] trong 51.80s
+2026-12-15 15:22:40,586 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:22:40,586 | INFO | Đang profile bảng [events] (events.csv | 129,611,242 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:22:49,591 | INFO |   Rows (pandas): 2,309,330 | Rows (csv.reader indep): 2,309,330 | Match: True | Cols: 4
+2026-12-15 15:23:02,735 | INFO |   [Duplicates] Exact full-row extra=6000 (groups=6000)
+2026-12-15 15:23:11,354 | INFO |   [DateTime] events.event_ts | formats={'YYYY-MM-DD HH:MM:SS': 2309330} | range=[2024-01-01 00:04:17 .. 2026-01-01 00:06:14] | after2025=5
+2026-12-15 15:23:12,188 | INFO |   Hoàn tất bảng [events] trong 31.61s
+2026-12-15 15:23:12,192 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:23:12,192 | INFO | Đang profile bảng [orders] (orders.csv | 5,876,947 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:23:12,410 | INFO |   Rows (pandas): 65,315 | Rows (csv.reader indep): 65,315 | Match: True | Cols: 10
+2026-12-15 15:23:12,792 | INFO |   [Orders Internal Check] 10x unique=145 | Freeship exceptions=0
+2026-12-15 15:23:12,854 | INFO |   [Duplicates] Exact full-row extra=150 (groups=150)
+2026-12-15 15:23:13,010 | INFO |   [DateTime] orders.order_ts | formats={'YYYY-MM-DD HH:MM:SS': 65315} | range=[2024-01-01 00:50:32 .. 2026-01-01 00:02:44] | after2025=2
+2026-12-15 15:23:13,044 | INFO |   Hoàn tất bảng [orders] trong 0.86s
+2026-12-15 15:23:13,058 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:23:13,058 | INFO | Đang profile bảng [order_items] (order_items.csv | 3,348,260 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:23:13,164 | INFO |   Rows (pandas): 122,968 | Rows (csv.reader indep): 122,968 | Match: True | Cols: 5
+2026-12-15 15:23:13,394 | INFO |   [Duplicates] Exact full-row extra=242 (groups=241)
+2026-12-15 15:23:13,590 | INFO |   Hoàn tất bảng [order_items] trong 0.55s
+2026-12-15 15:23:13,596 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:23:13,596 | INFO | Đang profile bảng [products] (products.csv | 3,511 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:23:13,597 | INFO |   Rows (pandas): 64 | Rows (csv.reader indep): 64 | Match: True | Cols: 5
+2026-12-15 15:23:13,607 | INFO |   [Duplicates] Exact full-row extra=0 (groups=0)
+2026-12-15 15:23:13,608 | INFO |   Hoàn tất bảng [products] trong 0.02s
+2026-12-15 15:23:13,609 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:23:13,609 | INFO | Đang profile bảng [customers] (customers.csv | 1,576,973 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:23:13,660 | INFO |   Rows (pandas): 38,369 | Rows (csv.reader indep): 38,369 | Match: True | Cols: 6
+2026-12-15 15:23:13,754 | INFO |   [Duplicates] Exact full-row extra=0 (groups=0)
+2026-12-15 15:23:13,828 | INFO |   [DateTime] customers.first_order_date | formats={'YYYY-MM-DD': 38369} | range=[2024-01-01 00:00:00 .. 2026-01-01 00:00:00] | after2025=1
+2026-12-15 15:23:13,842 | INFO |   Hoàn tất bảng [customers] trong 0.23s
+2026-12-15 15:23:13,843 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:23:13,843 | INFO | Đang profile bảng [returns] (returns.csv | 483,343 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:23:13,854 | INFO |   Rows (pandas): 5,845 | Rows (csv.reader indep): 5,845 | Match: True | Cols: 7
+2026-12-15 15:23:13,891 | INFO |   [Duplicates] Exact full-row extra=0 (groups=0)
+2026-12-15 15:23:13,915 | INFO |   [DateTime] returns.return_date | formats={'YYYY-MM-DD': 5845} | range=[2024-01-07 00:00:00 .. 2025-12-31 00:00:00] | after2025=0
+2026-12-15 15:23:13,922 | INFO |   Hoàn tất bảng [returns] trong 0.08s
+2026-12-15 15:23:13,923 | INFO | ------------------------------------------------------------------------------
+2026-12-15 15:23:13,923 | INFO | Đang profile bảng [product_reviews] (product_reviews.csv | 828,784 bytes | utf-8-sig (UTF-8 with BOM))
+2026-12-15 15:23:13,943 | INFO |   Rows (pandas): 11,610 | Rows (csv.reader indep): 11,610 | Match: True | Cols: 6
+2026-12-15 15:23:13,977 | INFO |   [Duplicates] Exact full-row extra=0 (groups=0)
+2026-12-15 15:23:14,010 | INFO |   [DateTime] product_reviews.review_date | formats={'YYYY-MM-DD': 11610} | range=[2024-01-06 00:00:00 .. 2025-12-31 00:00:00] | after2025=0
+2026-12-15 15:23:14,027 | INFO |   Hoàn tất bảng [product_reviews] trong 0.10s
+2026-12-15 15:23:14,031 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B1_Data_Profiling\BG2_B1_column_profile.csv (64 dòng)
+2026-12-15 15:23:14,033 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B1_Data_Profiling\BG2_B1_missing_value_report.csv (65 dòng)
+2026-12-15 15:23:14,034 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B1_Data_Profiling\BG2_B1_duplicate_report.csv (34 dòng)
+2026-12-15 15:23:14,036 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B1_Data_Profiling\BG2_B1_identifier_profile.csv (21 dòng)
+2026-12-15 15:23:14,037 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B1_Data_Profiling\BG2_B1_date_time_profile.csv (9 dòng)
+2026-12-15 15:23:14,038 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B1_Data_Profiling\BG2_B1_quality_assessment.csv (12 dòng)
+2026-12-15 15:23:14,039 | INFO | ==============================================================================
+2026-12-15 15:23:14,039 | INFO | HOÀN TẤT TOÀN BỘ B1 PROFILING TRONG 85.35 GIÂY | 0 LỖI
+2026-12-15 15:23:14,039 | INFO | Tất cả 10 tệp CSV gốc được giữ nguyên vẹn ở chế độ chỉ đọc.
+2026-12-15 15:23:14,039 | INFO | ==============================================================================

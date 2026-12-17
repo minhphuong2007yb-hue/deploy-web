@@ -1,0 +1,45 @@
+2026-12-15 15:32:32,192 | INFO | ================================================================================
+2026-12-15 15:32:32,192 | INFO | BẮT ĐẦU B2.1 – PRIMARY KEY AUDIT (CM-GRW-DA-10) | READ-ONLY, NO JOINS
+2026-12-15 15:32:32,192 | INFO | Python: 3.12.10 | Pandas: 3.1.1
+2026-12-15 15:32:32,192 | INFO | ================================================================================
+2026-12-15 15:32:32,211 | INFO | Đã nạp mốc tổng dòng B1 cho 10 bảng để đối chiếu.
+2026-12-15 15:32:32,215 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:32,215 | INFO | Kiểm tra khóa chính bảng [campaigns] | Khóa ứng viên: (campaign_id)
+2026-12-15 15:32:32,229 | INFO |   Kết quả [campaigns]: rows=56 (B1_match=True) | distinct=56 | null=0 | dup_extra=0 | dup_groups=0 (exact=0, conflict=0) | indep_match=True | => VALID_PRIMARY_KEY (0.01s)
+2026-12-15 15:32:32,229 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:32,229 | INFO | Kiểm tra khóa chính bảng [ad_daily_spend] | Khóa ứng viên: (date + campaign_id)
+2026-12-15 15:32:32,240 | INFO |   Kết quả [ad_daily_spend]: rows=3,677 (B1_match=True) | distinct=3,677 | null=0 | dup_extra=0 | dup_groups=0 (exact=0, conflict=0) | indep_match=True | => COMPOSITE_KEY_CANDIDATE (0.01s)
+2026-12-15 15:32:32,240 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:32,253 | INFO | Kiểm tra khóa chính bảng [sessions] | Khóa ứng viên: (session_id)
+2026-12-15 15:32:42,835 | INFO |   Kết quả [sessions]: rows=1,977,412 (B1_match=True) | distinct=1,973,412 | null=0 | dup_extra=4,000 | dup_groups=4,000 (exact=4,000, conflict=0) | indep_match=True | => INVALID_PRIMARY_KEY (10.59s)
+2026-12-15 15:32:42,835 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:42,835 | INFO | Kiểm tra khóa chính bảng [events] | Khóa ứng viên: (event_id)
+2026-12-15 15:32:50,924 | INFO |   Kết quả [events]: rows=2,309,330 (B1_match=True) | distinct=2,303,330 | null=0 | dup_extra=6,000 | dup_groups=6,000 (exact=6,000, conflict=0) | indep_match=True | => INVALID_PRIMARY_KEY (8.09s)
+2026-12-15 15:32:50,924 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:50,924 | INFO | Kiểm tra khóa chính bảng [orders] | Khóa ứng viên: (order_id)
+2026-12-15 15:32:51,227 | INFO |   Kết quả [orders]: rows=65,315 (B1_match=True) | distinct=65,165 | null=0 | dup_extra=150 | dup_groups=150 (exact=150, conflict=0) | indep_match=True | => INVALID_PRIMARY_KEY (0.30s)
+2026-12-15 15:32:51,228 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:51,228 | INFO | Kiểm tra khóa chính bảng [order_items] | Khóa ứng viên: (order_id + sku + size)
+2026-12-15 15:32:52,095 | INFO |   [order_items Raw Key] dup_extra=330 | dup_groups=329 | exact_only_groups=241 | conflict_groups=88 (diff_qty=88, diff_price=0)
+2026-12-15 15:32:52,151 | INFO |   [order_items UPPER(size) Key] dup_extra=331 | dup_groups=330 | exact_only_groups=241 | conflict_groups=89 (diff_qty=89, diff_price=0)
+2026-12-15 15:32:52,392 | INFO |   Kết quả [order_items]: rows=122,968 (B1_match=True) | distinct=122,638 | null=0 | dup_extra=330 | dup_groups=329 (exact=241, conflict=88) | indep_match=True | => NEEDS_INVESTIGATION (1.16s)
+2026-12-15 15:32:52,392 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:52,392 | INFO | Kiểm tra khóa chính bảng [products] | Khóa ứng viên: (sku)
+2026-12-15 15:32:52,394 | INFO |   Kết quả [products]: rows=64 (B1_match=True) | distinct=64 | null=0 | dup_extra=0 | dup_groups=0 (exact=0, conflict=0) | indep_match=True | => VALID_PRIMARY_KEY (0.00s)
+2026-12-15 15:32:52,394 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:52,394 | INFO | Kiểm tra khóa chính bảng [customers] | Khóa ứng viên: (customer_id)
+2026-12-15 15:32:52,491 | INFO |   Kết quả [customers]: rows=38,369 (B1_match=True) | distinct=38,369 | null=0 | dup_extra=0 | dup_groups=0 (exact=0, conflict=0) | indep_match=True | => VALID_PRIMARY_KEY (0.10s)
+2026-12-15 15:32:52,491 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:52,491 | INFO | Kiểm tra khóa chính bảng [returns] | Khóa ứng viên: (return_id)
+2026-12-15 15:32:52,511 | INFO |   Kết quả [returns]: rows=5,845 (B1_match=True) | distinct=5,845 | null=0 | dup_extra=0 | dup_groups=0 (exact=0, conflict=0) | indep_match=True | => VALID_PRIMARY_KEY (0.02s)
+2026-12-15 15:32:52,512 | INFO | --------------------------------------------------------------------------------
+2026-12-15 15:32:52,512 | INFO | Kiểm tra khóa chính bảng [product_reviews] | Khóa ứng viên: (review_id)
+2026-12-15 15:32:52,536 | INFO |   Kết quả [product_reviews]: rows=11,610 (B1_match=True) | distinct=11,610 | null=0 | dup_extra=0 | dup_groups=0 (exact=0, conflict=0) | indep_match=True | => VALID_PRIMARY_KEY (0.02s)
+2026-12-15 15:32:52,557 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B2_Key_Audit\B2.1_Primary_Key_Audit\BG2_B2.1_primary_key_summary.csv (10 dòng)
+2026-12-15 15:32:52,580 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B2_Key_Audit\B2.1_Primary_Key_Audit\BG2_B2.1_duplicate_key_details.csv (10,479 dòng)
+2026-12-15 15:32:52,583 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\deliverables\B_Data_Discovery\B2_Key_Audit\B2.1_Primary_Key_Audit\BG2_B2.1_composite_key_analysis.csv (16 dòng)
+2026-12-15 15:32:52,584 | INFO | ================================================================================
+2026-12-15 15:32:52,584 | INFO | HOÀN TẤT B2.1 PRIMARY KEY AUDIT TRONG 20.39 GIÂY | 0 LỖI
+2026-12-15 15:32:52,584 | INFO | 10/10 bảng khớp đối chiếu B1 và khớp kiểm chứng độc lập csv.reader.
+2026-12-15 15:32:52,584 | INFO | Tất cả 10 CSV gốc được giữ nguyên vẹn 100%.
+2026-12-15 15:32:52,584 | INFO | ================================================================================

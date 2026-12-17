@@ -1,0 +1,26 @@
+{
+  "mobile_3_1_dates": [
+    "2024-09-01",
+    "2025-06-09"
+  ],
+  "mobile_3_2_dates": [
+    "2025-06-10",
+    "2025-08-20"
+  ],
+  "mobile_3_2_vs_3_1_session_cvr": {
+    "m32_pct": 2.2754,
+    "m31_pct": 3.1745,
+    "z": -18.0466,
+    "p_val": 0.0
+  },
+  "mobile_3_2_vs_3_1_checkout_to_payment": {
+    "m32_pct": 34.63,
+    "m31_pct": 54.1,
+    "z": -42.5571,
+    "p_val": 0.0
+  },
+  "desktop_control_session_cvr_w31_pct": 3.6758,
+  "desktop_control_session_cvr_w32_pct": 4.0988,
+  "did_session_cvr_pp": -1.3221,
+  "elapsed_sec": 9.89
+}

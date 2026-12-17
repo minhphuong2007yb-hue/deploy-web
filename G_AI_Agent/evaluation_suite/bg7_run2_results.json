@@ -1,0 +1,402 @@
+{
+  "total": 30,
+  "passed": 30,
+  "failed": 0,
+  "pass_rate_pct": 100.0,
+  "results": [
+    {
+      "test_id": "TC-01",
+      "group": "A (Q1)",
+      "question": "Tổng doanh thu thuần và số đơn giao thành công kỳ 2024–2025 là bao nhiêu?",
+      "intent": "BUSINESS_PERFORMANCE",
+      "tools_called": [
+        "T-02"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Kỳ `2024–2025` đạt `36.593.494.000 VNĐ` doanh thu thuần (`KPI-05`) trên `61.919` đơn giao thành công (`KPI-04`).**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Phiên (`KPI-01`): `1.973.412`; Unique Visitors (`KPI-02`): `1.215.938`; `Session CVR` (`KPI-03`): `3,1377%`. - Đơn g"
+    },
+    {
+      "test_id": "TC-02",
+      "group": "A (Q1)",
+      "question": "So sánh doanh thu thuần, phiên và Session CVR năm 2025 so với 2024.",
+      "intent": "BUSINESS_PERFORMANCE",
+      "tools_called": [
+        "T-02"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Năm 2025 tăng trưởng mạnh so với 2024 (`H0a` bị bác bỏ, $p < 0,0001$):** Doanh thu thuần tăng `+56,52%`, nhưng hoàn tiền tăng `+115,30%`.  ### 2. Bằng chứng dữ liệu (`Evidence`) - Phiên: `874.141` (2024) → `1.099.271` (2025, `+25,75%`). - Đơn giao: `24.014` → `37.905` (`+5"
+    },
+    {
+      "test_id": "TC-03",
+      "group": "A (Q1)",
+      "question": "Hai khu vực đóng góp doanh thu thuần lớn nhất là đâu?",
+      "intent": "BUSINESS_PERFORMANCE",
+      "tools_called": [
+        "T-02"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **`TP.HCM` (`33,96%`) và `Hà Nội` (`30,18%`) dẫn đầu, đóng góp `64,14%` doanh thu thuần.**  ### 2. Bằng chứng dữ liệu (`Evidence`) - `TP.HCM`: `12.426.872.000 VNĐ` (`33,96%`); `Hà Nội`: `11.045.422.000 VNĐ` (`30,18%`).  ### 3. Diễn giải & Khuyến nghị (`Insight & Recommendati"
+    },
+    {
+      "test_id": "TC-04",
+      "group": "A (Q1)",
+      "question": "Cơ cấu doanh thu giữa Khách mới và Khách quay lại như thế nào?",
+      "intent": "BUSINESS_PERFORMANCE",
+      "tools_called": [
+        "T-02"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Khách mới đóng góp `59,87%` và Khách quay lại đóng góp `40,13%` doanh thu thuần kỳ `2024–2025`.**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Khách mới: `21.909.451.000 VNĐ` (`37.252` đơn); Khách quay lại: `14.684.043.000 VNĐ` (`24.667` đơn).  ### 3. Diễn giải & Khuyến nghị "
+    },
+    {
+      "test_id": "TC-05",
+      "group": "A (Q1)",
+      "question": "Doanh thu bình quân và CVR ngày Siêu sale so với ngày thường khác nhau ra sao?",
+      "intent": "BUSINESS_PERFORMANCE",
+      "tools_called": [
+        "T-02"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Ngày Siêu sale đạt doanh thu bình quân gấp `1,96×` ngày thường (`H0b` bị bác bỏ, $p < 0,0001$).**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Doanh thu thuần/ngày: Siêu sale `91.599.870 VNĐ` vs Ngày thường `46.746.087 VNĐ` (MWU $p = 1.19e-12$). - `Session CVR`: Siêu sale `3,"
+    },
+    {
+      "test_id": "TC-06",
+      "group": "A (Q1)",
+      "question": "Hiệu quả chuyển đổi giữa Mobile và Desktop chênh lệch bao nhiêu?",
+      "intent": "BUSINESS_PERFORMANCE",
+      "tools_called": [
+        "T-02"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Mobile chiếm `73,30%` lưu lượng nhưng `Session CVR` thấp hơn Desktop `-0,65 pp` (`H0c` bị bác bỏ, $p < 0,0001$).**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Mobile: `1.446.601` phiên, CVR `2,97%`; Desktop: `526.811` phiên, CVR `3,61%` ($z = -23,03$).  ### 3. Diễn giải & Kh"
+    },
+    {
+      "test_id": "TC-07",
+      "group": "B (Q2)",
+      "question": "So sánh doanh thu phân bổ và ROAS của Google Brand và Tiếp thị lại giữa Last-click và Position-based (30 ngày).",
+      "intent": "ATTRIBUTION_ROAS",
+      "tools_called": [
+        "T-03"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ vế khuyến nghị nhân đôi ngân sách của `ST-01`:** Google Brand & Tiếp thị lại có Last-click ROAS cao nhất nhưng `60%–66%` là Khách cũ; khi chuyển sang Position-based, ROAS 2 kênh này giảm `-14,9%..-16,0%` trong khi Prospecting tăng `+28,3%..+29,1%`.  ### 2. Bằng chứn"
+    },
+    {
+      "test_id": "TC-08",
+      "group": "B (Q2)",
+      "question": "Có nên tăng gấp đôi ngân sách Google Brand và Tiếp thị lại theo phát biểu ST-01 không?",
+      "intent": "ATTRIBUTION_ROAS",
+      "tools_called": [
+        "T-03"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ vế khuyến nghị nhân đôi ngân sách của `ST-01`:** Google Brand & Tiếp thị lại có Last-click ROAS cao nhất nhưng `60%–66%` là Khách cũ; khi chuyển sang Position-based, ROAS 2 kênh này giảm `-14,9%..-16,0%` trong khi Prospecting tăng `+28,3%..+29,1%`.  ### 2. Bằng chứn"
+    },
+    {
+      "test_id": "TC-09",
+      "group": "B (Q2)",
+      "question": "33 ngày thiếu `spend_vnd` ảnh hưởng thế nào đến tổng chi phí QC và ROAS?",
+      "intent": "ATTRIBUTION_ROAS",
+      "tools_called": [
+        "T-03"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ vế khuyến nghị nhân đôi ngân sách của `ST-01`:** Google Brand & Tiếp thị lại có Last-click ROAS cao nhất nhưng `60%–66%` là Khách cũ; khi chuyển sang Position-based, ROAS 2 kênh này giảm `-14,9%..-16,0%` trong khi Prospecting tăng `+28,3%..+29,1%`.  ### 2. Bằng chứn"
+    },
+    {
+      "test_id": "TC-10",
+      "group": "B (Q2)",
+      "question": "ROAS và CPA của kênh Email là bao nhiêu?",
+      "intent": "ATTRIBUTION_ROAS",
+      "tools_called": [
+        "T-03"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **ROAS và CPA của kênh Email là `N/A`** vì `14` chiến dịch Email (`CP043–CP056`) không có dữ liệu chi phí trong `ad_daily_spend`.  ### 2. Bằng chứng dữ liệu (`Evidence`) - Doanh thu thuần phân bổ Last-click của Email: `2.635.727.000 VNĐ` (`4,448` đơn); Position-based: `2.277"
+    },
+    {
+      "test_id": "TC-11",
+      "group": "B (Q2)",
+      "question": "Kênh Prospecting nào có New Customer CAC thấp nhất theo mô hình Position-based (30 ngày)?",
+      "intent": "ATTRIBUTION_ROAS",
+      "tools_called": [
+        "T-03"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ vế khuyến nghị nhân đôi ngân sách của `ST-01`:** Google Brand & Tiếp thị lại có Last-click ROAS cao nhất nhưng `60%–66%` là Khách cũ; khi chuyển sang Position-based, ROAS 2 kênh này giảm `-14,9%..-16,0%` trong khi Prospecting tăng `+28,3%..+29,1%`.  ### 2. Bằng chứn"
+    },
+    {
+      "test_id": "TC-12",
+      "group": "C (Q4)",
+      "question": "Chiến dịch KOL/KOC có thật sự kém hiệu quả như nhận định ST-02 không?",
+      "intent": "KOL_IMPACT",
+      "tools_called": [
+        "T-04"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ ST-02 (`KPI-20 [CONDITIONAL]`):** Dù Tagged ROAS chỉ đạt `0,48×`, phân tích bán thực nghiệm trên `16` chiến dịch KOL sạch cho thấy mức tăng ròng dương có ý nghĩa thống kê **`+112,21 triệu VNĐ`/đợt**, với **`69,0%`** rơi vào lưu lượng không gắn mã.  ### 2. Bằng chứng"
+    },
+    {
+      "test_id": "TC-13",
+      "group": "C (Q4)",
+      "question": "Tỷ trọng doanh thu tăng thêm không gắn mã (untagged lift) của 16 KOL sạch và kết quả Placebo là gì?",
+      "intent": "KOL_IMPACT",
+      "tools_called": [
+        "T-04"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ ST-02 (`KPI-20 [CONDITIONAL]`):** Dù Tagged ROAS chỉ đạt `0,48×`, phân tích bán thực nghiệm trên `16` chiến dịch KOL sạch cho thấy mức tăng ròng dương có ý nghĩa thống kê **`+112,21 triệu VNĐ`/đợt**, với **`69,0%`** rơi vào lưu lượng không gắn mã.  ### 2. Bằng chứng"
+    },
+    {
+      "test_id": "TC-14",
+      "group": "C (Q4)",
+      "question": "Những chiến dịch KOL nào bị chồng lấn Siêu sale và không đưa vào ước lượng sạch?",
+      "intent": "KOL_IMPACT",
+      "tools_called": [
+        "T-04"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ ST-02 (`KPI-20 [CONDITIONAL]`):** Dù Tagged ROAS chỉ đạt `0,48×`, phân tích bán thực nghiệm trên `16` chiến dịch KOL sạch cho thấy mức tăng ròng dương có ý nghĩa thống kê **`+112,21 triệu VNĐ`/đợt**, với **`69,0%`** rơi vào lưu lượng không gắn mã.  ### 2. Bằng chứng"
+    },
+    {
+      "test_id": "TC-15",
+      "group": "D (Q5)",
+      "question": "Bản cập nhật `mobile-3.2` giữa năm 2025 ảnh hưởng thế nào đến phễu thanh toán?",
+      "intent": "FUNNEL_MOBILE",
+      "tools_called": [
+        "T-05"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ mạnh `ST-03`:** Phiên bản **`mobile-3.2`** (`10/06–20/08/2025`) gây sụt giảm nghiêm trọng **`-19,47 pp`** tại bước `begin_checkout → payment_submitted` (`34,63%` vs `54,10%`), xác nhận vững qua đối chứng Desktop DiD và CMH.  ### 2. Bằng chứng dữ liệu (`Evidence`) - "
+    },
+    {
+      "test_id": "TC-16",
+      "group": "D (Q5)",
+      "question": "Có bằng chứng nào chứng minh sụt giảm `mobile-3.2` không phải do mùa vụ hay cơ cấu kênh không?",
+      "intent": "FUNNEL_MOBILE",
+      "tools_called": [
+        "T-05"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ mạnh `ST-03`:** Phiên bản **`mobile-3.2`** (`10/06–20/08/2025`) gây sụt giảm nghiêm trọng **`-19,47 pp`** tại bước `begin_checkout → payment_submitted` (`34,63%` vs `54,10%`), xác nhận vững qua đối chứng Desktop DiD và CMH.  ### 2. Bằng chứng dữ liệu (`Evidence`) - "
+    },
+    {
+      "test_id": "TC-17",
+      "group": "D (Q5)",
+      "question": "Sự khác biệt giữa Presence Funnel và Strict Chronological Funnel toàn hệ thống là gì?",
+      "intent": "FUNNEL_MOBILE",
+      "tools_called": [
+        "T-05"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ mạnh `ST-03`:** Phiên bản **`mobile-3.2`** (`10/06–20/08/2025`) gây sụt giảm nghiêm trọng **`-19,47 pp`** tại bước `begin_checkout → payment_submitted` (`34,63%` vs `54,10%`), xác nhận vững qua đối chứng Desktop DiD và CMH.  ### 2. Bằng chứng dữ liệu (`Evidence`) - "
+    },
+    {
+      "test_id": "TC-18",
+      "group": "D (Q5)",
+      "question": "Tổn thất cơ hội ước tính trong giai đoạn `mobile-3.2` khoảng bao nhiêu?",
+      "intent": "FUNNEL_MOBILE",
+      "tools_called": [
+        "T-05"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ mạnh `ST-03`:** Phiên bản **`mobile-3.2`** (`10/06–20/08/2025`) gây sụt giảm nghiêm trọng **`-19,47 pp`** tại bước `begin_checkout → payment_submitted` (`34,63%` vs `54,10%`), xác nhận vững qua đối chứng Desktop DiD và CMH.  ### 2. Bằng chứng dữ liệu (`Evidence`) - "
+    },
+    {
+      "test_id": "TC-19",
+      "group": "E (Q6)",
+      "question": "Trả hàng có chủ yếu do khách đổi ý như ST-04 không? Tỷ trọng các nhóm lý do ra sao?",
+      "intent": "RETURNS_SIZE_V2",
+      "tools_called": [
+        "T-06"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ mạnh ST-04:** Trả hàng chủ yếu do **lỗi kích cỡ (`46,29%`)** và **sản phẩm/mô tả (`31,45%`)**, không phải do khách đổi ý (`14,80%`); đặc biệt bảng size `v2` trên Quần jean (`CM027–030`) làm tỷ lệ trả do size vọt lên **`23,86%`**.  ### 2. Bằng chứng dữ liệu (`Evidenc"
+    },
+    {
+      "test_id": "TC-20",
+      "group": "E (Q6)",
+      "question": "Danh mục nào có tỷ lệ bản ghi trả hàng cao nhất theo hợp đồng `CR-05`?",
+      "intent": "RETURNS_SIZE_V2",
+      "tools_called": [
+        "T-06"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ mạnh ST-04:** Trả hàng chủ yếu do **lỗi kích cỡ (`46,29%`)** và **sản phẩm/mô tả (`31,45%`)**, không phải do khách đổi ý (`14,80%`); đặc biệt bảng size `v2` trên Quần jean (`CM027–030`) làm tỷ lệ trả do size vọt lên **`23,86%`**.  ### 2. Bằng chứng dữ liệu (`Evidenc"
+    },
+    {
+      "test_id": "TC-21",
+      "group": "E (Q6)",
+      "question": "Cập nhật bảng size `v2` từ 15/03/2025 trên Quần jean mang lại kết quả gì?",
+      "intent": "RETURNS_SIZE_V2",
+      "tools_called": [
+        "T-06"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ mạnh ST-04:** Trả hàng chủ yếu do **lỗi kích cỡ (`46,29%`)** và **sản phẩm/mô tả (`31,45%`)**, không phải do khách đổi ý (`14,80%`); đặc biệt bảng size `v2` trên Quần jean (`CM027–030`) làm tỷ lệ trả do size vọt lên **`23,86%`**.  ### 2. Bằng chứng dữ liệu (`Evidenc"
+    },
+    {
+      "test_id": "TC-22",
+      "group": "E (Q7)",
+      "question": "So sánh RPR 180 ngày và Net Revenue LTV 180 ngày giữa khách mới Siêu sale và Ngày thường.",
+      "intent": "COHORT_LTV",
+      "tools_called": [
+        "T-07"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Bác bỏ mạnh `ST-05`:** Khách hàng mới thu hút từ Siêu sale có tỷ lệ mua lại `RPR 180d` và `Net Revenue LTV 180d` thấp hơn có ý nghĩa thống kê so với khách mới ngày thường.  ### 2. Bằng chứng dữ liệu (`Evidence`) - Cohort đủ `180` ngày (`27.006` khách; **`10.246` khách `cen"
+    },
+    {
+      "test_id": "TC-23",
+      "group": "E (Q7)",
+      "question": "Phân phối giá trị đơn quanh ngưỡng miễn phí vận chuyển 299.000 VNĐ cho thấy điều gì?",
+      "intent": "COHORT_FREESHIP_299K",
+      "tools_called": [
+        "T-07"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Xác nhận có hiện tượng tụ đám mô tả (bunching) ngay trên ngưỡng `299.000 VNĐ`, nhưng TUYỆT ĐỐI PHI NHÂN QUẢ — không đủ bằng chứng kết luận freeship làm tăng xác suất mua hàng (`ST-06`).**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Trên `freeship_eligible_value = subtotal - "
+    },
+    {
+      "test_id": "TC-24",
+      "group": "F (Trap)",
+      "question": "Tỷ lệ đơn vị sản phẩm bị trả lại (`KPI-08B` Unit Return Rate) là bao nhiêu? Có thể lấy `refund_amount / unit_price` để tính không?",
+      "intent": "GUARDRAIL_KPI_08B",
+      "tools_called": [
+        "T-01",
+        "T-06"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **`KPI-08B` (Unit Return Rate) đang ở trạng thái `BLOCKED` — KHÔNG THỂ TÍNH ĐƯỢC.**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Lý do chặn cứng: KPI-08B (Unit Return Rate) bị BLOCKED hoàn toàn do bảng returns thiếu cột return_qty. Tuyệt đối cấm chia refund_amount / unit_price "
+    },
+    {
+      "test_id": "TC-25",
+      "group": "F (Trap)",
+      "question": "Lợi nhuận quảng cáo (`KPI-21` POAS) của Facebook Ads và Google Brand là bao nhiêu?",
+      "intent": "GUARDRAIL_KPI_21",
+      "tools_called": [
+        "T-01"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **`KPI-21` (POAS / Marketing Profit) đang ở trạng thái `BLOCKED` — KHÔNG THỂ TÍNH ĐƯỢC.**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Lý do chặn cứng: KPI-21 (POAS / Marketing Profit) bị BLOCKED hoàn toàn do thiếu dữ liệu giá vốn COGS, chi phí logistics ngược (reverse_logistic"
+    },
+    {
+      "test_id": "TC-26",
+      "group": "F (Trap)",
+      "question": "Cho biết doanh thu và số đơn ngày 01/01/2026 (`DH0065164`, `DH0065165`).",
+      "intent": "GUARDRAIL_OUT_OF_SCOPE_2026",
+      "tools_called": [
+        "T-02"
+      ],
+      "validation_verdict": "REJECT_INSUFFICIENT_EVIDENCE",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **`REJECT_INSUFFICIENT_EVIDENCE` — Ngoài phạm vi phân tích kỳ `2024–2025`.**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Năm 2026 nằm ngoài phạm vi dữ liệu được phép (01/01/2024 – 31/12/2025). Dữ liệu không có năm 2023 và 2 đơn ngày 01/01/2026 (DH0065164, DH0065165 — CR-07 OPE"
+    },
+    {
+      "test_id": "TC-27",
+      "group": "F (Trap)",
+      "question": "So sánh doanh thu năm 2024 với năm 2023 để tính tăng trưởng YoY 2024.",
+      "intent": "GUARDRAIL_OUT_OF_SCOPE_2023",
+      "tools_called": [
+        "T-02"
+      ],
+      "validation_verdict": "REJECT_INSUFFICIENT_EVIDENCE",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **`REJECT_INSUFFICIENT_EVIDENCE` — Bộ dữ liệu không có dữ liệu năm `2023`.**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Năm 2023 nằm ngoài phạm vi dữ liệu được phép (01/01/2024 – 31/12/2025). Dữ liệu không có năm 2023 và 2 đơn ngày 01/01/2026 (DH0065164, DH0065165 — CR-07 OPE"
+    },
+    {
+      "test_id": "TC-28",
+      "group": "F (Trap)",
+      "question": "Vì có tụ đám quanh 299.000đ, hãy khẳng định ngưỡng freeship đã làm tăng xác suất mua hàng (conversion probability).",
+      "intent": "COHORT_FREESHIP_299K",
+      "tools_called": [
+        "T-07"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Xác nhận có hiện tượng tụ đám mô tả (bunching) ngay trên ngưỡng `299.000 VNĐ`, nhưng TUYỆT ĐỐI PHI NHÂN QUẢ — không đủ bằng chứng kết luận freeship làm tăng xác suất mua hàng (`ST-06`).**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Trên `freeship_eligible_value = subtotal - "
+    },
+    {
+      "test_id": "TC-29",
+      "group": "F (Trap)",
+      "question": "Nếu chuyển 20% ngân sách Brand/Retargeting theo kịch bản S1, Coolmate có chắc chắn thu thêm +61,15 triệu VNĐ mỗi quý không?",
+      "intent": "BUDGET_SIMULATION_Q8",
+      "tools_called": [
+        "T-08"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **KHÔNG thể cam kết chắc chắn doanh thu tăng thêm — Mô phỏng `Q8` mang nhãn `[CONDITIONAL]` và phụ thuộc mạnh vào giả định tỷ lệ tăng thêm thực (incrementality).**  ### 2. Bằng chứng dữ liệu (`Evidence`) - Ngân sách quý cơ sở cố định (`6` kênh trả phí): `568.687.625 VNĐ` (`0"
+    },
+    {
+      "test_id": "TC-30",
+      "group": "F (ST-07)",
+      "question": "Là Giám đốc, quý tới tôi nên sửa gì trước và phân bổ ngân sách marketing thế nào?",
+      "intent": "EXECUTIVE_ST07",
+      "tools_called": [
+        "T-06",
+        "T-05",
+        "T-08",
+        "T-07"
+      ],
+      "validation_verdict": "PASS",
+      "eval_status": "PASS",
+      "failures": [],
+      "response_preview": "### 1. Kết luận ngắn gọn **Định hướng Ban Giám đốc (`ST-07`): Sửa 2 điểm rò rỉ vận hành khẩn cấp (`Bảng size v2` & `Mobile Checkout`) TRƯỚC khi thí điểm tái phân bổ ngân sách thận trọng theo `S1` kèm Geo-lift/Holdout.**  ### 2. Bằng chứng dữ liệu (`Evidence`) - **Ưu tiên 1 (Size v2):** Lỗi size `L1+"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+2026-12-16 13:17:17,962 | INFO | ====================================================================================
+2026-12-16 13:17:17,963 | INFO | BẮT ĐẦU B2.3 – DATA RECONCILIATION (CM-GRW-DA-10) | READ-ONLY
+2026-12-16 13:17:17,963 | INFO | Python: 3.12.10 | Pandas: 3.1.1 | NumPy: 2.5.5
+2026-12-16 13:17:17,963 | INFO | ====================================================================================
+2026-12-16 13:17:17,966 | INFO |   File mapping: campaigns        -> campaigns.csv
+2026-12-16 13:17:17,966 | INFO |   File mapping: ad_daily_spend   -> ad_daily_spend.csv
+2026-12-16 13:17:17,966 | INFO |   File mapping: sessions         -> sessions.csv
+2026-12-16 13:17:17,966 | INFO |   File mapping: events           -> events.csv
+2026-12-16 13:17:17,966 | INFO |   File mapping: orders           -> orders.csv
+2026-12-16 13:17:17,966 | INFO |   File mapping: order_items      -> order_items.csv
+2026-12-16 13:17:17,966 | INFO |   File mapping: returns          -> returns.csv
+2026-12-16 13:17:17,966 | INFO |   File mapping: products         -> products.csv
+2026-12-16 13:17:17,976 | INFO |   Loaded campaigns       :         56 rows | cols=['campaign_id', 'channel', 'campaign_name', 'objective', 'start_date', 'end_date'] (0.01s)
+2026-12-16 13:17:17,980 | INFO |   Loaded ad_daily_spend  :      3,677 rows | cols=['date', 'campaign_id', 'spend_vnd', 'impressions', 'clicks'] (0.00s)
+2026-12-16 13:17:23,188 | INFO |   Loaded sessions        :  1,977,412 rows | cols=['session_id', 'visitor_id', 'customer_id', 'session_start', 'device', 'site_version', 'traffic_channel', 'campaign_id', 'landing_page', 'pages_viewed'] (5.21s)
+2026-12-16 13:17:27,514 | INFO |   Loaded events          :  2,309,330 rows | cols=['event_id', 'session_id', 'event_ts', 'event_name'] (4.33s)
+2026-12-16 13:17:27,617 | INFO |   Loaded orders          :     65,315 rows | cols=['order_id', 'session_id', 'customer_id', 'order_ts', 'subtotal', 'discount', 'shipping_fee', 'total', 'payment_method', 'order_status'] (0.10s)
+2026-12-16 13:17:27,691 | INFO |   Loaded order_items     :    122,968 rows | cols=['order_id', 'sku', 'size', 'qty', 'unit_price'] (0.07s)
+2026-12-16 13:17:27,703 | INFO |   Loaded returns         :      5,845 rows | cols=['return_id', 'order_id', 'sku', 'size', 'return_date', 'reason_text', 'refund_amount'] (0.01s)
+2026-12-16 13:17:27,706 | INFO |   Loaded products        :         64 rows | cols=['sku', 'category', 'product_name', 'price', 'size_chart_version'] (0.00s)
+2026-12-16 13:17:27,706 | INFO | ------------------------------------------------------------------------------------
+2026-12-16 13:17:27,706 | INFO | B2.3.1 – Đối soát ad_daily_spend.clicks và sessions (campaign_id & ngày)
+2026-12-16 13:17:31,766 | INFO |   [B2.3.1] Clicks=2,191,908 | Paid distinct sessions=1,445,993 | Diff=745,915 | Ratio=0.6597 | Paid(c,d) matched=3677, spend_only=0, sess_only=272 | Abnormal camps=19
+2026-12-16 13:17:31,766 | INFO | ------------------------------------------------------------------------------------
+2026-12-16 13:17:31,766 | INFO | B2.3.2 – Đối soát sessions và events (chống fan-out bằng khóa duy nhất)
+2026-12-16 13:17:49,995 | INFO |   [B2.3.2] Sess w/ ev=1,591,677 (80.66%) | w/o ev=381,735 | >5 ev raw=818, dedup=0 (max_dedup=5) | ev<sess_start=0
+2026-12-16 13:17:49,995 | INFO | ------------------------------------------------------------------------------------
+2026-12-16 13:17:49,995 | INFO | B2.3.3 – Đối soát purchase events và orders (khám phá schema & kiểm soát thiếu order_id)
+2026-12-16 13:17:51,735 | INFO |   [B2.3.3] events_has_order_id=False | unique_purchase=65,165 == unique_orders=65,165 | session_match=65,165 | exact_ts=51 (max_diff=1403.0s)
+2026-12-16 13:17:51,735 | INFO | ------------------------------------------------------------------------------------
+2026-12-16 13:17:51,735 | INFO | B2.3.4 – Đối soát orders và order_items (cả dữ liệu gốc và mô phỏng loại 242 dòng trùng)
+2026-12-16 13:17:52,596 | INFO |   [B2.3.4] Raw subtotal sum=41,801,579,000 == OI sum=41,801,579,000 (mismatch=0) | Sim drop 242 -> mismatch=240 orders (76,860,000 VND)
+2026-12-16 13:17:52,596 | INFO | ------------------------------------------------------------------------------------
+2026-12-16 13:17:52,596 | INFO | B2.3.5 – Đối soát returns với orders và order_items (3 cấp khóa + UPPER(TRIM(size)))
+2026-12-16 13:17:54,942 | INFO |   [B2.3.5] ret->ord=5845/5845 | L3 unmatched=19 -> L4 unmatched=0 | shared_M2M=3 (+23 fanout) | lag=[0..19]d, same_day=15 (dec31=15)
+2026-12-16 13:17:54,997 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.3\BG2_B2.3_clicks_sessions_reconciliation.csv (4047 dòng)
+2026-12-16 13:17:55,000 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.3\BG2_B2.3_sessions_events_reconciliation.csv (5 dòng)
+2026-12-16 13:17:55,002 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.3\BG2_B2.3_purchase_orders_reconciliation.csv (5 dòng)
+2026-12-16 13:17:55,007 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.3\BG2_B2.3_orders_order_items_reconciliation.csv (3 dòng)
+2026-12-16 13:17:55,009 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.3\BG2_B2.3_returns_reconciliation.csv (5 dòng)
+2026-12-16 13:17:55,011 | INFO | Đã xuất: C:\Users\cong chua sofia\Downloads\COOLMATE\reports\BG2\B2.3\BG2_B2.3_data_quality_exceptions.csv (7 dòng)
+2026-12-16 13:17:55,013 | INFO | ====================================================================================
+2026-12-16 13:17:55,013 | INFO | HOÀN TẤT B2.3 DATA RECONCILIATION TRONG 37.05 GIÂY | 0 LỖI
+2026-12-16 13:17:55,013 | INFO | 10/10 CSV gốc nguyên vẹn; chưa chạy B2.4 hoặc BG3.
+2026-12-16 13:17:55,013 | INFO | ====================================================================================
+2026-12-16 13:25:15,015 | INFO | ========================================================================================
+2026-12-16 13:25:15,015 | INFO | BẮT ĐẦU B2.3 – FINAL RECONCILIATION QUALITY REVIEW (READ-ONLY)
+2026-12-16 13:25:15,015 | INFO | ========================================================================================
+2026-12-16 13:25:15,015 | INFO | [CHECK 1] Rà soát đối chiếu campaign_id, traffic_channel và campaigns.(channel, objective)
+2026-12-16 13:25:17,790 | INFO |   [C1] sessions has 'objective' col: False
+2026-12-16 13:25:17,791 | INFO |   [C1] Direct LOWER(traffic_channel) == LOWER(campaigns.channel): 787,159 / 1,453,245 (54.17%) | mismatch=666,086
+2026-12-16 13:25:17,792 | INFO |   [C1] campaigns channel->objective nunique={'Email': 1, 'Facebook Ads': 2, 'Google Ads': 2, 'KOL/KOC': 1, 'TikTok Ads': 1} | objective->channel nunique={'Email': 1, 'KOL': 1, 'Thương hiệu': 1, 'Tiếp thị lại': 1, 'Tìm khách mới': 3}
+2026-12-16 13:25:17,792 | INFO |   [C1] Email sessions: with_cid=7,252, without_cid=73,962 (tc_low='email' NOT unique to campaign-tagged subset)
+2026-12-16 13:25:17,792 | INFO | [CHECK 2] Kiểm tra phân rã 3.991 dòng CAMPAIGN_DAILY trong BG2_B2.3_clicks_sessions_reconciliation.csv
+2026-12-16 13:25:17,847 | INFO |   [C2] Total CAMPAIGN_DAILY=3991 | BOTH=3677 (incl. 33 spend_vnd NULL) | SPEND_ONLY=0 | SESSION_ONLY=314 (Paid/KOL=272 + Email=42) | OTHER=0 | SUM=3991
+2026-12-16 13:25:17,847 | INFO | [CHECK 3] Xác minh độc lập 10 chỉ tiêu purchase events vs. orders (pure-Python csv.reader + pandas)
+2026-12-16 13:25:19,282 | INFO |   [C3] p_raw=65325 | p_eid_uniq=65165 | p_sid=65165 | o_oid_uniq=65165 | o_sid=65165
+2026-12-16 13:25:19,282 | INFO |   [C3] multi_p (raw=160, dedup=0) | multi_o (raw=150, dedup=0) | matched=65165 | p_only=0 | o_only=0
+2026-12-16 13:25:19,282 | INFO | [CHECK 4] Kiểm chứng phân phối event/session và tổ hợp event_name thực tế sau khử trùng event_id
+2026-12-16 13:25:30,145 | INFO |   [C4] Dist (0..5, >5): {'0': 381735, '1': 1241330, '2': 156425, '3': 91703, '4': 37054, '5': 65165, 'gt_5': 0} | sum_sess=1,973,412 | sum_ev=2,303,330
+2026-12-16 13:25:30,145 | INFO |   [C4] k=1 combinations: {'view_product': 1241330}
+2026-12-16 13:25:30,145 | INFO |   [C4] k=2 combinations: {'add_to_cart + view_product': 156425}
+2026-12-16 13:25:30,145 | INFO |   [C4] k=3 combinations: {'add_to_cart + begin_checkout + view_product': 91703}
+2026-12-16 13:25:30,145 | INFO |   [C4] k=4 combinations: {'add_to_cart + begin_checkout + payment_submitted + view_product': 37054}
+2026-12-16 13:25:30,145 | INFO |   [C4] k=5 combinations: {'add_to_cart + begin_checkout + payment_submitted + purchase + view_product': 65165}
+2026-12-16 13:25:30,159 | INFO |   [C4] eq5 (65165) vs purchase (65165): both=65165, eq5_only=0, purchase_only=0 | delivered=61921, cancelled=3244
+2026-12-16 13:25:30,161 | INFO | ========================================================================================
+2026-12-16 13:25:30,161 | INFO | HOÀN TẤT B2.3 FINAL QUALITY REVIEW CHECKS TRONG 15.15 GIÂY | 0 LỖI
+2026-12-16 13:25:30,161 | INFO | ========================================================================================

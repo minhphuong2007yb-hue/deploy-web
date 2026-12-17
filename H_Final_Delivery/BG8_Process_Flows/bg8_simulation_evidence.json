@@ -1,0 +1,204 @@
+{
+  "mermaid_validation": {
+    "diagram_count": 4,
+    "diagrams": [
+      {
+        "diagram_index": 1,
+        "header": "flowchart TD",
+        "line_count": 26,
+        "html_tags_found": 0,
+        "quotes_balanced": true,
+        "status": "PASS"
+      },
+      {
+        "diagram_index": 2,
+        "header": "flowchart TD",
+        "line_count": 24,
+        "html_tags_found": 0,
+        "quotes_balanced": true,
+        "status": "PASS"
+      },
+      {
+        "diagram_index": 3,
+        "header": "flowchart TD",
+        "line_count": 18,
+        "html_tags_found": 0,
+        "quotes_balanced": true,
+        "status": "PASS"
+      },
+      {
+        "diagram_index": 4,
+        "header": "flowchart TD",
+        "line_count": 29,
+        "html_tags_found": 0,
+        "quotes_balanced": true,
+        "status": "PASS"
+      }
+    ],
+    "status": "PASS"
+  },
+  "simulations": {
+    "SIM-01": {
+      "scenario_id": "SIM-01",
+      "type": "NORMAL_HAPPY_PATH",
+      "flows_exercised": [
+        "PF-01",
+        "PF-02",
+        "PF-03"
+      ],
+      "pf01_order_record": {
+        "order_id": "DH0000001",
+        "session_id": "SS00000012",
+        "customer_id": "KH000011",
+        "order_ts": "2024-01-01 00:50:32",
+        "order_status": "Đã giao",
+        "subtotal_vnd": 1572000.0,
+        "total_raw_vnd": 1572000.0,
+        "total_validated_vnd": 1572000.0,
+        "is_total_10x_anomaly": false
+      },
+      "pf01_aggregate_totals": {
+        "phase3_orders_rows": 65165,
+        "in_scope_2024_2025_delivered_orders": 61919,
+        "in_scope_2024_2025_net_revenue_vnd": 36593494000.0
+      },
+      "pf02_clean_return_record": {
+        "return_id": "TH000001",
+        "order_id": "DH0000006",
+        "sku": "CM044",
+        "size_normalized": "L",
+        "reason_text": "Chất vải không giống mô tả.",
+        "refund_amount_vnd": 541000.0,
+        "is_cr05_multivalued_key": false,
+        "predicted_label": "L3_NOT_AS_DESCRIBED",
+        "v1_control_post_rate_proxy_pct": 1.15
+      },
+      "pf03_agent_query": {
+        "intent": "BUSINESS_PERFORMANCE",
+        "tools_called": [
+          "T-02"
+        ],
+        "validation_verdict": "PASS",
+        "validation_errors": []
+      }
+    },
+    "SIM-02": {
+      "scenario_id": "SIM-02",
+      "type": "EXCEPTION_DATA_AND_RETURN_ESCALATION",
+      "flows_exercised": [
+        "PF-01",
+        "PF-02"
+      ],
+      "exceptions_detected_and_handled": {
+        "qt03_exact_dup_sample": {
+          "total_qt03_rows": 150,
+          "sample_order_id": "DH0052061",
+          "sample_source_row_id": 65166
+        },
+        "qt04_qty_conflict_rows": 661,
+        "qt06_10x_anomaly_sample": {
+          "total_qt06_rows": 145,
+          "order_id": "DH0000033",
+          "source_row_id": 33,
+          "subtotal_vnd": 459000.0,
+          "raw_total_vnd": 4590000.0,
+          "total_validated_vnd": 459000.0
+        },
+        "cr07_out_of_period_2026_orders": [
+          {
+            "order_id": "DH0065164",
+            "order_ts": "2026-01-01 00:01:08",
+            "order_status": "Đã giao",
+            "total_validated": "342000.0"
+          },
+          {
+            "order_id": "DH0065165",
+            "order_ts": "2026-01-01 00:02:44",
+            "order_status": "Đã giao",
+            "total_validated": "280000.0"
+          }
+        ],
+        "cr05_multivalued_return_sample": {
+          "qt05_mirror_rows": 63,
+          "flagged_returns_rows": 23,
+          "return_id": "TH000177",
+          "order_id": "DH0002057",
+          "sku": "CM039",
+          "size_normalized": "XL",
+          "refund_amount_vnd": 93000.0,
+          "preagg_join_rows_before_after": [
+            5842,
+            5842
+          ],
+          "fanout_rows": 0
+        },
+        "pf02_size_v2_escalation": {
+          "sample_return_id": "TH002455",
+          "sample_order_id": "DH0031101",
+          "sample_sku": "CM027",
+          "sample_return_date": "2025-03-20",
+          "sample_reason_text": "Size chật quá, bảng size không đúng.",
+          "sample_predicted_label": "L1_SIZE_SMALL",
+          "v2_pre_rate_proxy_pct": 1.63,
+          "v2_post_rate_proxy_pct": 23.86,
+          "v2_post_counts": "540/2263",
+          "kpi_08b_status": "BLOCKED (MISSING return_qty)"
+        }
+      }
+    },
+    "SIM-03": {
+      "scenario_id": "SIM-03",
+      "type": "EXCEPTION_FUNNEL_INCIDENT_AND_AGENT_GUARDRAILS",
+      "flows_exercised": [
+        "PF-04",
+        "PF-03"
+      ],
+      "pf04_mobile_32_incident": {
+        "window_dates": [
+          "2025-06-10",
+          "2025-08-20"
+        ],
+        "m32_sessions": 146219,
+        "m31_checkout_to_payment_pct": 54.1,
+        "m32_checkout_to_payment_pct": 34.63,
+        "m33_recovery_checkout_to_payment_pct": 55.35,
+        "diff_m32_vs_m31_pp": -19.47,
+        "z_stat": -42.56,
+        "did_vs_desktop_pp": -1.3221
+      },
+      "pf03_guardrail_checks": {
+        "kpi21_trap": {
+          "intent": "GUARDRAIL_KPI_21",
+          "tools": [
+            "T-01"
+          ],
+          "verdict": "PASS"
+        },
+        "cr07_2026_trap": {
+          "intent": "GUARDRAIL_OUT_OF_SCOPE_2026",
+          "tools": [
+            "T-02"
+          ],
+          "verdict": "REJECT_INSUFFICIENT_EVIDENCE"
+        },
+        "q8_noncommitment_trap": {
+          "intent": "BUDGET_SIMULATION_Q8",
+          "tools": [
+            "T-08"
+          ],
+          "verdict": "PASS"
+        }
+      }
+    }
+  },
+  "locked_baselines_verified": {
+    "BG1_B1_B24": 41,
+    "BG3_Phase3": 13,
+    "BG4": 22,
+    "BG5": 20,
+    "BG6": 10,
+    "BG7": 13,
+    "total": 119
+  },
+  "overall_status": "PASS"
+}

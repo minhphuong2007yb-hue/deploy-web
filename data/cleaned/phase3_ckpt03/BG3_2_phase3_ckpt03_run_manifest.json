@@ -1,0 +1,179 @@
+{
+  "run_id": "BG3_2_P3_CKPT03_20261216_154406",
+  "timestamp_utc7": "2026-12-16 15:44:06",
+  "hitl_authorization": "LOG-29 (USER - HITL CONDITIONAL APPROVAL CKPT-03: OPT-4A, OPT-5A, OPT-6A | 2026-12-16 15:41 UTC+7)",
+  "approved_options": {
+    "CR-04": "OPT-4A",
+    "CR-05": "OPT-5A",
+    "CR-06": "OPT-6A"
+  },
+  "rules_executed": [
+    "CR-04",
+    "CR-05",
+    "CR-06"
+  ],
+  "rules_not_executed": [
+    "CR-07",
+    "CR-15",
+    "CR-16",
+    "CR-17",
+    "CR-18",
+    "CR-19",
+    "CR-20",
+    "CR-21",
+    "CR-22"
+  ],
+  "source_phase2_run_id": "BG3_2_P2_CKPT02_20261216_152629",
+  "modified_tables": {
+    "order_items": {
+      "rows_before": 122968,
+      "rows_after": 122968,
+      "added_cols": [
+        "order_item_surrogate_id",
+        "is_oi_dup_key_review",
+        "oi_dup_subtype",
+        "is_cr05_multivalued_key"
+      ],
+      "output_file": "data/cleaned/phase3_ckpt03/order_items.parquet",
+      "output_bytes": 2372179,
+      "output_sha256": "6ec0191a26a8719df3c0a00f1698fe57622e2272bc2632d2668d7810b518c059"
+    },
+    "orders": {
+      "rows_before": 65165,
+      "rows_after": 65165,
+      "added_cols": [
+        "total_validated",
+        "is_total_10x_anomaly",
+        "total_validation_note"
+      ],
+      "total_validated_disclaimer": "COMPUTED_FORMULA_VALUE_ONLY (subtotal - discount + shipping_fee); NOT verified cash settlement from payment gateway/COD.",
+      "output_file": "data/cleaned/phase3_ckpt03/orders.parquet",
+      "output_bytes": 2690507,
+      "output_sha256": "8d38f3098cd92bb1ce3161241fedc858a1f1b6a04f7b603c36173a13197a13fd"
+    },
+    "returns": {
+      "rows_before": 5845,
+      "rows_after": 5845,
+      "added_cols": [
+        "size_normalized",
+        "is_cr05_multivalued_key"
+      ],
+      "output_file": "data/cleaned/phase3_ckpt03/returns.parquet",
+      "output_bytes": 145298,
+      "output_sha256": "fb36b92c040d7093f1a64f21ba2aa7371c29bc29b7c05808180cf572e48be908"
+    }
+  },
+  "preagg_contract_tables": {
+    "order_items_preagg_by_sku_size": {
+      "rows": 122637,
+      "grain": "(order_id, sku, size_normalized)",
+      "total_qty": 140425,
+      "total_gross_amount_vnd": 41801579000.0,
+      "output_file": "data/cleaned/phase3_ckpt03/order_items_preagg_by_sku_size.parquet",
+      "output_sha256": "64a4004396c433f099f978891222d4e1fdd215a2e62213c37fb838022f93a491"
+    },
+    "returns_preagg_by_sku_size": {
+      "rows": 5842,
+      "grain": "(order_id, sku, size_normalized)",
+      "total_return_records": 5845,
+      "total_refund_amount_vnd": 1835367000.0,
+      "output_file": "data/cleaned/phase3_ckpt03/returns_preagg_by_sku_size.parquet",
+      "output_sha256": "a9cf3acd84bfd8c88858341c0bfe6379ff7d75a4d0f77bc3713ed8d438d550fe"
+    }
+  },
+  "passthrough_tables": {
+    "campaigns": {
+      "rows": 56,
+      "identical_to_phase2_sha256": true,
+      "output_file": "data/cleaned/phase3_ckpt03/campaigns.parquet",
+      "output_bytes": 7388,
+      "output_sha256": "e2443decef35514051854a511dad31f37f7b2996531b26607b6faf4131987aaf"
+    },
+    "ad_daily_spend": {
+      "rows": 3677,
+      "identical_to_phase2_sha256": true,
+      "output_file": "data/cleaned/phase3_ckpt03/ad_daily_spend.parquet",
+      "output_bytes": 75700,
+      "output_sha256": "554c075b62d1d500d26779468b59ba4ef03915c6f00d21acf7093cd894ed9fb5"
+    },
+    "sessions": {
+      "rows": 1973412,
+      "identical_to_phase2_sha256": true,
+      "output_file": "data/cleaned/phase3_ckpt03/sessions.parquet",
+      "output_bytes": 57088141,
+      "output_sha256": "861ca8b02326d7a25002d70f05927654e26db20bd9de7a55a47d93de53f21c64"
+    },
+    "events": {
+      "rows": 2303330,
+      "identical_to_phase2_sha256": true,
+      "output_file": "data/cleaned/phase3_ckpt03/events.parquet",
+      "output_bytes": 43827318,
+      "output_sha256": "506ce1a4a390f821a6664acad3d05804cb387006b98303fc7c3e7fb4b655831e"
+    },
+    "products": {
+      "rows": 64,
+      "identical_to_phase2_sha256": true,
+      "output_file": "data/cleaned/phase3_ckpt03/products.parquet",
+      "output_bytes": 6706,
+      "output_sha256": "d6c91223a00a7e8eae7dbde5699448a69f08cdb79cc67381f5112a225a39ae5a"
+    },
+    "customers": {
+      "rows": 38369,
+      "identical_to_phase2_sha256": true,
+      "output_file": "data/cleaned/phase3_ckpt03/customers.parquet",
+      "output_bytes": 579749,
+      "output_sha256": "6cea9af84041ec20fff395ec6533e22c53e283826fb5c0b0bee7d926cf52ba15"
+    },
+    "product_reviews": {
+      "rows": 11610,
+      "identical_to_phase2_sha256": true,
+      "output_file": "data/cleaned/phase3_ckpt03/product_reviews.parquet",
+      "output_bytes": 252328,
+      "output_sha256": "f72215fe5c221874c8abf100c5c005b7a3c52936a047d42c6afd3437dfc89cf3"
+    },
+    "vn_calendar_2024_2025": {
+      "rows": 731,
+      "identical_to_phase2_sha256": true,
+      "output_file": "data/cleaned/phase3_ckpt03/vn_calendar_2024_2025.parquet",
+      "output_bytes": 24338,
+      "output_sha256": "95756d805cc4c37ce35e08ed28f1292beb519076340df27bafa55633bb565853"
+    }
+  },
+  "quarantine_mirrors": {
+    "QT-04": {
+      "rule_id": "CR-04",
+      "source_table": "order_items",
+      "mode": "FLAG_AND_MIRROR_NO_DELETE",
+      "mirrored_rows": 661,
+      "deleted_from_main_rows": 0,
+      "parquet_file": "data/quarantine/QT04_order_items_dup_and_qty_conflicts.parquet",
+      "parquet_sha256": "d6b06c9833934b8543adf259e4ddeb9d587e196a247d913f9caea0002fe7e003",
+      "csv_file": "data/quarantine/QT04_order_items_dup_and_qty_conflicts.csv",
+      "csv_sha256": "46dbf30c8c474829c18e1bc6d701b919e069e66ad0c318499d8ee6f0dc80ab54"
+    },
+    "QT-05": {
+      "rule_id": "CR-05",
+      "source_table": "order_items,returns",
+      "mode": "FLAG_AND_MIRROR_NO_DELETE",
+      "mirrored_rows": 63,
+      "deleted_from_main_rows": 0,
+      "parquet_file": "data/quarantine/QT05_returns_order_items_m2n_keys.parquet",
+      "parquet_sha256": "c55781a4b043f88425af710379ac5d9d01293df9446d4c76fb2540b492b04b9c",
+      "csv_file": "data/quarantine/QT05_returns_order_items_m2n_keys.csv",
+      "csv_sha256": "f8ccdfa6524629a6b4b7b91a333c1629a430508a60414e3d6fff34bddd6ed4fa"
+    },
+    "QT-06": {
+      "rule_id": "CR-06",
+      "source_table": "orders",
+      "mode": "FLAG_AND_MIRROR_NO_DELETE",
+      "mirrored_rows": 145,
+      "deleted_from_main_rows": 0,
+      "parquet_file": "data/quarantine/QT06_orders_total_10x_anomalies.parquet",
+      "parquet_sha256": "33e892623414559cba125c8f971dfd69c74ffd33a77ddefe8a1cfa6a2864bf18",
+      "csv_file": "data/quarantine/QT06_orders_total_10x_anomalies.csv",
+      "csv_sha256": "f6ea32f97c9f0b13b4a5c8af383f376ea5320be0ced600941b2c69a4d9e21fd6"
+    }
+  },
+  "quarantine_manifest_ckpt03_csv": "data/quarantine/BG3_quarantine_manifest_ckpt03.csv",
+  "quarantine_manifest_ckpt03_sha256": "0e376e22b552e4e7a91192642c53b09e2a5275b5971723f07292c4c8aa1986e9"
+}

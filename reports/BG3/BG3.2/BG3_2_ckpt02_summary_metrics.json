@@ -1,0 +1,153 @@
+{
+  "timestamp_utc7": "2026-12-16 15:21:03",
+  "source_phase1_run_id": "BG3_2_P0_P1_20261216_150808",
+  "tables": {
+    "sessions": {
+      "rule_id": "CR-01",
+      "quarantine_target_id": "QT-01",
+      "key_column": "session_id",
+      "total_rows_phase1": 1977412,
+      "distinct_keys": 1973412,
+      "duplicate_extra_rows": 4000,
+      "expected_extra_rows_bg2": 4000,
+      "matches_bg2_count": true,
+      "duplicate_groups": 4000,
+      "total_rows_in_dup_groups": 8000,
+      "group_size_distribution": {
+        "2": 4000
+      },
+      "exact_full_row_dup_groups": 4000,
+      "key_dup_raw_conflict_groups": 0,
+      "key_dup_derived_only_conflict_groups": 0,
+      "per_column_conflicts": {},
+      "hash_mismatch_count": 0,
+      "exact_extra_rows": 4000,
+      "conflict_extra_rows": 0,
+      "row_position_analysis": {
+        "distinct_head_boundary": 1973412,
+        "kept_rows_within_head_1_to_distinct": 4000,
+        "extra_rows_in_tail_gt_distinct": 4000,
+        "kept_max_source_row_id": 1973072,
+        "quarantine_min_source_row_id": 1973413,
+        "dup_min_source_row_id": 583,
+        "dup_max_source_row_id": 1977412,
+        "gap_min": 363,
+        "gap_median": 996180.0,
+        "gap_max": 1975597
+      },
+      "extra_rows_profile": {
+        "extra_by_device": {
+          "Mobile": 2891,
+          "Desktop": 1109
+        },
+        "extra_minute_precision_count": 491,
+        "extra_null_customer_id": 3485,
+        "extra_null_campaign_id": 1073
+      }
+    },
+    "events": {
+      "rule_id": "CR-02",
+      "quarantine_target_id": "QT-02",
+      "key_column": "event_id",
+      "total_rows_phase1": 2309330,
+      "distinct_keys": 2303330,
+      "duplicate_extra_rows": 6000,
+      "expected_extra_rows_bg2": 6000,
+      "matches_bg2_count": true,
+      "duplicate_groups": 6000,
+      "total_rows_in_dup_groups": 12000,
+      "group_size_distribution": {
+        "2": 6000
+      },
+      "exact_full_row_dup_groups": 6000,
+      "key_dup_raw_conflict_groups": 0,
+      "key_dup_derived_only_conflict_groups": 0,
+      "per_column_conflicts": {},
+      "hash_mismatch_count": 0,
+      "exact_extra_rows": 6000,
+      "conflict_extra_rows": 0,
+      "row_position_analysis": {
+        "distinct_head_boundary": 2303330,
+        "kept_rows_within_head_1_to_distinct": 6000,
+        "extra_rows_in_tail_gt_distinct": 6000,
+        "kept_max_source_row_id": 2303310,
+        "quarantine_min_source_row_id": 2303331,
+        "dup_min_source_row_id": 123,
+        "dup_max_source_row_id": 2309330,
+        "gap_min": 966,
+        "gap_median": 1158830.5,
+        "gap_max": 2307194
+      },
+      "extra_rows_profile": {
+        "extra_by_event_name": {
+          "view_product": 4168,
+          "add_to_cart": 894,
+          "begin_checkout": 523,
+          "payment_submitted": 255,
+          "purchase": 160
+        },
+        "extra_2026_01_01": 0
+      }
+    },
+    "orders": {
+      "rule_id": "CR-03",
+      "quarantine_target_id": "QT-03",
+      "key_column": "order_id",
+      "total_rows_phase1": 65315,
+      "distinct_keys": 65165,
+      "duplicate_extra_rows": 150,
+      "expected_extra_rows_bg2": 150,
+      "matches_bg2_count": true,
+      "duplicate_groups": 150,
+      "total_rows_in_dup_groups": 300,
+      "group_size_distribution": {
+        "2": 150
+      },
+      "exact_full_row_dup_groups": 150,
+      "key_dup_raw_conflict_groups": 0,
+      "key_dup_derived_only_conflict_groups": 0,
+      "per_column_conflicts": {},
+      "hash_mismatch_count": 0,
+      "exact_extra_rows": 150,
+      "conflict_extra_rows": 0,
+      "row_position_analysis": {
+        "distinct_head_boundary": 65165,
+        "kept_rows_within_head_1_to_distinct": 150,
+        "extra_rows_in_tail_gt_distinct": 150,
+        "kept_max_source_row_id": 64740,
+        "quarantine_min_source_row_id": 65166,
+        "dup_min_source_row_id": 74,
+        "dup_max_source_row_id": 65315,
+        "gap_min": 445,
+        "gap_median": 37187.0,
+        "gap_max": 65212
+      },
+      "extra_rows_profile": {
+        "extra_by_order_status": {
+          "Đã giao": 138,
+          "Hủy": 12
+        },
+        "extra_subtotal_sum_vnd": 89199000.0,
+        "extra_discount_sum_vnd": 3402000.0,
+        "extra_shipping_fee_sum_vnd": 950000.0,
+        "extra_total_raw_sum_vnd": 86747000.0,
+        "extra_10x_anomaly_count": 0,
+        "extra_2026_01_01": 0
+      }
+    }
+  },
+  "cross_table_impact": {
+    "REL_FK_04_events_on_dup_sessions_extra_rows": 4621,
+    "REL_FK_05_orders_on_dup_sessions_extra_rows": 126,
+    "REL_FK_05_shared_m2n_keys_sessions_orders": 0,
+    "REL_FK_07_order_items_on_dup_orders_extra_rows": 272,
+    "REL_FK_09_returns_on_dup_orders_extra_rows": 9
+  },
+  "totals": {
+    "total_duplicate_groups": 10150,
+    "total_rows_in_duplicate_groups": 20300,
+    "total_duplicate_extra_rows": 10150,
+    "total_exact_full_row_groups": 10150,
+    "total_conflict_groups": 0
+  }
+}

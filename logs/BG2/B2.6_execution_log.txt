@@ -1,0 +1,21 @@
+================================================================================
+BG2 - B2.6 INDEPENDENT VALIDATION EXECUTION LOG
+Timestamp: 2026-12-16 14:40:40
+Mode: Read-only metadata & CSV header-only inspection (0 large CSVs loaded to RAM)
+================================================================================
+[CHK-01] PASS: 10 raw tables, 64 raw header cols == 64 B1 profile cols (exact order & names)
+[CHK-02] PASS: DD rows=95 ({'RAW_SOURCE': 64, 'EXTERNAL_ENRICHMENT': 15, 'DERIVED_FIELD': 4, 'PROPOSED_NOT_YET_CREATED': 12}); raw_cov=64/64; cal_cov=19/19; proposed_exists_false=True; empty_cells=0
+[CHK-03] PASS: PK audit match=10/10 (issues=0); FK audit match=12/12 + REL-COMP-01 (issues=0)
+[CHK-04] PASS: All 21 registered relationships audited; 6 high-risk fan-out/M:N/aggregated links explicitly guarded (violations=0)
+[CHK-05] PASS: Raw vs Logical key strictly separated in DD & ERD; 4 invalid/unconfirmed raw tables carry NO false PK marker (issues=0)
+[CHK-06] PASS: Calendar=731 unique dates, BF US Ref=['2024-11-29', '2025-11-28'], 5 non-join B2.5 groups (['INT-03', 'INT-04', 'INT-07', 'INT-05', 'INT-06']) cleanly excluded (leaked=0)
+[CHK-07] PASS: Diagram 1: 11/11 entities, 83/83 real cols (0 proposed/fabricated), 21/21 registered edges; Diagram 2: 100% real subset (issues=0)
+[CHK-08] PASS: Mermaid blocks=2, syntax_errors=0, raw_10_immutable=10/10, b25_approved_sha256=4/4
+--------------------------------------------------------------------------------
+B2.6 ARTIFACT CHECKSUMS (SHA-256):
+  reports\BG2\B2.6\BG2_B2.6_erd.md | 21056 bytes | 5efcdb7d6f9f0433dc6b86542a126bfc10c9f630d2682bc7f5e7f93f0ee3c0a1
+  reports\BG2\B2.6\BG2_B2.6_data_dictionary.csv | 64216 bytes | 31b74ec73a7aba93ca7fb7972e6531cd5ae4f6655c76d69a1696c6697e583ba0
+  reports\BG2\B2.6\BG2_B2.6_relationship_register.csv | 13049 bytes | bddea8fa01d1bfddd0e42ac277dd400741f90f541297020d713f5cb83e71ae5b
+--------------------------------------------------------------------------------
+SUMMARY: 8/8 CHECKS PASSED | Elapsed: 0.01s | Exit Status: ALL_PASS
+================================================================================

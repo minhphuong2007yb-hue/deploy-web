@@ -1,0 +1,141 @@
+{
+  "audit_target": "BG9 Phase 1 & Phase 2 (D9-01, D9-02)",
+  "total_checks": 11,
+  "passed": 11,
+  "failed": 0,
+  "overall_status": "PASS",
+  "bg9_hashes": {
+    "H_Final_Delivery/BG9_executive_report_and_slides/BG9_executive_summary_report.md": {
+      "bytes": 43815,
+      "sha256": "85726286b83ba86c8b4ed9c0bc9dc283595d693a0149fbc35bec653dba35883a"
+    },
+    "H_Final_Delivery/BG9_executive_report_and_slides/BG9_executive_summary_report.docx": {
+      "bytes": 64631,
+      "sha256": "24b0ecd11656d4ca44574f52f57670ed52db41a0468f7d7f8f2f1972f253277b"
+    },
+    "H_Final_Delivery/BG9_executive_report_and_slides/bg9_export_report_docx.py": {
+      "bytes": 10164,
+      "sha256": "817f74c7f4628abdc15aa7fee69bf95f32a542acd3848c83422608c3d1c0b089"
+    },
+    "H_Final_Delivery/BG9_executive_report_and_slides/BG9_executive_presentation_15min.pptx": {
+      "bytes": 570055,
+      "sha256": "5579468f3328f5e88b8ea93d511ffebe72d10d5742c81af2087764776583d662"
+    },
+    "H_Final_Delivery/BG9_executive_report_and_slides/BG9_presentation_deck_and_speaker_notes.md": {
+      "bytes": 22521,
+      "sha256": "d4408d0ece43eb3ade0346d179d07c9ef57e318313f7b644b85b285e9e2bdf36"
+    },
+    "H_Final_Delivery/BG9_executive_report_and_slides/bg9_build_presentation.py": {
+      "bytes": 53272,
+      "sha256": "8cb2317a0a0096792a06ee84b1785302badd395a29870be0f6c2cdf7cd35b126"
+    }
+  },
+  "checks": [
+    {
+      "check_id": "CHK-01",
+      "group": "Structure",
+      "description": "Report sections count (.md & .docx)",
+      "expected": "13 H2 sections in both .md & .docx",
+      "actual": "md=13, docx=13",
+      "status": "PASS",
+      "evidence": "BG9_executive_summary_report.{md,docx}"
+    },
+    {
+      "check_id": "CHK-02",
+      "group": "Structure",
+      "description": "Report tables count (.md & .docx)",
+      "expected": "6 tables in both .md & .docx",
+      "actual": "md=6, docx=6",
+      "status": "PASS",
+      "evidence": "BG9_executive_summary_report.{md,docx}"
+    },
+    {
+      "check_id": "CHK-03",
+      "group": "Structure",
+      "description": "No raw LaTeX '$' leak in Word .docx",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "evidence": "BG9_executive_summary_report.docx"
+    },
+    {
+      "check_id": "CHK-04",
+      "group": "Structure",
+      "description": "Presentation slide count & embedded PNGs",
+      "expected": "13 slides, 9 PNGs",
+      "actual": "slides=13, pngs=9",
+      "status": "PASS",
+      "evidence": "BG9_executive_presentation_15min.pptx"
+    },
+    {
+      "check_id": "CHK-05",
+      "group": "Structure",
+      "description": "Speaker notes count (.pptx & .md)",
+      "expected": "13 notes in .pptx & 13 sections in .md",
+      "actual": "pptx=13, md=13",
+      "status": "PASS",
+      "evidence": "BG9_executive_presentation_15min.pptx & BG9_presentation_deck_and_speaker_notes.md"
+    },
+    {
+      "check_id": "CHK-06",
+      "group": "Structure",
+      "description": "Total presentation duration = 900s (15 min)",
+      "expected": "900s in .pptx & 900s in .md",
+      "actual": "pptx=900s, md=900s",
+      "status": "PASS",
+      "evidence": "BG9_executive_presentation_15min.pptx & BG9_presentation_deck_and_speaker_notes.md"
+    },
+    {
+      "check_id": "CHK-07",
+      "group": "Reconciliation",
+      "description": "31 core KPIs & management tags across Report (.md/.docx) & Deck (.pptx) + Caveats in Speaker Notes",
+      "expected": "0 missing in Report, PPTX, and Speaker Notes caveats",
+      "actual": "missing_report=[], missing_pptx=[], missing_notes_caveats=[]",
+      "status": "PASS",
+      "evidence": "Cross-checked against bg4_01..04_summary.json & bg5_q8_simulation_scenarios.csv"
+    },
+    {
+      "check_id": "CHK-08",
+      "group": "Guardrails",
+      "description": "FACT/INFERENCE/RECOMMENDATION, As-Is/To-Be & GAP disclosures",
+      "expected": "All required epistemic & GAP tags present",
+      "actual": "miss_rep=[], miss_pptx=[]",
+      "status": "PASS",
+      "evidence": "BG9_executive_summary_report.{md,docx} & BG9_executive_presentation_15min.pptx"
+    },
+    {
+      "check_id": "CHK-09",
+      "group": "Citations",
+      "description": "All cited BG1-BG8 source files exist on disk",
+      "expected": "0 missing cited files",
+      "actual": "missing=[]",
+      "status": "PASS",
+      "evidence": "Checked 27 cited files"
+    },
+    {
+      "check_id": "CHK-10",
+      "group": "SHA-256",
+      "description": "124/124 BG1-BG8 baselines + 3/3 BG9-P1 + 3/3 BG9-P2",
+      "expected": "124 BG1-BG8 + 3 P1 + 3 P2 = 130/130",
+      "actual": "BG1-BG8=124, BG9_P1=3, BG9_P2=3",
+      "status": "PASS",
+      "evidence": "Verified against VERSION_HISTORY.md & phase3/aud07 manifests"
+    },
+    {
+      "check_id": "CHK-11",
+      "group": "Governance",
+      "description": "Governance logs & BG10 team placeholder intact",
+      "expected": "LOG-51 present, [CHỜ ĐIỀN TÊN] preserved, Manifest synced",
+      "actual": "log51=True, placeholder=True",
+      "status": "PASS",
+      "evidence": "DELIVERY_MANIFEST.md, BG10_AI_usage_log.md, BG10_team_allocation_and_contributions.md"
+    }
+  ],
+  "exceptions_and_caveats_preserved": [
+    "BG3.2 = CONDITIONALLY_CLOSED (CR-07 = OPEN, CR-15..22 = BLOCKED)",
+    "KPI-08B = BLOCKED; KPI-21 = BLOCKED; KPI-08C = PROXY; KPI-20 & Q8 = CONDITIONAL",
+    "orders.total_validated disclaimer preserved",
+    "33 NULL spend_vnd & 14 Email N/A preserved",
+    "GAP-OPEX-01..04 & GAP-BG8-01..04 (including GAP-BG8-04 NOT_CONDUCTED) & AUD-BG6/BG7 preserved"
+  ]
+}

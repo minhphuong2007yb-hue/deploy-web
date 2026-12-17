@@ -1,0 +1,15 @@
+========================================================================================
+BG3.2 CKPT-02 DUPLICATE REVIEW - READ-ONLY ANALYSIS EXECUTION LOG
+Timestamp: 2026-12-16 15:21:03
+Input: Approved Phase 0-1 working copies in data/cleaned/phase1_auto_safe/
+Mode: READ-ONLY analysis (0 rows deleted, 0 Quarantine data written, 0 baselines modified)
+========================================================================================
+[CR-01/QT-01] sessions   | total=1,977,412 | distinct=1,973,412 | groups=4,000 | extra=4,000 | exact_groups=4,000 | conflict_groups=0 | extra_in_tail=4000/4000 | 1.54s
+[CR-02/QT-02] events     | total=2,309,330 | distinct=2,303,330 | groups=6,000 | extra=6,000 | exact_groups=6,000 | conflict_groups=0 | extra_in_tail=6000/6000 | 5.26s
+[CR-03/QT-03] orders     | total=   65,315 | distinct=   65,165 | groups=  150 | extra=  150 | exact_groups=  150 | conflict_groups=0 | extra_in_tail=150/150 | 0.17s
+
+[CROSS-TABLE FANOUT] REL-FK-04 events=+4,621 | REL-FK-05 orders=+126 (shared M:N=0) | REL-FK-07 order_items=+272 | REL-FK-09 returns=+9
+----------------------------------------------------------------------------------------
+REGISTER GENERATED: reports\BG3\BG3.2\BG3_2_CKPT02_DUPLICATE_REGISTER.csv (10,150 rows, 4,621,212 bytes)
+TOTALS: {'total_duplicate_groups': 10150, 'total_rows_in_duplicate_groups': 20300, 'total_duplicate_extra_rows': 10150, 'total_exact_full_row_groups': 10150, 'total_conflict_groups': 0} | Elapsed: 7.63s
+========================================================================================

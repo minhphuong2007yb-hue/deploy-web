@@ -1,0 +1,35 @@
+flowchart LR
+    classDef startEnd fill:#F0444D,stroke:#D9323B,color:#FFFFFF,font-weight:bold;
+    classDef proc fill:#1868A8,stroke:#125388,color:#FFFFFF,font-weight:bold;
+    classDef dec fill:#27A86E,stroke:#1E8A59,color:#FFFFFF,font-weight:bold;
+    classDef dataNode fill:#EBF5FF,stroke:#1868A8,stroke-width:2px,color:#0F2942,font-weight:bold;
+
+    START(["Bắt đầu Tiếp nhận"]):::startEnd
+    RET_DATA[/"Yêu cầu Trả hàng OMS/CSKH (5.845 phiếu: order_id, sku, size, lý do)"/]:::dataNode
+    INGEST["Tiếp nhận & Chuẩn hóa UPPER(TRIM(size))"]:::proc
+    CHK_VALID{"Kiểm tra Dữ liệu: Đủ khóa, khớp đơn & lý do hợp lệ?"}:::dec
+    DQ_ERR["Nhánh Lỗi Dữ liệu: Cách ly & Chuyển CSKH bổ sung"]:::proc
+    END_ERR(["Dừng: Chờ Bổ sung Dữ liệu"]):::startEnd
+    CHK_CR05{"Ngoại lệ Khóa đa trị M:N (CR-05)?"}:::dec
+    QT05[/"Ngoại lệ QT-05 (20 khóa): Gắn cờ & Nối Pre-Agg (KPI-08B BLOCKED)"/]:::dataNode
+    AI_CLS["Phân loại AI: Gán nhãn 7 nhóm MECE (Kappa = 0,9090)"]:::proc
+    CHK_CONF{"Đánh giá Độ tin cậy: Nhãn L1..L6 rõ ràng?"}:::dec
+    HUMAN["Chuyển Người Kiểm tra (QA/CSKH duyệt nhãn L7/xung đột)"]:::proc
+    END_QA(["Kết thúc: Hoàn tất Kiểm duyệt QA"]):::startEnd
+    AGG_KPI["Tổng hợp KPI-08A & KPI-08C [PROXY] theo SKU"]:::proc
+    CHK_ALERT{"Vượt ngưỡng KPI-08C > 10% hoặc tăng DiD?"}:::dec
+    ESC_PROD["Chuyển Bộ phận Sản phẩm / R&D (vd Size v2 = 23,86%)"]:::proc
+    END_PROD(["Kết thúc: Cảnh báo Khẩn Sản phẩm"]):::startEnd
+    STD_DATA[/"Dữ liệu Báo cáo 7 Nhóm MECE & Hoàn tiền chuẩn"/]:::dataNode
+    END_STD(["Kết thúc: Luồng Đổi trả Tiêu chuẩn"]):::startEnd
+
+    START --> RET_DATA --> INGEST --> CHK_VALID
+    CHK_VALID -- "KHÔNG ĐẠT" --> DQ_ERR --> END_ERR
+    CHK_VALID -- "ĐẠT" --> CHK_CR05
+    CHK_CR05 -- "CÓ" --> QT05 --> AI_CLS
+    CHK_CR05 -- "KHÔNG" --> AI_CLS
+    AI_CLS --> CHK_CONF
+    CHK_CONF -- "KHÔNG ĐẠT" --> HUMAN --> END_QA
+    CHK_CONF -- "ĐẠT" --> AGG_KPI --> CHK_ALERT
+    CHK_ALERT -- "CÓ" --> ESC_PROD --> END_PROD
+    CHK_ALERT -- "KHÔNG" --> STD_DATA --> END_STD

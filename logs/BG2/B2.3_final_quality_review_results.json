@@ -1,0 +1,219 @@
+{
+  "check_1_utm": {
+    "sessions_columns": [
+      "session_id",
+      "visitor_id",
+      "customer_id",
+      "session_start",
+      "device",
+      "site_version",
+      "traffic_channel",
+      "campaign_id",
+      "landing_page",
+      "pages_viewed"
+    ],
+    "sessions_has_objective_col": false,
+    "distinct_sessions_total": 1973412,
+    "distinct_sessions_with_campaign_id": 1453245,
+    "distinct_sessions_without_campaign_id": 520167,
+    "campaign_id_matched_in_campaigns": 1453245,
+    "campaign_id_unknown": 0,
+    "direct_traffic_channel_eq_camp_channel_exact": 784090,
+    "direct_traffic_channel_eq_camp_channel_lower": 787159,
+    "direct_traffic_channel_neq_camp_channel_lower": 666086,
+    "direct_lower_match_rate_pct": 54.1656,
+    "campaigns_channel_to_objective_nunique": {
+      "Email": 1,
+      "Facebook Ads": 2,
+      "Google Ads": 2,
+      "KOL/KOC": 1,
+      "TikTok Ads": 1
+    },
+    "campaigns_objective_to_channel_nunique": {
+      "Email": 1,
+      "KOL": 1,
+      "Thương hiệu": 1,
+      "Tiếp thị lại": 1,
+      "Tìm khách mới": 3
+    },
+    "distinct_camp_channel_objective_pairs": 7,
+    "distinct_tc_low_with_campaign_id": 7,
+    "distinct_tc_low_all_sessions": 9,
+    "email_sessions_with_campaign_id": 7252,
+    "email_sessions_without_campaign_id": 73962,
+    "cross_tab_with_campaign_id": [
+      {
+        "camp_channel": "Email",
+        "camp_objective": "Email",
+        "tc_low": "email",
+        "distinct_sessions": 7252
+      },
+      {
+        "camp_channel": "Facebook Ads",
+        "camp_objective": "Tiếp thị lại",
+        "tc_low": "tiếp thị lại",
+        "distinct_sessions": 199202
+      },
+      {
+        "camp_channel": "Facebook Ads",
+        "camp_objective": "Tìm khách mới",
+        "tc_low": "facebook ads",
+        "distinct_sessions": 450136
+      },
+      {
+        "camp_channel": "Google Ads",
+        "camp_objective": "Thương hiệu",
+        "tc_low": "google – từ khóa thương hiệu",
+        "distinct_sessions": 164944
+      },
+      {
+        "camp_channel": "Google Ads",
+        "camp_objective": "Tìm khách mới",
+        "tc_low": "google – từ khóa chung",
+        "distinct_sessions": 301940
+      },
+      {
+        "camp_channel": "KOL/KOC",
+        "camp_objective": "KOL",
+        "tc_low": "kol/koc",
+        "distinct_sessions": 20044
+      },
+      {
+        "camp_channel": "TikTok Ads",
+        "camp_objective": "Tìm khách mới",
+        "tc_low": "tiktok ads",
+        "distinct_sessions": 309727
+      }
+    ],
+    "tc_low_to_camp_pair_counts": {
+      "email": 1,
+      "facebook ads": 1,
+      "google – từ khóa chung": 1,
+      "google – từ khóa thương hiệu": 1,
+      "kol/koc": 1,
+      "tiktok ads": 1,
+      "tiếp thị lại": 1
+    },
+    "camp_pair_to_tc_low_counts": {
+      "Email | Email": 1,
+      "Facebook Ads | Tiếp thị lại": 1,
+      "Facebook Ads | Tìm khách mới": 1,
+      "Google Ads | Thương hiệu": 1,
+      "Google Ads | Tìm khách mới": 1,
+      "KOL/KOC | KOL": 1,
+      "TikTok Ads | Tìm khách mới": 1
+    }
+  },
+  "check_2_campaign_daily": {
+    "total_campaign_daily_rows": 3991,
+    "unique_campaign_date_keys": 3991,
+    "mece_counts": {
+      "BOTH_SPEND_AND_SESSION": 3677,
+      "SESSION_ONLY_PAID_CAMPAIGN": 272,
+      "SESSION_ONLY_EMAIL_NO_SPEND_TABLE": 42
+    },
+    "mece_sum_equals_3991": true,
+    "spend_only_count": 0,
+    "session_only_total": 314,
+    "session_only_paid_kol": 272,
+    "session_only_email": 42,
+    "both_spend_and_session": 3677,
+    "both_with_null_spend_vnd_rows": 33,
+    "other_count": 0,
+    "paid_subtotal_3677_plus_272": 3949,
+    "gap_to_3991_explained_by_email_42": 42,
+    "mece_by_channel": [
+      {
+        "mece_group": "BOTH_SPEND_AND_SESSION",
+        "channel": "Facebook Ads",
+        "row_count": 1462
+      },
+      {
+        "mece_group": "BOTH_SPEND_AND_SESSION",
+        "channel": "Google Ads",
+        "row_count": 1462
+      },
+      {
+        "mece_group": "BOTH_SPEND_AND_SESSION",
+        "channel": "KOL/KOC",
+        "row_count": 22
+      },
+      {
+        "mece_group": "BOTH_SPEND_AND_SESSION",
+        "channel": "TikTok Ads",
+        "row_count": 731
+      },
+      {
+        "mece_group": "SESSION_ONLY_EMAIL_NO_SPEND_TABLE",
+        "channel": "Email",
+        "row_count": 42
+      },
+      {
+        "mece_group": "SESSION_ONLY_PAID_CAMPAIGN",
+        "channel": "KOL/KOC",
+        "row_count": 272
+      }
+    ]
+  },
+  "check_3_purchase_orders": {
+    "events_columns": [
+      "event_id",
+      "session_id",
+      "event_ts",
+      "event_name"
+    ],
+    "events_has_order_id": false,
+    "1_purchase_event_raw": 65325,
+    "2_purchase_event_id_unique": 65165,
+    "3_sessions_with_purchase_after_dedup": 65165,
+    "4_order_id_unique": 65165,
+    "5_sessions_with_order_after_dedup": 65165,
+    "6a_sessions_with_multi_purchase_raw": 160,
+    "6b_sessions_with_multi_purchase_after_dedup": 0,
+    "7a_sessions_with_multi_order_raw": 150,
+    "7b_sessions_with_multi_order_after_dedup": 0,
+    "8_unique_matched_sessions_both_sides": 65165,
+    "9_purchase_without_order_same_session": 0,
+    "10_order_without_purchase_same_session": 0,
+    "orders_raw_count": 65315,
+    "delivered_order_sessions": 61921,
+    "cancelled_order_sessions": 3244
+  },
+  "check_4_event_distribution": {
+    "distinct_sessions_total": 1973412,
+    "unique_events_total": 2303330,
+    "distribution_k_0_to_gt5": {
+      "0": 381735,
+      "1": 1241330,
+      "2": 156425,
+      "3": 91703,
+      "4": 37054,
+      "5": 65165,
+      "gt_5": 0
+    },
+    "exact_event_combinations_by_k": {
+      "1": {
+        "view_product": 1241330
+      },
+      "2": {
+        "add_to_cart + view_product": 156425
+      },
+      "3": {
+        "add_to_cart + begin_checkout + view_product": 91703
+      },
+      "4": {
+        "add_to_cart + begin_checkout + payment_submitted + view_product": 37054
+      },
+      "5": {
+        "add_to_cart + begin_checkout + payment_submitted + purchase + view_product": 65165
+      }
+    },
+    "sessions_with_exact_5_events": 65165,
+    "eq5_and_has_purchase_event": 65165,
+    "eq5_without_purchase_event": 0,
+    "purchase_event_not_in_eq5": 0,
+    "set_eq5_equals_set_purchase": true,
+    "eq5_with_delivered_order": 61921,
+    "eq5_with_cancelled_order": 3244
+  }
+}
